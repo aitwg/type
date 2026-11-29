@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+
+      gtag('config', 'G-3FTEQXFKNF')
+    </script>
+
+    <script type="text/javascript">
+      // Single Page Apps for GitHub Pages
+      // MIT License
+      // https://github.com/rafgraph/spa-github-pages
+      // This script checks to see if a redirect is present in the query string,
+      // converts it back into the correct url and adds it to the
+      // browser's history using window.history.replaceState(...),
+      // which won't cause the browser to attempt to load the new url.
+      // When the single page app is loaded further down in this file,
+      // the correct url will be waiting in the browser's history for
+      // the single page app to route accordingly.
+      ;(function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&')
+            })
+            .join('?')
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash)
+        }
+      })(window.location)
+    </script>
+
+    <title>Qwerty Learner 官網 — 為鍵盤工作者設計的單詞與肌肉記憶鍛鍊軟體</title>
+    <meta
+      name="description"
+      content="Qwerty Learner 官方網站 - 專為鍵盤工作者設計的免費英語學習軟體，結合打字練習與單詞記憶，支援音標發音、默寫模式、多樣詞庫，高效提升英語水準和打字技能。"
+    />
+    <meta
+      name="keywords"
+      content="Qwerty Learner官網, 官方網站, 打字練習軟體, 單詞記憶工具, 英語學習軟體, 背單詞神器, 英語肌肉記憶, 鍵盤工作者, 免費英語學習, 音標發音, 默寫練習, 線上學英語, 高中英文, CET-4, CET-6, TOEFL, IELTS, GRE, GMAT, SAT, 研究所英語, 專四專八, 工程師英語, JavaScript API, Node.js API, Java API, Linux指令, 程式設計詞彙, 技術英語, VSCode擴充套件, 開源專案, GitHub趨勢榜, V2EX熱搜, 英語打字訓練, WPM統計, 正確率分析, 商務英語, BEC, 雅思聽力, 日語學習, 多語言學習, 英語口說練習, 單詞拼寫訓練"
+    />
+    <meta name="author" content="Kaiyi" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://qwerty.kaiyi.cool/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://qwerty.kaiyi.cool/" />
+    <meta property="og:title" content="Qwerty Learner 官網 — 為鍵盤工作者設計的英語學習軟體" />
+    <meta
+      property="og:description"
+      content="專為鍵盤工作者設計的免費英語學習軟體，結合打字練習與單詞記憶，支援音標發音、默寫模式、多樣詞庫，高效提升英語水準和打字技能。"
+    />
+    <meta property="og:image" content="https://qwerty.kaiyi.cool/og-image.png" />
+    <meta property="og:site_name" content="Qwerty Learner" />
+    <meta property="og:locale" content="zh_TW" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://qwerty.kaiyi.cool/" />
+    <meta property="twitter:title" content="Qwerty Learner 官網 — 為鍵盤工作者設計的英語學習軟體" />
+    <meta
+      property="twitter:description"
+      content="專為鍵盤工作者設計的免費英語學習軟體，結合打字練習與單詞記憶，支援音標發音、默寫模式、多樣詞庫，高效提升英語水準和打字技能。"
+    />
+    <meta property="twitter:image" content="https://qwerty.kaiyi.cool/og-image.png" />
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#818CF8" />
+    <meta name="application-name" content="Qwerty Learner" />
+    <meta name="msapplication-TileColor" content="#818CF8" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Qwerty Learner" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="MobileOptimized" content="320" />
+    <meta name="referrer" content="origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://qwerty.kaiyi.cool" />
+    <link rel="source" href="https://github.com/RealKai42/qwerty-learner" />
+    <link rel="source" href="https://qwerty.kaiyi.cool" />
+    <link rel="manifest" href="./manifest.json" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Qwerty Learner",
+        "alternateName": "QWERTY Learner",
+        "url": "https://qwerty.kaiyi.cool/",
+        "description": "專為鍵盤工作者設計的免費英語學習軟體，結合打字練習與單詞記憶，支援音標發音、默寫模式、多樣詞庫，高效提升英語水準和打字技能。",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Kaiyi"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Qwerty Learner",
+          "url": "https://qwerty.kaiyi.cool/"
+        },
+        "inLanguage": "zh-Hant",
+        "featureList": [
+          "單詞記憶訓練",
+          "音標發音練習",
+          "默寫模式",
+          "多樣化詞庫",
+          "打字技能提升",
+          "英語肌肉記憶鍛鍊",
+          "高中英文詞彙表",
+          "CET-4/CET-6詞庫",
+          "TOEFL/IELTS詞庫",
+          "GRE/GMAT詞庫",
+          "研究所英語詞庫",
+          "專四專八詞庫",
+          "工程師專用詞庫",
+          "JavaScript API練習",
+          "Node.js API練習",
+          "Java API練習",
+          "Linux指令練習",
+          "商務英語詞庫",
+          "BEC詞庫",
+          "雅思聽力詞庫",
+          "日語N1-N5詞庫",
+          "VSCode擴充套件支援",
+          "即時速度統計",
+          "正確率分析",
+          "進度追蹤",
+          "錯誤修正",
+          "多平台支援",
+          "開源免費"
+        ],
+        "screenshot": "https://qwerty.kaiyi.cool/og-image.png",
+        "softwareVersion": "latest",
+        "dateModified": "2024-01-01",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "1000"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Kaiyi",
+          "@id": "https://github.com/RealKai42"
+        },
+        "maintainer": {
+          "@type": "Organization",
+          "@id": "https://github.com/RealKai42/qwerty-learner",
+          "name": "Qwerty Learner Team"
+        },
+        "audience": {
+          "@type": "Audience",
+          "audienceType": ["工程師", "學生", "上班族", "英語學習者", "鍵盤工作者"]
+        },
+        "educationalLevel": "初級到高級",
+        "educationalUse": "英語學習",
+        "learningResourceType": "線上工具",
+        "isAccessibleForFree": true,
+        "license": "https://github.com/Realkai42/qwerty-learner/blob/master/LICENSE"
+      }
+    </script>
+
+    <script>
+      // Dark mode init
+      if (
+        ('state' in localStorage && JSON.parse(localStorage.state).darkMode) ||
+        (!('state' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
+      ) {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-46079c31.js"></script>
+    <link rel="stylesheet" href="./assets/index-f76ca10c.css">
+  </head>
+  <body>
+    <noscript>
+      <div>You need to enable JavaScript to run QWERTY Learner.</div>
+      <div>您需要啟用 JavaScript 來執行 QWERTY Learner。</div>
+    </noscript>
+    <div id="root"></div>
+    
+  </body>
+</html>

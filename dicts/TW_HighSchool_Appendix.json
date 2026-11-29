@@ -1,0 +1,1298 @@
+[
+  {
+    "name": "one",
+    "trans": [
+      "num. 一"
+    ],
+    "usphone": "wʌn",
+    "ukphone": "wʌn"
+  },
+  {
+    "name": "two",
+    "trans": [
+      "num. 二"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
+  },
+  {
+    "name": "three",
+    "trans": [
+      "num. 三"
+    ],
+    "usphone": "θriː",
+    "ukphone": "θriː"
+  },
+  {
+    "name": "four",
+    "trans": [
+      "num. 四"
+    ],
+    "usphone": "fɔːr",
+    "ukphone": "fɔː(r)"
+  },
+  {
+    "name": "five",
+    "trans": [
+      "num. 五"
+    ],
+    "usphone": "faɪv",
+    "ukphone": "faɪv"
+  },
+  {
+    "name": "six",
+    "trans": [
+      "num. 六"
+    ],
+    "usphone": "sɪks",
+    "ukphone": "sɪks"
+  },
+  {
+    "name": "seven",
+    "trans": [
+      "num. 七"
+    ],
+    "usphone": "ˈsɛvən",
+    "ukphone": "ˈsevn"
+  },
+  {
+    "name": "eight",
+    "trans": [
+      "num. 八"
+    ],
+    "usphone": "eɪt",
+    "ukphone": "eɪt"
+  },
+  {
+    "name": "nine",
+    "trans": [
+      "num. 九"
+    ],
+    "usphone": "naɪn",
+    "ukphone": "naɪn"
+  },
+  {
+    "name": "ten",
+    "trans": [
+      "num. 十"
+    ],
+    "usphone": "tɛn",
+    "ukphone": "ten"
+  },
+  {
+    "name": "eleven",
+    "trans": [
+      "num. 十一"
+    ],
+    "usphone": "ɪˈlɛvən",
+    "ukphone": "ɪˈlevn"
+  },
+  {
+    "name": "twelve",
+    "trans": [
+      "num. 十二"
+    ],
+    "usphone": "twɛlv",
+    "ukphone": "twelv"
+  },
+  {
+    "name": "thirteen",
+    "trans": [
+      "num. 十三"
+    ],
+    "usphone": "ˌθɜːrˈtiːn",
+    "ukphone": "ˌθɜːˈtiːn"
+  },
+  {
+    "name": "fourteen",
+    "trans": [
+      "num. 十四"
+    ],
+    "usphone": "ˌfɔːrˈtiːn",
+    "ukphone": "ˌfɔːˈtiːn"
+  },
+  {
+    "name": "fifteen",
+    "trans": [
+      "num. 十五"
+    ],
+    "usphone": "ˌfɪfˈtiːn",
+    "ukphone": "ˌfɪfˈtiːn"
+  },
+  {
+    "name": "sixteen",
+    "trans": [
+      "num. 十六"
+    ],
+    "usphone": "ˌsɪksˈtiːn",
+    "ukphone": "ˌsɪksˈtiːn"
+  },
+  {
+    "name": "seventeen",
+    "trans": [
+      "num. 十七"
+    ],
+    "usphone": "ˌsɛvənˈtiːn",
+    "ukphone": "ˌsevnˈtiːn"
+  },
+  {
+    "name": "eighteen",
+    "trans": [
+      "num. 十八"
+    ],
+    "usphone": "ˌeɪˈtiːn",
+    "ukphone": "ˌeɪˈtiːn"
+  },
+  {
+    "name": "nineteen",
+    "trans": [
+      "num. 十九"
+    ],
+    "usphone": "ˌnaɪnˈtiːn",
+    "ukphone": "ˌnaɪnˈtiːn"
+  },
+  {
+    "name": "twenty",
+    "trans": [
+      "num. 二十"
+    ],
+    "usphone": "ˈtwɛnti",
+    "ukphone": "ˈtwenti"
+  },
+  {
+    "name": "twenty-one",
+    "trans": [
+      "num. 二十一"
+    ],
+    "usphone": "ˌtwɛntiˈwʌn",
+    "ukphone": "ˌtwentiˈwʌn"
+  },
+  {
+    "name": "twenty-two",
+    "trans": [
+      "num. 二十二"
+    ],
+    "usphone": "ˌtwɛntiˈtuː",
+    "ukphone": "ˌtwentiˈtuː"
+  },
+  {
+    "name": "twenty-three",
+    "trans": [
+      "num. 二十三"
+    ],
+    "usphone": "ˌtwɛntiˈθriː",
+    "ukphone": "ˌtwentiˈθriː"
+  },
+  {
+    "name": "twenty-four",
+    "trans": [
+      "num. 二十四"
+    ],
+    "usphone": "ˌtwɛntiˈfɔːr",
+    "ukphone": "ˌtwentiˈfɔː(r)"
+  },
+  {
+    "name": "twenty-five",
+    "trans": [
+      "num. 二十五"
+    ],
+    "usphone": "ˌtwɛntiˈfaɪv",
+    "ukphone": "ˌtwentiˈfaɪv"
+  },
+  {
+    "name": "thirty",
+    "trans": [
+      "num. 三十"
+    ],
+    "usphone": "ˈθɜːrti",
+    "ukphone": "ˈθɜːti"
+  },
+  {
+    "name": "thirty-one",
+    "trans": [
+      "num. 三十一"
+    ],
+    "usphone": "ˌθɜːrtiˈwʌn",
+    "ukphone": "ˌθɜːtiˈwʌn"
+  },
+  {
+    "name": "thirty-two",
+    "trans": [
+      "num. 三十二"
+    ],
+    "usphone": "ˌθɜːrtiˈtuː",
+    "ukphone": "ˌθɜːtiˈtuː"
+  },
+  {
+    "name": "thirty-three",
+    "trans": [
+      "num. 三十三"
+    ],
+    "usphone": "ˌθɜːrtiˈθriː",
+    "ukphone": "ˌθɜːtiˈθriː"
+  },
+  {
+    "name": "thirty-four",
+    "trans": [
+      "num. 三十四"
+    ],
+    "usphone": "ˌθɜːrtiˈfɔːr",
+    "ukphone": "ˌθɜːtiˈfɔː(r)"
+  },
+  {
+    "name": "forty",
+    "trans": [
+      "num. 四十"
+    ],
+    "usphone": "ˈfɔːrti",
+    "ukphone": "ˈfɔːti"
+  },
+  {
+    "name": "fifty",
+    "trans": [
+      "num. 五十"
+    ],
+    "usphone": "ˈfɪfti",
+    "ukphone": "ˈfɪfti"
+  },
+  {
+    "name": "sixty",
+    "trans": [
+      "num. 六十"
+    ],
+    "usphone": "ˈsɪksti",
+    "ukphone": "ˈsɪksti"
+  },
+  {
+    "name": "seventy",
+    "trans": [
+      "num. 七十"
+    ],
+    "usphone": "ˈsɛvənti",
+    "ukphone": "ˈsevnti"
+  },
+  {
+    "name": "eighty",
+    "trans": [
+      "num. 八十"
+    ],
+    "usphone": "ˈeɪti",
+    "ukphone": "ˈeɪti"
+  },
+  {
+    "name": "ninety",
+    "trans": [
+      "num. 九十"
+    ],
+    "usphone": "ˈnaɪnti",
+    "ukphone": "ˈnaɪnti"
+  },
+  {
+    "name": "one hundred",
+    "trans": [
+      "num. 一百"
+    ],
+    "usphone": "wʌn ˈhʌndrəd",
+    "ukphone": "wʌn ˈhʌndrəd"
+  },
+  {
+    "name": "one thousand",
+    "trans": [
+      "num. 一千"
+    ],
+    "usphone": "wʌn ˈθaʊzənd",
+    "ukphone": "wʌn ˈθaʊzənd"
+  },
+  {
+    "name": "one million",
+    "trans": [
+      "num. 一百萬"
+    ],
+    "usphone": "wʌn ˈmɪljən",
+    "ukphone": "wʌn ˈmɪljən"
+  },
+  {
+    "name": "one billion",
+    "trans": [
+      "num. 十億"
+    ],
+    "usphone": "wʌn ˈbɪljən",
+    "ukphone": "wʌn ˈbɪljən"
+  },
+  {
+    "name": "first",
+    "trans": [
+      "num. 第一"
+    ],
+    "usphone": "fɜːrst",
+    "ukphone": "fɜːst"
+  },
+  {
+    "name": "second",
+    "trans": [
+      "num. 第二"
+    ],
+    "usphone": "ˈsɛkənd",
+    "ukphone": "ˈsekənd"
+  },
+  {
+    "name": "third",
+    "trans": [
+      "num. 第三"
+    ],
+    "usphone": "θɜːrd",
+    "ukphone": "θɜːd"
+  },
+  {
+    "name": "fourth",
+    "trans": [
+      "num. 第四"
+    ],
+    "usphone": "fɔːrθ",
+    "ukphone": "fɔːθ"
+  },
+  {
+    "name": "fifth",
+    "trans": [
+      "num. 第五"
+    ],
+    "usphone": "fɪfθ",
+    "ukphone": "fɪfθ"
+  },
+  {
+    "name": "sixth",
+    "trans": [
+      "num. 第六"
+    ],
+    "usphone": "sɪksθ",
+    "ukphone": "sɪksθ"
+  },
+  {
+    "name": "seventh",
+    "trans": [
+      "num. 第七"
+    ],
+    "usphone": "ˈsɛvənθ",
+    "ukphone": "ˈsevnθ"
+  },
+  {
+    "name": "eighth",
+    "trans": [
+      "num. 第八"
+    ],
+    "usphone": "eɪtθ",
+    "ukphone": "eɪtθ"
+  },
+  {
+    "name": "ninth",
+    "trans": [
+      "num. 第九"
+    ],
+    "usphone": "naɪnθ",
+    "ukphone": "naɪnθ"
+  },
+  {
+    "name": "tenth",
+    "trans": [
+      "num. 第十"
+    ],
+    "usphone": "tɛnθ",
+    "ukphone": "tenθ"
+  },
+  {
+    "name": "eleventh",
+    "trans": [
+      "num. 第十一"
+    ],
+    "usphone": "ɪˈlɛvənθ",
+    "ukphone": "ɪˈlevnθ"
+  },
+  {
+    "name": "twelfth",
+    "trans": [
+      "num. 第十二"
+    ],
+    "usphone": "twɛlfθ",
+    "ukphone": "twelfθ"
+  },
+  {
+    "name": "thirteenth",
+    "trans": [
+      "num. 第十三"
+    ],
+    "usphone": "ˌθɜːrˈtiːnθ",
+    "ukphone": "ˌθɜːˈtiːnθ"
+  },
+  {
+    "name": "fourteenth",
+    "trans": [
+      "num. 第十四"
+    ],
+    "usphone": "ˌfɔːrˈtiːnθ",
+    "ukphone": "ˌfɔːˈtiːnθ"
+  },
+  {
+    "name": "fifteenth",
+    "trans": [
+      "num. 第十五"
+    ],
+    "usphone": "ˌfɪfˈtiːnθ",
+    "ukphone": "ˌfɪfˈtiːnθ"
+  },
+  {
+    "name": "sixteenth",
+    "trans": [
+      "num. 第十六"
+    ],
+    "usphone": "ˌsɪksˈtiːnθ",
+    "ukphone": "ˌsɪksˈtiːnθ"
+  },
+  {
+    "name": "seventeenth",
+    "trans": [
+      "num. 第十七"
+    ],
+    "usphone": "ˌsɛvənˈtiːnθ",
+    "ukphone": "ˌsevnˈtiːnθ"
+  },
+  {
+    "name": "eighteenth",
+    "trans": [
+      "num. 第十八"
+    ],
+    "usphone": "ˌeɪˈtiːnθ",
+    "ukphone": "ˌeɪˈtiːnθ"
+  },
+  {
+    "name": "nineteenth",
+    "trans": [
+      "num. 第十九"
+    ],
+    "usphone": "ˌnaɪnˈtiːnθ",
+    "ukphone": "ˌnaɪnˈtiːnθ"
+  },
+  {
+    "name": "twentieth",
+    "trans": [
+      "num. 第二十"
+    ],
+    "usphone": "ˈtwɛntiəθ",
+    "ukphone": "ˈtwentiəθ"
+  },
+  {
+    "name": "twenty-first",
+    "trans": [
+      "num. 第二十一"
+    ],
+    "usphone": "ˌtwɛntiˈfɜːrst",
+    "ukphone": "ˌtwentiˈfɜːst"
+  },
+  {
+    "name": "twenty-second",
+    "trans": [
+      "num. 第二十二"
+    ],
+    "usphone": "ˌtwɛntiˈsɛkənd",
+    "ukphone": "ˌtwentiˈsekənd"
+  },
+  {
+    "name": "twenty-third",
+    "trans": [
+      "num. 第二十三"
+    ],
+    "usphone": "ˌtwɛntiˈθɜːrd",
+    "ukphone": "ˌtwentiˈθɜːd"
+  },
+  {
+    "name": "twenty-fourth",
+    "trans": [
+      "num. 第二十四"
+    ],
+    "usphone": "ˌtwɛntiˈfɔːrθ",
+    "ukphone": "ˌtwentiˈfɔːθ"
+  },
+  {
+    "name": "twenty-fifth",
+    "trans": [
+      "num. 第二十五"
+    ],
+    "usphone": "ˌtwɛntiˈfɪfθ",
+    "ukphone": "ˌtwentiˈfɪfθ"
+  },
+  {
+    "name": "thirtieth",
+    "trans": [
+      "num. 第三十"
+    ],
+    "usphone": "ˈθɜːrtiəθ",
+    "ukphone": "ˈθɜːtiəθ"
+  },
+  {
+    "name": "fortieth",
+    "trans": [
+      "num. 第四十"
+    ],
+    "usphone": "ˈfɔːrtiəθ",
+    "ukphone": "ˈfɔːtiəθ"
+  },
+  {
+    "name": "fiftieth",
+    "trans": [
+      "num. 第五十"
+    ],
+    "usphone": "ˈfɪftiəθ",
+    "ukphone": "ˈfɪftiəθ"
+  },
+  {
+    "name": "sixtieth",
+    "trans": [
+      "num. 第六十"
+    ],
+    "usphone": "ˈsɪkstiəθ",
+    "ukphone": "ˈsɪkstiəθ"
+  },
+  {
+    "name": "seventieth",
+    "trans": [
+      "num. 第七十"
+    ],
+    "usphone": "ˈsɛvəntiəθ",
+    "ukphone": "ˈsevntiəθ"
+  },
+  {
+    "name": "eightieth",
+    "trans": [
+      "num. 第八十"
+    ],
+    "usphone": "ˈeɪtiəθ",
+    "ukphone": "ˈeɪtiəθ"
+  },
+  {
+    "name": "ninetieth",
+    "trans": [
+      "num. 第九十"
+    ],
+    "usphone": "ˈnaɪntiəθ",
+    "ukphone": "ˈnaɪntiəθ"
+  },
+  {
+    "name": "hundredth",
+    "trans": [
+      "num. 第一百"
+    ],
+    "usphone": "ˈhʌndrədθ",
+    "ukphone": "ˈhʌndrədθ"
+  },
+  {
+    "name": "thousandth",
+    "trans": [
+      "num. 第一千"
+    ],
+    "usphone": "ˈθaʊzəndθ",
+    "ukphone": "ˈθaʊzəndθ"
+  },
+  {
+    "name": "millionth",
+    "trans": [
+      "num. 第一百萬"
+    ],
+    "usphone": "ˈmɪljənθ",
+    "ukphone": "ˈmɪljənθ"
+  },
+  {
+    "name": "billionth",
+    "trans": [
+      "num. 第十億"
+    ],
+    "usphone": "ˈbɪljənθ",
+    "ukphone": "ˈbɪljənθ"
+  },
+  {
+    "name": "Monday",
+    "trans": [
+      "n. 星期一"
+    ],
+    "usphone": "ˈmʌndeɪ",
+    "ukphone": "ˈmʌndeɪ"
+  },
+  {
+    "name": "Tuesday",
+    "trans": [
+      "n. 星期二"
+    ],
+    "usphone": "ˈtuːzdeɪ",
+    "ukphone": "ˈtjuːzdeɪ"
+  },
+  {
+    "name": "Wednesday",
+    "trans": [
+      "n. 星期三"
+    ],
+    "usphone": "ˈwɛnzdeɪ",
+    "ukphone": "ˈwenzdeɪ"
+  },
+  {
+    "name": "Thursday",
+    "trans": [
+      "n. 星期四"
+    ],
+    "usphone": "ˈθɜːrzdeɪ",
+    "ukphone": "ˈθɜːzdeɪ"
+  },
+  {
+    "name": "Friday",
+    "trans": [
+      "n. 星期五"
+    ],
+    "usphone": "ˈfraɪdeɪ",
+    "ukphone": "ˈfraɪdeɪ"
+  },
+  {
+    "name": "Saturday",
+    "trans": [
+      "n. 星期六"
+    ],
+    "usphone": "ˈsætərdeɪ",
+    "ukphone": "ˈsætədeɪ"
+  },
+  {
+    "name": "Sunday",
+    "trans": [
+      "n. 星期日"
+    ],
+    "usphone": "ˈsʌndeɪ",
+    "ukphone": "ˈsʌndeɪ"
+  },
+  {
+    "name": "January",
+    "trans": [
+      "n. 一月"
+    ],
+    "usphone": "ˈdʒænjueri",
+    "ukphone": "ˈdʒænjuəri"
+  },
+  {
+    "name": "February",
+    "trans": [
+      "n. 二月"
+    ],
+    "usphone": "ˈfɛbrueri",
+    "ukphone": "ˈfebruəri"
+  },
+  {
+    "name": "March",
+    "trans": [
+      "n. 三月"
+    ],
+    "usphone": "mɑːrtʃ",
+    "ukphone": "mɑːtʃ"
+  },
+  {
+    "name": "April",
+    "trans": [
+      "n. 四月"
+    ],
+    "usphone": "ˈeɪprəl",
+    "ukphone": "ˈeɪprəl"
+  },
+  {
+    "name": "May",
+    "trans": [
+      "n. 五月"
+    ],
+    "usphone": "meɪ",
+    "ukphone": "meɪ"
+  },
+  {
+    "name": "June",
+    "trans": [
+      "n. 六月"
+    ],
+    "usphone": "dʒuːn",
+    "ukphone": "dʒuːn"
+  },
+  {
+    "name": "July",
+    "trans": [
+      "n. 七月"
+    ],
+    "usphone": "dʒuˈlaɪ",
+    "ukphone": "dʒuˈlaɪ"
+  },
+  {
+    "name": "August",
+    "trans": [
+      "n. 八月"
+    ],
+    "usphone": "ˈɔːɡəst",
+    "ukphone": "ˈɔːɡəst"
+  },
+  {
+    "name": "September",
+    "trans": [
+      "n. 九月"
+    ],
+    "usphone": "sɛpˈtɛmbər",
+    "ukphone": "sepˈtembə(r)"
+  },
+  {
+    "name": "October",
+    "trans": [
+      "n. 十月"
+    ],
+    "usphone": "ɑːkˈtoʊbər",
+    "ukphone": "ɒkˈtəʊbə(r)"
+  },
+  {
+    "name": "November",
+    "trans": [
+      "n. 十一月"
+    ],
+    "usphone": "noʊˈvɛmbər",
+    "ukphone": "nəʊˈvembə(r)"
+  },
+  {
+    "name": "December",
+    "trans": [
+      "n. 十二月"
+    ],
+    "usphone": "dɪˈsɛmbər",
+    "ukphone": "dɪˈsembə(r)"
+  },
+  {
+    "name": "spring",
+    "trans": [
+      "n. 春天，春季"
+    ],
+    "usphone": "sprɪŋ",
+    "ukphone": "sprɪŋ"
+  },
+  {
+    "name": "summer",
+    "trans": [
+      "n. 夏天，夏季"
+    ],
+    "usphone": "ˈsʌmər",
+    "ukphone": "ˈsʌmə(r)"
+  },
+  {
+    "name": "autumn",
+    "trans": [
+      "n. 秋天，秋季"
+    ],
+    "usphone": "ˈɔːtəm",
+    "ukphone": "ˈɔːtəm"
+  },
+  {
+    "name": "fall",
+    "trans": [
+      "n. 秋天，秋季（美式）"
+    ],
+    "usphone": "fɔːl",
+    "ukphone": "fɔːl"
+  },
+  {
+    "name": "winter",
+    "trans": [
+      "n. 冬天，冬季"
+    ],
+    "usphone": "ˈwɪntər",
+    "ukphone": "ˈwɪntə(r)"
+  },
+  {
+    "name": "Argentina",
+    "trans": [
+      "n. 阿根廷"
+    ],
+    "usphone": "ˌɑːrdʒənˈtiːnə",
+    "ukphone": "ˌɑːdʒənˈtiːnə"
+  },
+  {
+    "name": "Australia",
+    "trans": [
+      "n. 澳洲（國家／大洋洲）"
+    ],
+    "usphone": "ɔːˈstreɪliə",
+    "ukphone": "ɒˈstreɪliə"
+  },
+  {
+    "name": "Brazil",
+    "trans": [
+      "n. 巴西"
+    ],
+    "usphone": "brəˈzɪl",
+    "ukphone": "brəˈzɪl"
+  },
+  {
+    "name": "Canada",
+    "trans": [
+      "n. 加拿大"
+    ],
+    "usphone": "ˈkænədə",
+    "ukphone": "ˈkænədə"
+  },
+  {
+    "name": "China",
+    "trans": [
+      "n. 中國"
+    ],
+    "usphone": "ˈtʃaɪnə",
+    "ukphone": "ˈtʃaɪnə"
+  },
+  {
+    "name": "France",
+    "trans": [
+      "n. 法國"
+    ],
+    "usphone": "fræns",
+    "ukphone": "frɑːns"
+  },
+  {
+    "name": "Germany",
+    "trans": [
+      "n. 德國"
+    ],
+    "usphone": "ˈdʒɜːrməni",
+    "ukphone": "ˈdʒɜːməni"
+  },
+  {
+    "name": "India",
+    "trans": [
+      "n. 印度"
+    ],
+    "usphone": "ˈɪndiə",
+    "ukphone": "ˈɪndiə"
+  },
+  {
+    "name": "Indonesia",
+    "trans": [
+      "n. 印尼，印度尼西亞"
+    ],
+    "usphone": "ˌɪndəˈniːʒə",
+    "ukphone": "ˌɪndəˈniːʒə"
+  },
+  {
+    "name": "Italy",
+    "trans": [
+      "n. 義大利"
+    ],
+    "usphone": "ˈɪtəli",
+    "ukphone": "ˈɪtəli"
+  },
+  {
+    "name": "Japan",
+    "trans": [
+      "n. 日本"
+    ],
+    "usphone": "dʒəˈpæn",
+    "ukphone": "dʒəˈpæn"
+  },
+  {
+    "name": "Malaysia",
+    "trans": [
+      "n. 馬來西亞"
+    ],
+    "usphone": "məˈleɪʒə",
+    "ukphone": "məˈleɪʒə"
+  },
+  {
+    "name": "Mexico",
+    "trans": [
+      "n. 墨西哥"
+    ],
+    "usphone": "ˈmɛksɪkoʊ",
+    "ukphone": "ˈmeksɪkəʊ"
+  },
+  {
+    "name": "Philippines",
+    "trans": [
+      "n. 菲律賓"
+    ],
+    "usphone": "ˈfɪləpiːnz",
+    "ukphone": "ˈfɪlɪpiːnz"
+  },
+  {
+    "name": "Republic of China",
+    "trans": [
+      "n. 中華民國"
+    ],
+    "usphone": "rɪˈpʌblɪk əv ˈtʃaɪnə",
+    "ukphone": "rɪˈpʌblɪk əv ˈtʃaɪnə"
+  },
+  {
+    "name": "Russia",
+    "trans": [
+      "n. 俄羅斯"
+    ],
+    "usphone": "ˈrʌʃə",
+    "ukphone": "ˈrʌʃə"
+  },
+  {
+    "name": "Saudi Arabia",
+    "trans": [
+      "n. 沙烏地阿拉伯"
+    ],
+    "usphone": "ˌsaʊdi əˈreɪbiə",
+    "ukphone": "ˌsaʊdi əˈreɪbiə"
+  },
+  {
+    "name": "Singapore",
+    "trans": [
+      "n. 新加坡"
+    ],
+    "usphone": "ˈsɪŋəpɔːr",
+    "ukphone": "ˈsɪŋəpɔː(r)"
+  },
+  {
+    "name": "South Africa",
+    "trans": [
+      "n. 南非"
+    ],
+    "usphone": "ˌsaʊθ ˈæfrɪkə",
+    "ukphone": "ˌsaʊθ ˈæfrɪkə"
+  },
+  {
+    "name": "South Korea",
+    "trans": [
+      "n. 南韓，大韓民國"
+    ],
+    "usphone": "ˌsaʊθ kəˈriːə",
+    "ukphone": "ˌsaʊθ kəˈriːə"
+  },
+  {
+    "name": "Spain",
+    "trans": [
+      "n. 西班牙"
+    ],
+    "usphone": "speɪn",
+    "ukphone": "speɪn"
+  },
+  {
+    "name": "Taiwan",
+    "trans": [
+      "n. 臺灣"
+    ],
+    "usphone": "ˌtaɪˈwɑːn",
+    "ukphone": "ˌtaɪˈwɑːn"
+  },
+  {
+    "name": "Thailand",
+    "trans": [
+      "n. 泰國"
+    ],
+    "usphone": "ˈtaɪlænd",
+    "ukphone": "ˈtaɪlænd"
+  },
+  {
+    "name": "Turkey",
+    "trans": [
+      "n. 土耳其"
+    ],
+    "usphone": "ˈtɜːrki",
+    "ukphone": "ˈtɜːki"
+  },
+  {
+    "name": "United Kingdom",
+    "trans": [
+      "n. 英國（聯合王國）"
+    ],
+    "usphone": "juˌnaɪtɪd ˈkɪŋdəm",
+    "ukphone": "juˌnaɪtɪd ˈkɪŋdəm"
+  },
+  {
+    "name": "United States",
+    "trans": [
+      "n. 美國（美利堅合眾國）"
+    ],
+    "usphone": "juˌnaɪtɪd ˈsteɪts",
+    "ukphone": "juˌnaɪtɪd ˈsteɪts"
+  },
+  {
+    "name": "Vietnam",
+    "trans": [
+      "n. 越南"
+    ],
+    "usphone": "ˌviːɛtˈnɑːm",
+    "ukphone": "ˌvjetˈnæm"
+  },
+  {
+    "name": "Africa",
+    "trans": [
+      "n. 非洲"
+    ],
+    "usphone": "ˈæfrɪkə",
+    "ukphone": "ˈæfrɪkə"
+  },
+  {
+    "name": "Antarctica",
+    "trans": [
+      "n. 南極洲"
+    ],
+    "usphone": "ænˈtɑːrktɪkə",
+    "ukphone": "ænˈtɑːktɪkə"
+  },
+  {
+    "name": "Asia",
+    "trans": [
+      "n. 亞洲"
+    ],
+    "usphone": "ˈeɪʒə",
+    "ukphone": "ˈeɪʒə"
+  },
+  {
+    "name": "Europe",
+    "trans": [
+      "n. 歐洲"
+    ],
+    "usphone": "ˈjʊrəp",
+    "ukphone": "ˈjʊərəp"
+  },
+  {
+    "name": "North America",
+    "trans": [
+      "n. 北美洲"
+    ],
+    "usphone": "ˌnɔːrθ əˈmɛrɪkə",
+    "ukphone": "ˌnɔːθ əˈmerɪkə"
+  },
+  {
+    "name": "South America",
+    "trans": [
+      "n. 南美洲"
+    ],
+    "usphone": "ˌsaʊθ əˈmɛrɪkə",
+    "ukphone": "ˌsaʊθ əˈmerɪkə"
+  },
+  {
+    "name": "Arctic Ocean",
+    "trans": [
+      "n. 北冰洋，北極海"
+    ],
+    "usphone": "ˈɑːrktɪk ˈoʊʃən",
+    "ukphone": "ˈɑːktɪk ˈəʊʃn"
+  },
+  {
+    "name": "Atlantic Ocean",
+    "trans": [
+      "n. 大西洋"
+    ],
+    "usphone": "ətˈlæntɪk ˈoʊʃən",
+    "ukphone": "ətˈlæntɪk ˈəʊʃn"
+  },
+  {
+    "name": "Indian Ocean",
+    "trans": [
+      "n. 印度洋"
+    ],
+    "usphone": "ˈɪndiən ˈoʊʃən",
+    "ukphone": "ˈɪndiən ˈəʊʃn"
+  },
+  {
+    "name": "Pacific Ocean",
+    "trans": [
+      "n. 太平洋"
+    ],
+    "usphone": "pəˈsɪfɪk ˈoʊʃən",
+    "ukphone": "pəˈsɪfɪk ˈəʊʃn"
+  },
+  {
+    "name": "Buddhism",
+    "trans": [
+      "n. 佛教"
+    ],
+    "usphone": "ˈbʊdɪzəm",
+    "ukphone": "ˈbʊdɪzəm"
+  },
+  {
+    "name": "Buddhist",
+    "trans": [
+      "n./adj. 佛教徒；佛教的"
+    ],
+    "usphone": "ˈbʊdɪst",
+    "ukphone": "ˈbʊdɪst"
+  },
+  {
+    "name": "Catholicism",
+    "trans": [
+      "n. 天主教"
+    ],
+    "usphone": "kəˈθɑːlɪsɪzəm",
+    "ukphone": "kəˈθɒlɪsɪzəm"
+  },
+  {
+    "name": "Catholic",
+    "trans": [
+      "n./adj. 天主教徒；天主教的"
+    ],
+    "usphone": "ˈkæθlɪk",
+    "ukphone": "ˈkæθlɪk"
+  },
+  {
+    "name": "Christianity",
+    "trans": [
+      "n. 基督教"
+    ],
+    "usphone": "ˌkrɪstʃiˈænəti",
+    "ukphone": "ˌkrɪstiˈænəti"
+  },
+  {
+    "name": "Christian",
+    "trans": [
+      "n./adj. 基督徒；基督教的"
+    ],
+    "usphone": "ˈkrɪstʃən",
+    "ukphone": "ˈkrɪstʃən"
+  },
+  {
+    "name": "Eastern Orthodoxy",
+    "trans": [
+      "n. 東正教"
+    ],
+    "usphone": "ˌiːstərn ˈɔːrθədɑːksi",
+    "ukphone": "ˌiːstən ˈɔːθədɒksi"
+  },
+  {
+    "name": "Eastern Orthodox",
+    "trans": [
+      "adj./n. 東正教的；東正教徒"
+    ],
+    "usphone": "ˌiːstərn ˈɔːrθədɑːks",
+    "ukphone": "ˌiːstən ˈɔːθədɒks"
+  },
+  {
+    "name": "Hinduism",
+    "trans": [
+      "n. 印度教"
+    ],
+    "usphone": "ˈhɪnduɪzəm",
+    "ukphone": "ˈhɪnduɪzəm"
+  },
+  {
+    "name": "Hindu",
+    "trans": [
+      "n./adj. 印度教徒；印度教的"
+    ],
+    "usphone": "ˈhɪnduː",
+    "ukphone": "ˈhɪnduː"
+  },
+  {
+    "name": "Islam",
+    "trans": [
+      "n. 伊斯蘭教，回教"
+    ],
+    "usphone": "ˈɪzlɑːm",
+    "ukphone": "ˈɪzlɑːm"
+  },
+  {
+    "name": "Muslim",
+    "trans": [
+      "n./adj. 穆斯林，回教徒；伊斯蘭教的"
+    ],
+    "usphone": "ˈmʌzlɪm",
+    "ukphone": "ˈmʊzlɪm"
+  },
+  {
+    "name": "Judaism",
+    "trans": [
+      "n. 猶太教"
+    ],
+    "usphone": "ˈdʒudeɪɪzəm",
+    "ukphone": "ˈdʒuːdeɪɪzəm"
+  },
+  {
+    "name": "Jewish",
+    "trans": [
+      "adj. 猶太教的，猶太人的"
+    ],
+    "usphone": "ˈdʒuːɪʃ",
+    "ukphone": "ˈdʒuːɪʃ"
+  },
+  {
+    "name": "Taoism",
+    "trans": [
+      "n. 道教"
+    ],
+    "usphone": "ˈtaʊɪzəm",
+    "ukphone": "ˈtaʊɪzəm"
+  },
+  {
+    "name": "Taoist",
+    "trans": [
+      "n./adj. 道教徒；道教的"
+    ],
+    "usphone": "ˈtaʊɪst",
+    "ukphone": "ˈtaʊɪst"
+  },
+  {
+    "name": "adjective",
+    "trans": [
+      "n. 形容詞（縮寫 adj.）"
+    ],
+    "usphone": "ˈædʒɪktɪv",
+    "ukphone": "ˈædʒɪktɪv"
+  },
+  {
+    "name": "adverb",
+    "trans": [
+      "n. 副詞（縮寫 adv.）"
+    ],
+    "usphone": "ˈædvɜːrb",
+    "ukphone": "ˈædvɜːb"
+  },
+  {
+    "name": "article",
+    "trans": [
+      "n. 冠詞（縮寫 art.）"
+    ],
+    "usphone": "ˈɑːrtɪkəl",
+    "ukphone": "ˈɑːtɪkl"
+  },
+  {
+    "name": "auxiliary",
+    "trans": [
+      "n. 助動詞（縮寫 aux.）"
+    ],
+    "usphone": "ɔːɡˈzɪljəri",
+    "ukphone": "ɔːɡˈzɪliəri"
+  },
+  {
+    "name": "conjunction",
+    "trans": [
+      "n. 連接詞（縮寫 conj.）"
+    ],
+    "usphone": "kənˈdʒʌŋkʃən",
+    "ukphone": "kənˈdʒʌŋkʃn"
+  },
+  {
+    "name": "noun",
+    "trans": [
+      "n. 名詞（縮寫 n.）"
+    ],
+    "usphone": "naʊn",
+    "ukphone": "naʊn"
+  },
+  {
+    "name": "preposition",
+    "trans": [
+      "n. 介系詞（縮寫 prep.）"
+    ],
+    "usphone": "ˌprɛpəˈzɪʃən",
+    "ukphone": "ˌprepəˈzɪʃn"
+  },
+  {
+    "name": "pronoun",
+    "trans": [
+      "n. 代名詞（縮寫 pron.）"
+    ],
+    "usphone": "ˈproʊnaʊn",
+    "ukphone": "ˈprəʊnaʊn"
+  },
+  {
+    "name": "verb",
+    "trans": [
+      "n. 動詞（縮寫 v.）"
+    ],
+    "usphone": "vɜːrb",
+    "ukphone": "vɜːb"
+  }
+]

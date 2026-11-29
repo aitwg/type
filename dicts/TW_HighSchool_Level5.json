@@ -1,0 +1,8238 @@
+[
+  {
+    "name": "abnormal",
+    "trans": [
+      "adj. 反常的，變態的"
+    ],
+    "usphone": "æbˈnɔːrml",
+    "ukphone": "æb'nɔːml"
+  },
+  {
+    "name": "abolish",
+    "trans": [
+      "v. 廢除，廢止"
+    ],
+    "usphone": "ə'bɑlɪʃ",
+    "ukphone": "ə'bɒlɪʃ"
+  },
+  {
+    "name": "abortion",
+    "trans": [
+      "n. 人工流產，墮胎；流產"
+    ],
+    "usphone": "əˈbɔːrʃən",
+    "ukphone": "əˈbɔːʃn"
+  },
+  {
+    "name": "abrupt",
+    "trans": [
+      "adj. 突然的，意外的，粗魯"
+    ],
+    "usphone": "ə'brʌpt",
+    "ukphone": "ə'brʌpt"
+  },
+  {
+    "name": "absurd",
+    "trans": [
+      "adj. 荒謬的，怪誕不經的"
+    ],
+    "usphone": "əbˈsɝd",
+    "ukphone": "əb'sɜːd"
+  },
+  {
+    "name": "abundant",
+    "trans": [
+      "adj. 大量,豐盛的,充裕的"
+    ],
+    "usphone": "ə'bʌndənt",
+    "ukphone": "ə'bʌndənt"
+  },
+  {
+    "name": "abuse",
+    "trans": [
+      "v.（酗酒）濫用,虐待,惡語"
+    ],
+    "usphone": "ə'bjus",
+    "ukphone": "ə'bjuːz"
+  },
+  {
+    "name": "accelerate",
+    "trans": [
+      "v.（使）加速，加快"
+    ],
+    "usphone": "əkˈsɛləˌret",
+    "ukphone": "ək'seləreɪt"
+  },
+  {
+    "name": "accessible",
+    "trans": [
+      "adj. 可到達的，可接受的，易相處的）"
+    ],
+    "usphone": "ækˈsɛsəbəl",
+    "ukphone": "əkˈsesəbl"
+  },
+  {
+    "name": "accommodate",
+    "trans": [
+      "v. 容納；向…提供住處；使適應，順應"
+    ],
+    "usphone": "ə'kɑmədet",
+    "ukphone": "ə'kɒmədeɪt"
+  },
+  {
+    "name": "accommodation",
+    "trans": [
+      "n.住宿，膳宿"
+    ],
+    "usphone": "ə,kɑmə'deʃən",
+    "ukphone": "əˌkɒmə'deɪʃn"
+  },
+  {
+    "name": "accord",
+    "trans": [
+      "n./v. 相符合；相一致",
+      "一致，符合；諒解，協議",
+      "使符合；使一致；調節；授予，贈與，給予"
+    ],
+    "usphone": "ə'kɔrd",
+    "ukphone": "ə'kɔːd"
+  },
+  {
+    "name": "accounting",
+    "trans": [
+      "n.會計,會計學,記賬v.記述，報告(account的現在分詞)"
+    ],
+    "usphone": "əˈkaʊntɪŋ",
+    "ukphone": "əˈkaʊntɪŋ"
+  },
+  {
+    "name": "acknowledge",
+    "trans": [
+      "v. 承認"
+    ],
+    "usphone": "ək'nɑlɪdʒ",
+    "ukphone": "ək'nɒlɪdʒ"
+  },
+  {
+    "name": "acknowledgement",
+    "trans": [
+      "n.承認，確認,致謝，鳴謝,收條,法承認書"
+    ],
+    "usphone": "əkˈnɑːlɪdʒmənt",
+    "ukphone": "əkˈnɒlɪdʒmənt"
+  },
+  {
+    "name": "acquaint",
+    "trans": [
+      "v. 使認識，使瞭解"
+    ],
+    "usphone": "ə'kwent",
+    "ukphone": "ə'kweɪnt"
+  },
+  {
+    "name": "acquisition",
+    "trans": [
+      "n. 獲得，得到"
+    ],
+    "usphone": ",ækwɪ'zɪʃən",
+    "ukphone": "ˌækwɪ'zɪʃn"
+  },
+  {
+    "name": "activist",
+    "trans": [
+      "n.激進主義分子,積極分子,積極行動者adj.激進主義的,激進主義分子的"
+    ],
+    "usphone": "ˈæktəvɪst",
+    "ukphone": "ˈæktɪvɪst"
+  },
+  {
+    "name": "acute",
+    "trans": [
+      "adj. 十分嚴重的,（病）急性的"
+    ],
+    "usphone": "ə'kjut",
+    "ukphone": "ə'kjuːt"
+  },
+  {
+    "name": "administration",
+    "trans": [
+      "n.管理,行政部門"
+    ],
+    "usphone": "əd,mɪnɪ'streʃən",
+    "ukphone": "ədˌmɪnɪ'streɪʃn"
+  },
+  {
+    "name": "administrative",
+    "trans": [
+      "adj.管理的，行政的,行政職位,非戰鬥性行政勤務的"
+    ],
+    "usphone": "ədˈmɪnɪstreɪtɪv",
+    "ukphone": "ədˈmɪnɪstrətɪv"
+  },
+  {
+    "name": "administrator",
+    "trans": [
+      "n. 管理人；行政官"
+    ],
+    "usphone": "ədˈmɪnɪstreɪtə",
+    "ukphone": "ədˈmɪnɪstreɪtər"
+  },
+  {
+    "name": "adolescent",
+    "trans": [
+      "n. 青少年"
+    ],
+    "usphone": ",ædə'lɛsnt",
+    "ukphone": "ˌædə'lesnt"
+  },
+  {
+    "name": "adore",
+    "trans": [
+      "v. （不用於進行時）熱愛，愛慕某人"
+    ],
+    "usphone": "ə'dɔr",
+    "ukphone": "ə'dɔː"
+  },
+  {
+    "name": "adverse",
+    "trans": [
+      "adj. 不利的，有害的"
+    ],
+    "usphone": "ædˈvɚs, ˈædˌvɚs",
+    "ukphone": "'ædvɜːs"
+  },
+  {
+    "name": "advocate",
+    "trans": [
+      "v. 擁護，支持，提倡"
+    ],
+    "usphone": "ˈædvəkeɪt；-et",
+    "ukphone": "'ædvəkeɪt；-ət"
+  },
+  {
+    "name": "affection",
+    "trans": [
+      "n. 喜愛，鍾愛"
+    ],
+    "usphone": "ə'fɛkʃən",
+    "ukphone": "ə'fekʃn"
+  },
+  {
+    "name": "agenda",
+    "trans": [
+      "n. （會議）議程表，議事日程"
+    ],
+    "usphone": "ə'dʒɛndə",
+    "ukphone": "ə'dʒendə"
+  },
+  {
+    "name": "aggression",
+    "trans": [
+      "n. 侵略"
+    ],
+    "usphone": "əˈɡrɛʃən",
+    "ukphone": "əˈgreʃn"
+  },
+  {
+    "name": "agony",
+    "trans": [
+      "n. 痛苦，苦惱"
+    ],
+    "usphone": "'æɡəni",
+    "ukphone": "'ægəni"
+  },
+  {
+    "name": "agricultural",
+    "trans": [
+      "adj. 農業的"
+    ],
+    "usphone": ",ægrɪ'kʌltʃərəl",
+    "ukphone": "æɡrɪ'kʌltʃərəl"
+  },
+  {
+    "name": "aisle",
+    "trans": [
+      "n. 過道，通道"
+    ],
+    "usphone": "aɪl",
+    "ukphone": "aɪl"
+  },
+  {
+    "name": "alcoholic",
+    "trans": [
+      "adj. / n. 含酒精的，酒鬼"
+    ],
+    "usphone": "ˌælkəˈhɔːlɪk",
+    "ukphone": "ˌælkəˈhɒlɪk"
+  },
+  {
+    "name": "alien",
+    "trans": [
+      "adj./n. 外國的，外國人的；陌生的；性質不同的，不相容的",
+      "外國人，外僑；外星人"
+    ],
+    "usphone": "ˈeliən,ˈeljən",
+    "ukphone": "'eɪlɪən"
+  },
+  {
+    "name": "allergic",
+    "trans": [
+      "adj. 過敏的，厭惡"
+    ],
+    "usphone": "ə'lɝdʒɪk",
+    "ukphone": "ə'lɜːdʒɪk"
+  },
+  {
+    "name": "allergy",
+    "trans": [
+      "n.過敏性反應,反感，厭惡"
+    ],
+    "usphone": "ˈælərdʒi",
+    "ukphone": "ˈælədʒi"
+  },
+  {
+    "name": "alliance",
+    "trans": [
+      "n. 結盟，聯盟"
+    ],
+    "usphone": "ə'laɪəns",
+    "ukphone": "ə'laɪəns"
+  },
+  {
+    "name": "allocate",
+    "trans": [
+      "v. 撥給,劃歸,分配…給"
+    ],
+    "usphone": "'æləket",
+    "ukphone": "'æləkeɪt"
+  },
+  {
+    "name": "ally",
+    "trans": [
+      "n./v. 結盟，聯合",
+      "同盟國，同盟者；支持者"
+    ],
+    "usphone": "'ælaɪ",
+    "ukphone": "'ælaɪ"
+  },
+  {
+    "name": "alongside",
+    "trans": [
+      "adv. 在…旁邊,與…同時"
+    ],
+    "usphone": "ə'lɔŋ'saɪd",
+    "ukphone": "əˌlɒŋ'saɪd"
+  },
+  {
+    "name": "alter",
+    "trans": [
+      "v. 改變，變更，變動"
+    ],
+    "usphone": "'ɔltɚ",
+    "ukphone": "'ɔːltə"
+  },
+  {
+    "name": "alternate",
+    "trans": [
+      "adj./v./n. 交替的，輪流的；間隔的",
+      "輪流，交替"
+    ],
+    "usphone": "ˈɔltɚˌnet;(for adj.)ˈɔ:ltərnət",
+    "ukphone": "ˈɔ:ltəneɪt;(for adj.)ɔ:lˈtɜ:nət"
+  },
+  {
+    "name": "amend",
+    "trans": [
+      "v. 修改，修訂，改進",
+      "賠罪，賠償"
+    ],
+    "usphone": "ə'mɛnd",
+    "ukphone": "ə'mend"
+  },
+  {
+    "name": "ample",
+    "trans": [
+      "adj. 足夠的，豐裕的"
+    ],
+    "usphone": "ˈæmpəl",
+    "ukphone": "ˈæmpl"
+  },
+  {
+    "name": "analyst",
+    "trans": [
+      "n. 分析者，分析家"
+    ],
+    "usphone": "ˈænəlɪst",
+    "ukphone": "ˈænəlɪst"
+  },
+  {
+    "name": "anonymous",
+    "trans": [
+      "adj. 匿名的；無名的；無特色的"
+    ],
+    "usphone": "ə'nɑnəməs",
+    "ukphone": "ə'nɒnɪməs"
+  },
+  {
+    "name": "anticipate",
+    "trans": [
+      "v. 預料，預期，期望；先於…行動；提前使用"
+    ],
+    "usphone": "æn'tɪsə'pet",
+    "ukphone": "æn'tɪsɪpeɪt"
+  },
+  {
+    "name": "antique",
+    "trans": [
+      "n. 古董"
+    ],
+    "usphone": "æn'tik",
+    "ukphone": "æn'tiːk"
+  },
+  {
+    "name": "applause",
+    "trans": [
+      "n. 鼓掌，掌聲"
+    ],
+    "usphone": "ə'plɔz",
+    "ukphone": "ə'plɔːz"
+  },
+  {
+    "name": "appliance",
+    "trans": [
+      "n. 用具，器具，器械；家電"
+    ],
+    "usphone": "ə'plaɪəns",
+    "ukphone": "ə'plaɪəns"
+  },
+  {
+    "name": "apt",
+    "trans": [
+      "adj. 易於…的，有…傾向的；恰當的，適宜的；聰明的，反應敏捷的"
+    ],
+    "usphone": "æpt",
+    "ukphone": "æpt"
+  },
+  {
+    "name": "architect",
+    "trans": [
+      "n. 建築師，設計師"
+    ],
+    "usphone": "'ɑrkɪtɛkt",
+    "ukphone": "'ɑːkɪtekt"
+  },
+  {
+    "name": "architecture",
+    "trans": [
+      "n.建築學，建築設計，風格"
+    ],
+    "usphone": "'ɑrkə'tɛktʃɚ",
+    "ukphone": "'ɑːkɪtektʃə"
+  },
+  {
+    "name": "arena",
+    "trans": [
+      "n. 表演場地，競技場；活動場所"
+    ],
+    "usphone": "ə'rinə",
+    "ukphone": "ə'riːnə"
+  },
+  {
+    "name": "arouse",
+    "trans": [
+      "v. 引起；喚起，喚醒"
+    ],
+    "usphone": "ə'raʊz",
+    "ukphone": "ə'rauz"
+  },
+  {
+    "name": "array",
+    "trans": [
+      "n. 展示；陳列，一系列；排列，隊形；衣服，盛裝；"
+    ],
+    "usphone": "ə're",
+    "ukphone": "ə'reɪ"
+  },
+  {
+    "name": "arrogant",
+    "trans": [
+      "adj. 傲慢的，自大的"
+    ],
+    "usphone": "'ærəɡənt",
+    "ukphone": "'ærəgənt"
+  },
+  {
+    "name": "articulate",
+    "trans": [
+      "v./adj. 善於表達的，發音清晰的；表達得清楚有力的",
+      "明確有力地表達；清楚地吐，清晰地發"
+    ],
+    "usphone": "ɑr'tɪkjulet",
+    "ukphone": "ɑ:'tɪkjʊleɪt"
+  },
+  {
+    "name": "ass",
+    "trans": [
+      "n.驢子,屁股,愚蠢的人"
+    ],
+    "usphone": "æs",
+    "ukphone": "æs"
+  },
+  {
+    "name": "assault",
+    "trans": [
+      "n./v. 攻擊，襲擊"
+    ],
+    "usphone": "ə'sɔlt",
+    "ukphone": "ə'sɔːlt"
+  },
+  {
+    "name": "assert",
+    "trans": [
+      "v. 肯定地說，斷言；維護，堅持；堅持己見"
+    ],
+    "usphone": "ə'sɝt",
+    "ukphone": "ə'sɜːt"
+  },
+  {
+    "name": "assess",
+    "trans": [
+      "v.評價,評定（性質,質量）"
+    ],
+    "usphone": "ə'sɛs",
+    "ukphone": "ə'ses"
+  },
+  {
+    "name": "assessment",
+    "trans": [
+      "n. 看法，評價"
+    ],
+    "usphone": "ə'sɛsmənt",
+    "ukphone": "ə'sesmənt"
+  },
+  {
+    "name": "asset",
+    "trans": [
+      "n. 資產，財產；有價值的特性或技能，優點"
+    ],
+    "usphone": "'æsɛt",
+    "ukphone": "'æset"
+  },
+  {
+    "name": "assumption",
+    "trans": [
+      "n. 假定，假設"
+    ],
+    "usphone": "ə'sʌmpʃən",
+    "ukphone": "ə'sʌmpʃn"
+  },
+  {
+    "name": "astonish",
+    "trans": [
+      "vt. 使驚訝"
+    ],
+    "usphone": "ə'stɑnɪʃ",
+    "ukphone": "ə'stɒnɪʃ"
+  },
+  {
+    "name": "astonishment",
+    "trans": [
+      "n.驚訝，驚奇,令人驚訝的事物或人"
+    ],
+    "usphone": "əˈstɑ:nɪʃmənt",
+    "ukphone": "əˈstɒnɪʃmənt"
+  },
+  {
+    "name": "athletics",
+    "trans": [
+      "n. 田徑"
+    ],
+    "usphone": "æθ'lɛtɪks",
+    "ukphone": "æθ'letɪks"
+  },
+  {
+    "name": "attendance",
+    "trans": [
+      "n. 出席，到場，考勤"
+    ],
+    "usphone": "əˈtɛndəns",
+    "ukphone": "əˈtendəns"
+  },
+  {
+    "name": "attic",
+    "trans": [
+      "n.閣樓,頂樓,鼓室上的隱窩,飛檐矮牆，飛檐矮樓adj.文雅的，古雅的,古希臘阿蒂卡 雅典的,雅典派的"
+    ],
+    "usphone": "ˈætɪk",
+    "ukphone": "ˈætɪk"
+  },
+  {
+    "name": "attorney",
+    "trans": [
+      "n. 律師，代理人"
+    ],
+    "usphone": "ə'tɝni",
+    "ukphone": "ə'tɜːni"
+  },
+  {
+    "name": "attribute",
+    "trans": [
+      "v. 把…歸因於",
+      "屬性"
+    ],
+    "usphone": "ə'trɪbjut",
+    "ukphone": "ə'trɪbjuːt"
+  },
+  {
+    "name": "auction",
+    "trans": [
+      "n./v. 拍賣 (n&vt.)"
+    ],
+    "usphone": "'ɔkʃən",
+    "ukphone": "'ɔːkʃn"
+  },
+  {
+    "name": "authorize",
+    "trans": [
+      "v. 授權，批准"
+    ],
+    "usphone": "'ɔθəraɪz",
+    "ukphone": "'ɔːθəraɪz"
+  },
+  {
+    "name": "autonomy",
+    "trans": [
+      "n. 自治，自治權；人身自由，自主權"
+    ],
+    "usphone": "ɔ'tɑnəmi",
+    "ukphone": "ɔː'tɒnəmi"
+  },
+  {
+    "name": "awe",
+    "trans": [
+      "n.敬畏,驚懼,驚嘆vt.使敬畏,使驚懼,使驚奇"
+    ],
+    "usphone": "ɔ",
+    "ukphone": "ɔ:"
+  },
+  {
+    "name": "backyard",
+    "trans": [
+      "n.後院"
+    ],
+    "usphone": "ˌbækˈjɑ:rd",
+    "ukphone": "ˌbækˈjɑ:d"
+  },
+  {
+    "name": "ballot",
+    "trans": [
+      "n.投票,投票用紙,投票總數,投票權vi.投票表決,抽籤決定vt.使投票表決,拉選票,通過投票抽籤選出,抽籤"
+    ],
+    "usphone": "ˈbælət",
+    "ukphone": "ˈbælət"
+  },
+  {
+    "name": "ban",
+    "trans": [
+      "n. 禁令 v. 禁止；取締"
+    ],
+    "usphone": "bæn",
+    "ukphone": "bæn"
+  },
+  {
+    "name": "banner",
+    "trans": [
+      "n. 橫幅；旗，旗幟"
+    ],
+    "usphone": "'bænɚ",
+    "ukphone": "'bænə"
+  },
+  {
+    "name": "barren",
+    "trans": [
+      "adj. 貧瘠的，荒蕪的；不結果實的，不育的；無益的，沒有結果的"
+    ],
+    "usphone": "'bærən",
+    "ukphone": "'bærən"
+  },
+  {
+    "name": "batch",
+    "trans": [
+      "n. 一批，一組，一群；一批生產量"
+    ],
+    "usphone": "bætʃ",
+    "ukphone": "bætʃ"
+  },
+  {
+    "name": "behalf",
+    "trans": [
+      "n. 代表某人，為了某人"
+    ],
+    "usphone": "bɪ'hæf",
+    "ukphone": "bɪ'hɑːf"
+  },
+  {
+    "name": "belongings",
+    "trans": [
+      "n.動產,財物,家眷,親屬"
+    ],
+    "usphone": "bɪˈlɔ:ŋɪŋz",
+    "ukphone": "bɪˈlɒŋɪŋz"
+  },
+  {
+    "name": "beloved",
+    "trans": [
+      "adj./n. 所鍾愛的，所愛戴的"
+    ],
+    "usphone": "bɪ'lʌvd",
+    "ukphone": "bɪ'lʌvd"
+  },
+  {
+    "name": "beneficial",
+    "trans": [
+      "adj. 有利的，有幫助的，有用的"
+    ],
+    "usphone": ",bɛnɪ'fɪʃl",
+    "ukphone": "ˌbenɪ'fɪʃl"
+  },
+  {
+    "name": "betray",
+    "trans": [
+      "v.出賣,洩露（機密）,辜負"
+    ],
+    "usphone": "bɪ'tre",
+    "ukphone": "bɪ'treɪ"
+  },
+  {
+    "name": "beware",
+    "trans": [
+      "v.當心,提防"
+    ],
+    "usphone": "bɪˈwer",
+    "ukphone": "bɪˈweə(r)"
+  },
+  {
+    "name": "bias",
+    "trans": [
+      "n./v. 偏見，偏愛，偏斜的"
+    ],
+    "usphone": "ˈbaɪəs",
+    "ukphone": "ˈbaɪəs"
+  },
+  {
+    "name": "bid",
+    "trans": [
+      "v./ n. 出價，投標，向（某人）道別"
+    ],
+    "usphone": "bɪd",
+    "ukphone": "bɪd"
+  },
+  {
+    "name": "biological",
+    "trans": [
+      "adj. 生物的，生物學的"
+    ],
+    "usphone": "ˌbaɪəˈlɑ:dʒɪkl",
+    "ukphone": "ˌbaɪəˈlɒdʒɪkl"
+  },
+  {
+    "name": "bizarre",
+    "trans": [
+      "adj. 奇形怪狀的，怪誕的"
+    ],
+    "usphone": "bɪ'zɑr",
+    "ukphone": "bɪ'zɑː(r)"
+  },
+  {
+    "name": "blast",
+    "trans": [
+      "n./v. 爆炸，衝擊波；一陣",
+      "炸"
+    ],
+    "usphone": "blæst",
+    "ukphone": "blɑːst"
+  },
+  {
+    "name": "blur",
+    "trans": [
+      "n./v. 變模糊",
+      "模糊，模糊的東西"
+    ],
+    "usphone": "blɝ",
+    "ukphone": "blɜː"
+  },
+  {
+    "name": "blush",
+    "trans": [
+      "n./v. 臉紅 (n&vi.)"
+    ],
+    "usphone": "blʌʃ",
+    "ukphone": "blʌʃ"
+  },
+  {
+    "name": "bodyguard",
+    "trans": [
+      "n.保鏢,衛士，警衛員"
+    ],
+    "usphone": "ˈbɑ:digɑ:rd",
+    "ukphone": "ˈbɒdigɑ:d"
+  },
+  {
+    "name": "bolt",
+    "trans": [
+      "n./v. 螺栓，插銷",
+      "閂門"
+    ],
+    "usphone": "bolt",
+    "ukphone": "bəult"
+  },
+  {
+    "name": "bonus",
+    "trans": [
+      "n. 津貼，獎金，紅利"
+    ],
+    "usphone": "'bonəs",
+    "ukphone": "'bəunəs"
+  },
+  {
+    "name": "boom",
+    "trans": [
+      "n. / v. 繁榮，轟鳴，激增"
+    ],
+    "usphone": "buːm",
+    "ukphone": "buːm"
+  },
+  {
+    "name": "boost",
+    "trans": [
+      "v./n. 提高，使增長；推動，激勵；替…做廣告，宣揚",
+      "提高，增長；推動，激勵"
+    ],
+    "usphone": "bʊst",
+    "ukphone": "buːst"
+  },
+  {
+    "name": "booth",
+    "trans": [
+      "n.崗；（為某種用途而設的）亭或小隔間"
+    ],
+    "usphone": "bʊθ",
+    "ukphone": "buːð"
+  },
+  {
+    "name": "boredom",
+    "trans": [
+      "n.討厭，令人討厭的事物,無聊，無趣,厭倦"
+    ],
+    "usphone": "ˈbɔ:rdəm",
+    "ukphone": "ˈbɔ:dəm"
+  },
+  {
+    "name": "bound",
+    "trans": [
+      "adj. 被束縛的；被綁的；有義務的  v.& n. 跳躍"
+    ],
+    "usphone": "baʊnd",
+    "ukphone": "baund"
+  },
+  {
+    "name": "boundary",
+    "trans": [
+      "n. 邊界，界限"
+    ],
+    "usphone": "'baʊndri",
+    "ukphone": "'baundri"
+  },
+  {
+    "name": "boxer",
+    "trans": [
+      "n.（尤指職業）拳擊手,拳師狗,裝箱者，裝箱工"
+    ],
+    "usphone": "ˈbɑ:ksə(r)",
+    "ukphone": "ˈbɒksə(r)"
+  },
+  {
+    "name": "breakthrough",
+    "trans": [
+      "n. 重大進展，突破"
+    ],
+    "usphone": "'brek'θrʊ",
+    "ukphone": "'breɪkθruː"
+  },
+  {
+    "name": "briefcase",
+    "trans": [
+      "n. 公文包，公事包"
+    ],
+    "usphone": "'brifkes",
+    "ukphone": "'briːfkeɪs"
+  },
+  {
+    "name": "bronze",
+    "trans": [
+      "n./adj. 青銅，青銅色，古銅色；青銅製品，銅牌"
+    ],
+    "usphone": "brɑnz",
+    "ukphone": "brɒnz"
+  },
+  {
+    "name": "browse",
+    "trans": [
+      "vt.& vi.瀏覽,吃草,隨意翻閱n.瀏覽,吃草,放牧"
+    ],
+    "usphone": "braʊz",
+    "ukphone": "braʊz"
+  },
+  {
+    "name": "bruise",
+    "trans": [
+      "n./v. 青腫，挫傷；傷痕，擦痕",
+      "打青，使受淤傷；挫傷，傷害"
+    ],
+    "usphone": "bruz",
+    "ukphone": "bruːz"
+  },
+  {
+    "name": "bulk",
+    "trans": [
+      "n. 變得越來越大；使更大",
+      "物體；體積；大批"
+    ],
+    "usphone": "bʌlk",
+    "ukphone": "bʌlk"
+  },
+  {
+    "name": "bully",
+    "trans": [
+      "n./v. 恃強欺弱者",
+      "威嚇，欺負"
+    ],
+    "usphone": "'bʊli",
+    "ukphone": "'buli"
+  },
+  {
+    "name": "bureau",
+    "trans": [
+      "n. 局，司，處，社，所"
+    ],
+    "usphone": "'bjʊro",
+    "ukphone": "'bjuərəu"
+  },
+  {
+    "name": "bureaucracy",
+    "trans": [
+      "n. 官僚主義，官僚作風；官僚機構；官僚制度；官僚"
+    ],
+    "usphone": "bjʊ'rɑkrəsi",
+    "ukphone": "bjuə'rɒkrəsi"
+  },
+  {
+    "name": "burial",
+    "trans": [
+      "n. 埋葬"
+    ],
+    "usphone": "'bɛrɪəl",
+    "ukphone": "'beriəl"
+  },
+  {
+    "name": "butcher",
+    "trans": [
+      "n. vt. 肉店；屠夫 屠宰（動物）；殘殺（人）"
+    ],
+    "usphone": "ˈbʊtʃər",
+    "ukphone": "'butʃə"
+  },
+  {
+    "name": "calcium",
+    "trans": [
+      "n. 鈣"
+    ],
+    "usphone": "'kælsɪəm",
+    "ukphone": "'kælsiəm"
+  },
+  {
+    "name": "canal",
+    "trans": [
+      "n. 運河；水道"
+    ],
+    "usphone": "kə'næl",
+    "ukphone": "kə'næl"
+  },
+  {
+    "name": "canvas",
+    "trans": [
+      "n./v. 帆布；帆布畫布，油畫"
+    ],
+    "usphone": "'kænvəs",
+    "ukphone": "'kænvəs"
+  },
+  {
+    "name": "capability",
+    "trans": [
+      "n. 才能，能力，性能，容量"
+    ],
+    "usphone": "ˌkeɪpə'bɪləti",
+    "ukphone": "ˌkeɪpəˈbɪləti"
+  },
+  {
+    "name": "carbon",
+    "trans": [
+      "n. 碳"
+    ],
+    "usphone": "'kɑrbən",
+    "ukphone": "'kɑːbən"
+  },
+  {
+    "name": "carnival",
+    "trans": [
+      "n. 狂歡節；（四旬齋前的）飲宴狂歡；嘉年華（會）"
+    ],
+    "usphone": "'kɑrnɪvl",
+    "ukphone": "'kɑːnɪv(ə)l"
+  },
+  {
+    "name": "casino",
+    "trans": [
+      "n.賭場,俱樂部，娛樂場,小別墅"
+    ],
+    "usphone": "kəˈsi:noʊ",
+    "ukphone": "kəˈsi:nəʊ"
+  },
+  {
+    "name": "cathedral",
+    "trans": [
+      "n. 大教堂（天主教）"
+    ],
+    "usphone": "kə'θidrəl",
+    "ukphone": "kə'θiːdrəl"
+  },
+  {
+    "name": "caution",
+    "trans": [
+      "n. 謹慎，小心，警告"
+    ],
+    "usphone": "'kɔʃən",
+    "ukphone": "'kɔːʃn"
+  },
+  {
+    "name": "cautious",
+    "trans": [
+      "adj. 小心的，謹慎的"
+    ],
+    "usphone": "'kɔʃəs",
+    "ukphone": "'kɔːʃəs"
+  },
+  {
+    "name": "celebrity",
+    "trans": [
+      "n. 名人，知名人士；名聲，名望"
+    ],
+    "usphone": "səˈlebrəti",
+    "ukphone": "səˈlebrəti"
+  },
+  {
+    "name": "cemetery",
+    "trans": [
+      "n. 墓地，公墓"
+    ],
+    "usphone": "'sɛmə'tɛri",
+    "ukphone": "'semətri"
+  },
+  {
+    "name": "ceremony",
+    "trans": [
+      "n. 典禮，儀式，禮節"
+    ],
+    "usphone": "ˈsɛrəˌmoʊni",
+    "ukphone": "'serəməni"
+  },
+  {
+    "name": "certainty",
+    "trans": [
+      "n. 必然的事，確定的事實；確信，確實"
+    ],
+    "usphone": "'sɝtnti",
+    "ukphone": "'sɜːtnti"
+  },
+  {
+    "name": "certificate",
+    "trans": [
+      "n. 證明，證明書"
+    ],
+    "usphone": "sɚˈtɪfɪkɪt; (for v.,) sɚˈtɪfɪˌket",
+    "ukphone": "sə'tɪfɪkət"
+  },
+  {
+    "name": "chaos",
+    "trans": [
+      "n. 混亂，雜亂，紊亂"
+    ],
+    "usphone": "'keɑs",
+    "ukphone": "'keɪɒs"
+  },
+  {
+    "name": "chapel",
+    "trans": [
+      "n. 小教堂，祈禱室"
+    ],
+    "usphone": "'tʃæpl",
+    "ukphone": "'tʃæpl"
+  },
+  {
+    "name": "characterize",
+    "trans": [
+      "v. 成為…的特徵，以…為特徵；描繪的特性，描述"
+    ],
+    "usphone": "'kærəktə'raɪz",
+    "ukphone": "'kærəktəraɪz"
+  },
+  {
+    "name": "chef",
+    "trans": [
+      "n. 廚師長，主廚"
+    ],
+    "usphone": "ʃɛf",
+    "ukphone": "ʃef"
+  },
+  {
+    "name": "choir",
+    "trans": [
+      "n. 合唱團，教堂的唱詩班"
+    ],
+    "usphone": "'kwaɪɚ",
+    "ukphone": "'kwaɪə"
+  },
+  {
+    "name": "chord",
+    "trans": [
+      "n. 和弦，和音；弦，心弦"
+    ],
+    "usphone": "kɔrd",
+    "ukphone": "kɔːd"
+  },
+  {
+    "name": "chore",
+    "trans": [
+      "n.零星工作（尤指家常雜務）,令人討厭的或繁重的工作"
+    ],
+    "usphone": "tʃɔ:r",
+    "ukphone": "tʃɔ:(r)"
+  },
+  {
+    "name": "chronic",
+    "trans": [
+      "adj. 慢性的，久病的；長久的，不斷的；積習難改的"
+    ],
+    "usphone": "'krɑnɪk",
+    "ukphone": "'krɒnɪk"
+  },
+  {
+    "name": "chubby",
+    "trans": [
+      "adj.胖乎乎的，圓胖的，豐滿的"
+    ],
+    "usphone": "ˈtʃʌbi",
+    "ukphone": "ˈtʃʌbi"
+  },
+  {
+    "name": "chunk",
+    "trans": [
+      "n. 厚片，大塊；相當大的部分"
+    ],
+    "usphone": "tʃʌŋk",
+    "ukphone": "tʃʌŋk"
+  },
+  {
+    "name": "circuit",
+    "trans": [
+      "n. 環形路線，巡回賽"
+    ],
+    "usphone": "'sɝkɪt",
+    "ukphone": "'sɜːkɪt"
+  },
+  {
+    "name": "cite",
+    "trans": [
+      "v. 引用，引證；傳喚，傳訊；表彰，嘉獎"
+    ],
+    "usphone": "saɪt",
+    "ukphone": "saɪt"
+  },
+  {
+    "name": "citizenship",
+    "trans": [
+      "n. 公民的身份, 公民的職責和權力"
+    ],
+    "usphone": "'sɪtɪzənʃɪp",
+    "ukphone": "'sɪtɪzənʃɪp"
+  },
+  {
+    "name": "civic",
+    "trans": [
+      "adj.城市的,公民的，市民的"
+    ],
+    "usphone": "ˈsɪvɪk",
+    "ukphone": "ˈsɪvɪk"
+  },
+  {
+    "name": "clarity",
+    "trans": [
+      "n. 清楚，明晰"
+    ],
+    "usphone": "'klærəti",
+    "ukphone": "'klærəti"
+  },
+  {
+    "name": "clause",
+    "trans": [
+      "n. 條款；從句，分句"
+    ],
+    "usphone": "klɔz",
+    "ukphone": "klɔːz"
+  },
+  {
+    "name": "cling",
+    "trans": [
+      "v. 緊緊抓住；黏著，挨近；依附，依戀；堅持，墨守，忠實於"
+    ],
+    "usphone": "klɪŋ",
+    "ukphone": "klɪŋ"
+  },
+  {
+    "name": "clinical",
+    "trans": [
+      "adj. 臨床的，診所的"
+    ],
+    "usphone": "ˈklɪnɪkəl",
+    "ukphone": "ˈklɪnɪkl"
+  },
+  {
+    "name": "cluster",
+    "trans": [
+      "n./v. 群集，叢生",
+      "串，簇；群，組",
+      "使群集，集中"
+    ],
+    "usphone": "'klʌstɚ",
+    "ukphone": "'klʌstə"
+  },
+  {
+    "name": "cocaine",
+    "trans": [
+      "n. 可卡因，古柯鹼"
+    ],
+    "usphone": "ko'ken",
+    "ukphone": "kəu'keɪn"
+  },
+  {
+    "name": "coffin",
+    "trans": [
+      "n.棺材,蹄槽vt.收殮"
+    ],
+    "usphone": "ˈkɔ:fɪn",
+    "ukphone": "ˈkɒfɪn"
+  },
+  {
+    "name": "cognitive",
+    "trans": [
+      "adj. 認知的，認識能力的"
+    ],
+    "usphone": "'kɑɡnətɪv",
+    "ukphone": "'kɒgnətɪv"
+  },
+  {
+    "name": "coherent",
+    "trans": [
+      "adj. 條理清楚的，連貫的；一致的，協調的"
+    ],
+    "usphone": "ko'hɪrənt",
+    "ukphone": "kəu'hɪərənt"
+  },
+  {
+    "name": "coincidence",
+    "trans": [
+      "n. 巧合，巧事"
+    ],
+    "usphone": "ko'ɪnsɪdəns",
+    "ukphone": "kəu'ɪnsɪdəns"
+  },
+  {
+    "name": "collaboration",
+    "trans": [
+      "n. 合作，協作；勾結"
+    ],
+    "usphone": "kə,læbə'reʃən",
+    "ukphone": "kəˌlæbə'reɪʃn"
+  },
+  {
+    "name": "collective",
+    "trans": [
+      "adj./n. 集體的，集合性的",
+      "團體，集體"
+    ],
+    "usphone": "kə'lɛktɪv",
+    "ukphone": "kə'lektɪv"
+  },
+  {
+    "name": "collector",
+    "trans": [
+      "n.收藏家，採集者,收集器,收稅員,電子學 集流器"
+    ],
+    "usphone": "kəˈlɛktɚ",
+    "ukphone": "kəˈlektə(r)"
+  },
+  {
+    "name": "colonial",
+    "trans": [
+      "adj./n. 殖民地的"
+    ],
+    "usphone": "kə'lonɪəl",
+    "ukphone": "kə'ləuniəl"
+  },
+  {
+    "name": "columnist",
+    "trans": [
+      "n.專欄作家"
+    ],
+    "usphone": "ˈkɑ:ləmnɪst",
+    "ukphone": "ˈkɒləmnɪst"
+  },
+  {
+    "name": "combat",
+    "trans": [
+      "n./v. 戰爭，鬥爭，格鬥",
+      "與…鬥爭，與…戰鬥"
+    ],
+    "usphone": "'kɑmbæt",
+    "ukphone": "'kɒmbæt"
+  },
+  {
+    "name": "comedian",
+    "trans": [
+      "n.喜劇演員，丑角,滑稽的人"
+    ],
+    "usphone": "kəˈmidiən",
+    "ukphone": "kəˈmi:diən"
+  },
+  {
+    "name": "commentary",
+    "trans": [
+      "n. 實況報道，解說詞；評論，評論文章"
+    ],
+    "usphone": "'kɑməntɛri",
+    "ukphone": "'kɒməntri"
+  },
+  {
+    "name": "commentator",
+    "trans": [
+      "n.（電台的）時事評論員，實況廣播報導員,註解者，注釋者,評論員，解說員,主持解釋宗教儀式的非教士"
+    ],
+    "usphone": "ˈkɑ:mənteɪtə(r)",
+    "ukphone": "ˈkɒmənteɪtə(r)"
+  },
+  {
+    "name": "commission",
+    "trans": [
+      "n./v. 委任狀；委員會；傭金，回扣；授權，委託",
+      "委任，委託"
+    ],
+    "usphone": "kə'mɪʃən",
+    "ukphone": "kə'mɪʃn"
+  },
+  {
+    "name": "commitment",
+    "trans": [
+      "n. 承諾,允諾,承擔"
+    ],
+    "usphone": "kə'mɪtmənt",
+    "ukphone": "kə'mɪtmənt"
+  },
+  {
+    "name": "commodity",
+    "trans": [
+      "n. 商品，貨物"
+    ],
+    "usphone": "kə'mɑdəti",
+    "ukphone": "kə'mɒdəti"
+  },
+  {
+    "name": "communism",
+    "trans": [
+      "n. 共產主義"
+    ],
+    "usphone": "'kɑmjʊ'nɪzəm",
+    "ukphone": "'kɒmjʊnɪz(ə)m"
+  },
+  {
+    "name": "communist",
+    "trans": [
+      "n. 共產主義者 a. 共產黨的；共產主義的"
+    ],
+    "usphone": "ˈkɑ:mjənɪst",
+    "ukphone": "ˈkɒmjənɪst"
+  },
+  {
+    "name": "commute",
+    "trans": [
+      "v. 乘公車上下班，經常乘車往返於兩地",
+      "減；折合，折償；上下班交通"
+    ],
+    "usphone": "kə'mjʊt",
+    "ukphone": "kə'mjuːt"
+  },
+  {
+    "name": "commuter",
+    "trans": [
+      "n.（遠距離）上下班往返的人"
+    ],
+    "usphone": "kəˈmjutɚ",
+    "ukphone": "kəˈmju:tə(r)"
+  },
+  {
+    "name": "compact",
+    "trans": [
+      "adj./n./v. 緊湊的，小巧的；堅實的",
+      "把…壓實，使堅實['kɔmpækt]",
+      "契約，合同"
+    ],
+    "usphone": "'kɑmpækt",
+    "ukphone": "kəm'pækt"
+  },
+  {
+    "name": "comparable",
+    "trans": [
+      "adj. 可比較的；類似的；比得上的"
+    ],
+    "usphone": "'kɑmpərəbl",
+    "ukphone": "'kɒmpərəbl"
+  },
+  {
+    "name": "compassion",
+    "trans": [
+      "n. 同情，憐憫"
+    ],
+    "usphone": "kəm'pæʃən",
+    "ukphone": "kəm'pæʃn"
+  },
+  {
+    "name": "compassionate",
+    "trans": [
+      "adj.有同情心的,表示憐憫的v.同情,憐憫"
+    ],
+    "usphone": "kəmˈpæʃənɪt",
+    "ukphone": "kəmˈpæʃənət"
+  },
+  {
+    "name": "compatible",
+    "trans": [
+      "adj. 兼容的；能和睦相處的，合得來的"
+    ],
+    "usphone": "kəm'pætəbl",
+    "ukphone": "kəm'pætəbl"
+  },
+  {
+    "name": "compel",
+    "trans": [
+      "v. 強迫，迫使屈服"
+    ],
+    "usphone": "kəm'pɛl",
+    "ukphone": "kəm'pel"
+  },
+  {
+    "name": "compensate",
+    "trans": [
+      "v. 補償，彌補"
+    ],
+    "usphone": "'kɑmpɛnset",
+    "ukphone": "'kɒmpenseɪt"
+  },
+  {
+    "name": "compensation",
+    "trans": [
+      "n. 補償，賠償"
+    ],
+    "usphone": ",kɑmpɛn'seʃən",
+    "ukphone": "ˌkɒmpen'seɪʃn"
+  },
+  {
+    "name": "competence",
+    "trans": [
+      "n.能力,勝任,管轄權"
+    ],
+    "usphone": "'kɑmpɪtəns",
+    "ukphone": "'kɒmpɪtəns"
+  },
+  {
+    "name": "competent",
+    "trans": [
+      "adj. 有能力的，能勝任的"
+    ],
+    "usphone": "'kɑmpɪtənt",
+    "ukphone": "'kɒmpɪtənt"
+  },
+  {
+    "name": "complexity",
+    "trans": [
+      "n. 複雜，複雜性"
+    ],
+    "usphone": "kəmˈplɛksɪti",
+    "ukphone": "kəmˈpleksəti"
+  },
+  {
+    "name": "compliance",
+    "trans": [
+      "n.服從，聽從,承諾,柔軟度,順度"
+    ],
+    "usphone": "kəmˈplaɪəns",
+    "ukphone": "kəmˈplaɪəns"
+  },
+  {
+    "name": "complication",
+    "trans": [
+      "n. 困難，難題；併發症"
+    ],
+    "usphone": ",kɑmplɪ'keʃən",
+    "ukphone": "ˌkɒmplɪ'keɪʃn"
+  },
+  {
+    "name": "compliment",
+    "trans": [
+      "n./v. 贊美，恭維；致意，問候",
+      "贊美，恭維"
+    ],
+    "usphone": "ˈkɑːmplɪmənt",
+    "ukphone": "'kɒmplɪmənt"
+  },
+  {
+    "name": "comply",
+    "trans": [
+      "v. 遵從，依從，服從"
+    ],
+    "usphone": "kəm'plaɪ",
+    "ukphone": "kəm'plaɪ"
+  },
+  {
+    "name": "component",
+    "trans": [
+      "n. 組成部分，部件"
+    ],
+    "usphone": "kəm'ponənt",
+    "ukphone": "kəm'pəunənt"
+  },
+  {
+    "name": "compound",
+    "trans": [
+      "n./v./adj. 復合的，化合的",
+      "化合物，復合物；復合詞",
+      "使惡化，加重；使化合，使合成"
+    ],
+    "usphone": "'kɑmpaʊnd",
+    "ukphone": "'kɒmpaʊnd"
+  },
+  {
+    "name": "comprehend",
+    "trans": [
+      "vt.理解，領會,包含"
+    ],
+    "usphone": "ˌkɑ:mprɪˈhend",
+    "ukphone": "ˌkɒmprɪˈhend"
+  },
+  {
+    "name": "comprehension",
+    "trans": [
+      "n. 理解"
+    ],
+    "usphone": ",kɑmprɪ'hɛnʃən",
+    "ukphone": "ˌkɒmprɪ'henʃn"
+  },
+  {
+    "name": "comprise",
+    "trans": [
+      "v. 包含，包括，構成"
+    ],
+    "usphone": "kəm'praɪz",
+    "ukphone": "kəm'praɪz"
+  },
+  {
+    "name": "compromise",
+    "trans": [
+      "v. 妥協,折中,讓步"
+    ],
+    "usphone": "'kɑmprəmaɪz",
+    "ukphone": "'kɒmprəmaɪz"
+  },
+  {
+    "name": "compulsory",
+    "trans": [
+      "adj. 強制的,必須做的"
+    ],
+    "usphone": "kəmˈpʌlsərɪ",
+    "ukphone": "kəm'pʌlsəri"
+  },
+  {
+    "name": "conceal",
+    "trans": [
+      "v. 把…隱藏起來，掩蓋，隱瞞"
+    ],
+    "usphone": "kən'sil",
+    "ukphone": "kən'siːl"
+  },
+  {
+    "name": "concede",
+    "trans": [
+      "v. 承認，承認…為真；承認失敗；允許，讓予；讓步，認輸"
+    ],
+    "usphone": "kən'sid",
+    "ukphone": "kən'siːd"
+  },
+  {
+    "name": "conceive",
+    "trans": [
+      "v. 構想出，設想；懷孕",
+      "想出，認為；懷"
+    ],
+    "usphone": "kən'siv",
+    "ukphone": "kən'siːv"
+  },
+  {
+    "name": "conception",
+    "trans": [
+      "n. 思想，觀念，概念；構想，設想；懷孕"
+    ],
+    "usphone": "kən'sɛpʃən",
+    "ukphone": "kən'sepʃn"
+  },
+  {
+    "name": "condemn",
+    "trans": [
+      "v. 譴責，指責，宣判"
+    ],
+    "usphone": "kən'dɛm",
+    "ukphone": "kən'dem"
+  },
+  {
+    "name": "conduct",
+    "trans": [
+      "vt. 引導，帶領"
+    ],
+    "usphone": "kən'dʌkt",
+    "ukphone": "'kɒndʌkt"
+  },
+  {
+    "name": "confession",
+    "trans": [
+      "n.承認，自首,懺悔,供認狀,信條，教義"
+    ],
+    "usphone": "kənˈfɛʃən",
+    "ukphone": "kənˈfeʃn"
+  },
+  {
+    "name": "confidential",
+    "trans": [
+      "adj. 機密的，保密的"
+    ],
+    "usphone": ",kɑnfɪ'dɛnʃl",
+    "ukphone": "ˌkɒnfɪ'denʃl"
+  },
+  {
+    "name": "confine",
+    "trans": [
+      "v. 限制，使局限；使不外出，禁閉"
+    ],
+    "usphone": "kən'faɪn",
+    "ukphone": "kən'faɪn"
+  },
+  {
+    "name": "conform",
+    "trans": [
+      "v. 遵守，適應；順從；相似，一致，符合"
+    ],
+    "usphone": "kən'fɔrm",
+    "ukphone": "kən'fɔːm"
+  },
+  {
+    "name": "confront",
+    "trans": [
+      "v. 迎面遇到，遭遇；勇敢地面對，正視；使對質，使當面對證"
+    ],
+    "usphone": "kən'frʌnt",
+    "ukphone": "kən'frʌnt"
+  },
+  {
+    "name": "confrontation",
+    "trans": [
+      "n.對抗,面對,遭遇,對峙"
+    ],
+    "usphone": "ˌkɑ:nfrənˈteɪʃn",
+    "ukphone": "ˌkɒnfrʌnˈteɪʃn"
+  },
+  {
+    "name": "consecutive",
+    "trans": [
+      "adj. 連續的，連貫的"
+    ],
+    "usphone": "kən'sɛkjətɪv",
+    "ukphone": "kən'sekjətɪv"
+  },
+  {
+    "name": "consensus",
+    "trans": [
+      "n. 一致的意見，共識"
+    ],
+    "usphone": "kən'sɛnsəs",
+    "ukphone": "kən'sensəs"
+  },
+  {
+    "name": "consent",
+    "trans": [
+      "n./v. 同意",
+      "同意，贊成"
+    ],
+    "usphone": "kən'sɛnt",
+    "ukphone": "kən'sent"
+  },
+  {
+    "name": "conservation",
+    "trans": [
+      "n. n 保存；（自然資源的）保護，管理"
+    ],
+    "usphone": ",kɑnsɚ'veʃən",
+    "ukphone": "ˌkɒnsə'veɪʃn"
+  },
+  {
+    "name": "considerate",
+    "trans": [
+      "adj. 體貼的"
+    ],
+    "usphone": "kənˈsɪdərɪt",
+    "ukphone": "kən'sɪdərət"
+  },
+  {
+    "name": "constitutional",
+    "trans": [
+      "adj.憲法的，符合憲法的,本質的,體質上的,保健的n.保健運動,保健散步"
+    ],
+    "usphone": "ˌkɑ:nstəˈtu:ʃənl",
+    "ukphone": "ˌkɒnstɪˈtju:ʃənl"
+  },
+  {
+    "name": "constraint",
+    "trans": [
+      "n. 約束，拘束，態度不自然，強制"
+    ],
+    "usphone": "kənˈstrent",
+    "ukphone": "kənˈstreɪnt"
+  },
+  {
+    "name": "consultation",
+    "trans": [
+      "n.商議，磋商,商討會,醫會診,請教，咨詢"
+    ],
+    "usphone": "ˌkɑ:nslˈteɪʃn",
+    "ukphone": "ˌkɒnslˈteɪʃn"
+  },
+  {
+    "name": "consumption",
+    "trans": [
+      "n. 消耗，消費"
+    ],
+    "usphone": "kən'sʌmpʃən",
+    "ukphone": "kən'sʌmpʃn"
+  },
+  {
+    "name": "contagious",
+    "trans": [
+      "adj.有傳染性的,傳染病的,有感染力的,會蔓延的"
+    ],
+    "usphone": "kənˈtedʒəs",
+    "ukphone": "kənˈteɪdʒəs"
+  },
+  {
+    "name": "contaminate",
+    "trans": [
+      "v. 弄髒，污染"
+    ],
+    "usphone": "kən'tæmɪnet",
+    "ukphone": "kən'tæmɪneɪt"
+  },
+  {
+    "name": "contemplate",
+    "trans": [
+      "v. 盤算，計議；思量，對…周密考慮；注視，凝視"
+    ],
+    "usphone": "'kɑntəmplet",
+    "ukphone": "'kɒntempleɪt"
+  },
+  {
+    "name": "contemporary",
+    "trans": [
+      "adj. 屬同時期的，同一時代的"
+    ],
+    "usphone": "kən'tɛmpərɛri",
+    "ukphone": "kən'temprəri"
+  },
+  {
+    "name": "contempt",
+    "trans": [
+      "n. 輕視，蔑視"
+    ],
+    "usphone": "kən'tɛmpt",
+    "ukphone": "kən'tempt"
+  },
+  {
+    "name": "contend",
+    "trans": [
+      "v. 爭奪，競爭；搏鬥，爭鬥",
+      "聲稱，主張"
+    ],
+    "usphone": "kən'tɛnd",
+    "ukphone": "kən'tend"
+  },
+  {
+    "name": "continental",
+    "trans": [
+      "adj.大陸的，大陸性的，歐洲大陸的,〈美〉（獨立戰爭時）美洲殖民地的n.歐洲大陸人,〈美〉（獨立戰爭中的）美國兵紙幣,〈美俚〉（起源於英國的）歐洲大陸發式"
+    ],
+    "usphone": "ˌkɑ:ntɪˈnentl",
+    "ukphone": "ˌkɒntɪˈnentl"
+  },
+  {
+    "name": "contractor",
+    "trans": [
+      "n.訂約人，承包人,收縮物"
+    ],
+    "usphone": "kənˈtræktər",
+    "ukphone": "kənˈtræktə(r)"
+  },
+  {
+    "name": "contradiction",
+    "trans": [
+      "n. 矛盾，不一致；否認，反駁"
+    ],
+    "usphone": ",kɑntrə'dɪkʃən",
+    "ukphone": "ˌkɒntrə'dɪkʃn"
+  },
+  {
+    "name": "controversial",
+    "trans": [
+      "adj. 引起爭論的,有爭議的"
+    ],
+    "usphone": ",kɑntrə'vɝʃl",
+    "ukphone": "ˌkɒntrə'vɜːʃl"
+  },
+  {
+    "name": "controversy",
+    "trans": [
+      "n. 爭論，辯論"
+    ],
+    "usphone": "ˈkɑntrəvɝsɪ",
+    "ukphone": "'kɒntrəvɜːsi"
+  },
+  {
+    "name": "conversion",
+    "trans": [
+      "n. 轉變，變換；改變信仰，皈依"
+    ],
+    "usphone": "kən'vɝʒn",
+    "ukphone": "kən'vɜːʃn"
+  },
+  {
+    "name": "convert",
+    "trans": [
+      "v. 轉變，轉化；改變"
+    ],
+    "usphone": "kən'vɝt",
+    "ukphone": "kən'vɜːt"
+  },
+  {
+    "name": "convict",
+    "trans": [
+      "v./n. 證明…有罪，宣判…有罪",
+      "囚犯"
+    ],
+    "usphone": "kən'vɪkt",
+    "ukphone": "kən'vɪkt"
+  },
+  {
+    "name": "conviction",
+    "trans": [
+      "n. 確信；堅定的信仰；說服，信服；定罪，判罪"
+    ],
+    "usphone": "kən'vɪkʃən",
+    "ukphone": "kən'vɪkʃn"
+  },
+  {
+    "name": "coordinate",
+    "trans": [
+      "v./n./adj. 同等的，並列的",
+      "協調，調節",
+      "坐標"
+    ],
+    "usphone": "ko'ɔrdɪnet",
+    "ukphone": "kəʊ'ɔ:dɪneɪt"
+  },
+  {
+    "name": "copyright",
+    "trans": [
+      "n./v. 版權"
+    ],
+    "usphone": "'kɑpɪraɪt",
+    "ukphone": "'kɒpiraɪt"
+  },
+  {
+    "name": "core",
+    "trans": [
+      "n. 果實的心；核心，要點"
+    ],
+    "usphone": "kɔr",
+    "ukphone": "kɔː"
+  },
+  {
+    "name": "corporate",
+    "trans": [
+      "adj. 法人團體的，公司的；全體的，共同的"
+    ],
+    "usphone": "ˈkɔːrpərət",
+    "ukphone": "'kɔːpərɪət"
+  },
+  {
+    "name": "corporation",
+    "trans": [
+      "n. （大）公司"
+    ],
+    "usphone": ",kɔrpə'reʃən",
+    "ukphone": "ˌkɔːpə'reɪʃn"
+  },
+  {
+    "name": "correlation",
+    "trans": [
+      "n.相互關係,相關性"
+    ],
+    "usphone": "ˌkɔ:rəˈleɪʃn",
+    "ukphone": "ˌkɒrəˈleɪʃn"
+  },
+  {
+    "name": "correspondent",
+    "trans": [
+      "n. 通訊員，記者"
+    ],
+    "usphone": ",kɔrə'spɑndənt",
+    "ukphone": "ˌkɒrə'spɒndənt"
+  },
+  {
+    "name": "corridor",
+    "trans": [
+      "n. 走廊，迴廊，通路"
+    ],
+    "usphone": "'kɔrɪdɔr",
+    "ukphone": "'kɒrɪdɔː"
+  },
+  {
+    "name": "corrupt",
+    "trans": [
+      "adj. / v. 貪污的，腐敗的，使腐化，墮落"
+    ],
+    "usphone": "kə'rʌpt",
+    "ukphone": "kə'rʌpt"
+  },
+  {
+    "name": "corruption",
+    "trans": [
+      "n.腐敗,貪污,賄賂,變體"
+    ],
+    "usphone": "kəˈrʌpʃən",
+    "ukphone": "kəˈrʌpʃn"
+  },
+  {
+    "name": "counsel",
+    "trans": [
+      "n./v. 律師，法律顧問；忠告，勸告",
+      "勸告，提議"
+    ],
+    "usphone": "'kaʊnsl",
+    "ukphone": "'kaunsl"
+  },
+  {
+    "name": "counselor",
+    "trans": [
+      "n.顧問,<律>律師,（使館等的）參贊,（協助學生解決問題的）指導老師"
+    ],
+    "usphone": "ˈkaʊnsələr",
+    "ukphone": "'kaʊnsələ"
+  },
+  {
+    "name": "courteous",
+    "trans": [
+      "adj.有禮貌的,謙恭的,殷勤的,客氣"
+    ],
+    "usphone": "ˈkɜ:rtiəs",
+    "ukphone": "ˈkɜ:tiəs"
+  },
+  {
+    "name": "coverage",
+    "trans": [
+      "n. 新聞報道；覆蓋範圍"
+    ],
+    "usphone": "'kʌvərɪdʒ",
+    "ukphone": "'kʌvərɪdʒ"
+  },
+  {
+    "name": "credibility",
+    "trans": [
+      "n.可靠性，可信性,確實性"
+    ],
+    "usphone": "ˌkrɛdəˈbɪlɪti",
+    "ukphone": "ˌkredəˈbɪləti"
+  },
+  {
+    "name": "creek",
+    "trans": [
+      "n.<英>小灣,<美>小河，小溪,〈廢〉彎曲狹窄的通路,克里克人，克里克語"
+    ],
+    "usphone": "krɪk",
+    "ukphone": "kri:k"
+  },
+  {
+    "name": "cripple",
+    "trans": [
+      "v./n. 跛子；殘疾人",
+      "使跛；使殘疾"
+    ],
+    "usphone": "'krɪpl",
+    "ukphone": "'krɪpl"
+  },
+  {
+    "name": "criterion",
+    "trans": [
+      "n. 標準，准則"
+    ],
+    "usphone": "kraɪˈtɪriən",
+    "ukphone": "kraɪ'tɪəriən"
+  },
+  {
+    "name": "criteria",
+    "trans": [
+      "n.（批評、判斷等的）標準，准則( criterion的名詞複數 ),(criterion的複數)"
+    ],
+    "usphone": "kraɪˈtɪrɪə",
+    "ukphone": "kraɪ'tɪərɪə"
+  },
+  {
+    "name": "crucial",
+    "trans": [
+      "adj. 至關重要的，決定性的"
+    ],
+    "usphone": "'krʊʃəl",
+    "ukphone": "'kruːʃl"
+  },
+  {
+    "name": "crude",
+    "trans": [
+      "adj. 簡陋的，天然的；粗魯的，粗俗的"
+    ],
+    "usphone": "krud",
+    "ukphone": "kruːd"
+  },
+  {
+    "name": "cruise",
+    "trans": [
+      "n./v. 航游，巡航；緩慢巡行",
+      "航游，游弋"
+    ],
+    "usphone": "krʊz",
+    "ukphone": "kruːz"
+  },
+  {
+    "name": "crystal",
+    "trans": [
+      "n./adj. 水晶，結晶體，晶粒"
+    ],
+    "usphone": "'krɪstl",
+    "ukphone": "'krɪstl"
+  },
+  {
+    "name": "cuisine",
+    "trans": [
+      "n. 飯菜，佳餚"
+    ],
+    "usphone": "kwɪ'zin",
+    "ukphone": "kwɪ'ziːn"
+  },
+  {
+    "name": "currency",
+    "trans": [
+      "n. 貨幣；現金"
+    ],
+    "usphone": "ˈkɜrənsi",
+    "ukphone": "'kʌrənsi"
+  },
+  {
+    "name": "curriculum",
+    "trans": [
+      "n.（學校的）全部課程"
+    ],
+    "usphone": "kə'rɪkjələm",
+    "ukphone": "kə'rɪkjələm"
+  },
+  {
+    "name": "custody",
+    "trans": [
+      "n.監管,拘留，羈押,撫養權，監護權"
+    ],
+    "usphone": "ˈkʌstədi",
+    "ukphone": "ˈkʌstədi"
+  },
+  {
+    "name": "customs",
+    "trans": [
+      "n. 海關，關稅"
+    ],
+    "usphone": "ˈkʌstəmz",
+    "ukphone": "ˈkʌstəmz"
+  },
+  {
+    "name": "deadly",
+    "trans": [
+      "adj./adv. 非常，極度地",
+      "致死的，致命的；不共戴天的；極度的，十足的"
+    ],
+    "usphone": "'dɛdli",
+    "ukphone": "'dedli"
+  },
+  {
+    "name": "debris",
+    "trans": [
+      "n.碎片，殘骸,殘渣,地岩屑,垃圾，破片"
+    ],
+    "usphone": "dəˈbri:",
+    "ukphone": "ˈdebri:"
+  },
+  {
+    "name": "debut",
+    "trans": [
+      "n.初次露面，初次表演，首次出場，處女秀v.初次表演，初次登台adj.首張的，首場的，首次的"
+    ],
+    "usphone": "ˈdeˌbju",
+    "ukphone": "'deɪbju:"
+  },
+  {
+    "name": "decay",
+    "trans": [
+      "n./v. 腐爛；衰敗",
+      "腐爛"
+    ],
+    "usphone": "dɪ'ke",
+    "ukphone": "dɪ'keɪ"
+  },
+  {
+    "name": "deceive",
+    "trans": [
+      "v. 欺騙，蒙蔽，行騙"
+    ],
+    "usphone": "dɪ'siv",
+    "ukphone": "dɪ'siːv"
+  },
+  {
+    "name": "decent",
+    "trans": [
+      "adj. 像樣的，過得去的，體面的；寬厚的，大方的；正派的；合乎禮儀的，得體的"
+    ],
+    "usphone": "'disnt",
+    "ukphone": "'diːsnt"
+  },
+  {
+    "name": "declaration",
+    "trans": [
+      "n. 宣佈，宣告；宣言，聲明；申報"
+    ],
+    "usphone": ",dɛklə'reʃən",
+    "ukphone": "ˌdeklə'reɪʃn"
+  },
+  {
+    "name": "decline",
+    "trans": [
+      "v. 減少,下降,衰退,謝絕"
+    ],
+    "usphone": "dɪ'klaɪn",
+    "ukphone": "dɪ'klaɪn"
+  },
+  {
+    "name": "dedicate",
+    "trans": [
+      "v. 題獻詞於上；把獻給，把用於"
+    ],
+    "usphone": "'dɛdɪket",
+    "ukphone": "'dedɪkeɪt"
+  },
+  {
+    "name": "defendant",
+    "trans": [
+      "n. 被告"
+    ],
+    "usphone": "dɪ'fɛndənt",
+    "ukphone": "dɪ'fendənt"
+  },
+  {
+    "name": "deficit",
+    "trans": [
+      "n. 赤字，虧空，虧損"
+    ],
+    "usphone": "'dɛfəsɪt",
+    "ukphone": "'defɪsɪt"
+  },
+  {
+    "name": "defy",
+    "trans": [
+      "v. 違抗，蔑視；使成為不可能；惹，激"
+    ],
+    "usphone": "'difaɪ",
+    "ukphone": "dɪ'faɪ"
+  },
+  {
+    "name": "delegate",
+    "trans": [
+      "n./v. 代表，代表團成員",
+      "委派…為代表；授 ，把…委託給"
+    ],
+    "usphone": "ˈdɛləgɪt; (for v.,) ˈdɛləˌgeɪt",
+    "ukphone": "ˈdɛlɪˌɡeɪt; -ɡɪt; (for v.,) ˈdɛlɪˌɡeɪt"
+  },
+  {
+    "name": "delegation",
+    "trans": [
+      "n.代表（團）,委派,授權"
+    ],
+    "usphone": "ˌdɛlɪˈɡeʃən",
+    "ukphone": "ˌdelɪˈgeɪʃn"
+  },
+  {
+    "name": "deliberate",
+    "trans": [
+      "adj./v. 故意的，蓄意的；慎重的，深思熟慮的",
+      "仔細考慮，思考"
+    ],
+    "usphone": "dɪ'lɪbərət",
+    "ukphone": "dɪ'lɪb(ə)rət"
+  },
+  {
+    "name": "democrat",
+    "trans": [
+      "adj.美國民主黨的n.美國民主黨人"
+    ],
+    "usphone": "ˈdɛməkræt",
+    "ukphone": "ˈdeməkræt"
+  },
+  {
+    "name": "denial",
+    "trans": [
+      "n. 否認；拒絕，拒絕給予"
+    ],
+    "usphone": "dɪ'naɪəl",
+    "ukphone": "dɪ'naɪəl"
+  },
+  {
+    "name": "density",
+    "trans": [
+      "n. 密集，稠密；密度"
+    ],
+    "usphone": "'dɛnsəti",
+    "ukphone": "'densəti"
+  },
+  {
+    "name": "depict",
+    "trans": [
+      "v. 描繪，描述"
+    ],
+    "usphone": "dɪ'pɪkt",
+    "ukphone": "dɪ'pɪkt"
+  },
+  {
+    "name": "deploy",
+    "trans": [
+      "vt.&vi.（尤指軍事行動）使展開,施展,有效地利用"
+    ],
+    "usphone": "dɪˈplɔɪ",
+    "ukphone": "dɪˈplɔɪ"
+  },
+  {
+    "name": "depress",
+    "trans": [
+      "v. 使沮喪；使不景氣；削弱，抑制"
+    ],
+    "usphone": "dɪ'prɛs",
+    "ukphone": "dɪ'pres"
+  },
+  {
+    "name": "deputy",
+    "trans": [
+      "n. 副職，副手；代表，代理人"
+    ],
+    "usphone": "'dɛpjuti",
+    "ukphone": "'depjuti"
+  },
+  {
+    "name": "derive",
+    "trans": [
+      "v. 取得；起源"
+    ],
+    "usphone": "dɪ'raɪv",
+    "ukphone": "dɪ'raɪv"
+  },
+  {
+    "name": "descend",
+    "trans": [
+      "v. 下來，下降；下傾"
+    ],
+    "usphone": "dɪ'sɛnd",
+    "ukphone": "dɪ'send"
+  },
+  {
+    "name": "descriptive",
+    "trans": [
+      "adj.描寫的，描述的,分類的"
+    ],
+    "usphone": "dɪˈskrɪptɪv",
+    "ukphone": "dɪˈskrɪptɪv"
+  },
+  {
+    "name": "despair",
+    "trans": [
+      "n./v. 絕望",
+      "絕望，感到無望"
+    ],
+    "usphone": "dɪ'spɛr",
+    "ukphone": "dɪ'speə"
+  },
+  {
+    "name": "destination",
+    "trans": [
+      "n.目的地，終點"
+    ],
+    "usphone": ",dɛstɪ'neʃən",
+    "ukphone": "ˌdestɪ'neɪʃn"
+  },
+  {
+    "name": "destiny",
+    "trans": [
+      "n. 命運；定數，天命"
+    ],
+    "usphone": "'dɛstəni",
+    "ukphone": "'destəni"
+  },
+  {
+    "name": "destructive",
+    "trans": [
+      "adj. 破壞的，毀滅的"
+    ],
+    "usphone": "dɪ'strʌktɪv",
+    "ukphone": "dɪ'strʌktɪv"
+  },
+  {
+    "name": "devotion",
+    "trans": [
+      "n. 奉獻，奉獻精神"
+    ],
+    "usphone": "dɪ'voʃən",
+    "ukphone": "dɪ'vəuʃn"
+  },
+  {
+    "name": "diagnose",
+    "trans": [
+      "v. 診斷"
+    ],
+    "usphone": ",daɪəɡ'nos",
+    "ukphone": "'daɪəgnəuz"
+  },
+  {
+    "name": "diagnosis",
+    "trans": [
+      "n.診斷,診斷結論,判斷,結論"
+    ],
+    "usphone": "ˌdaɪəgˈnoʊsɪs",
+    "ukphone": "ˌdaɪəgˈnəʊsɪs"
+  },
+  {
+    "name": "dialect",
+    "trans": [
+      "n. 方言，土語，地方話"
+    ],
+    "usphone": "'daɪə'lɛkt",
+    "ukphone": "'daɪəlekt"
+  },
+  {
+    "name": "diameter",
+    "trans": [
+      "n. 直徑"
+    ],
+    "usphone": "daɪ'æmɪtɚ",
+    "ukphone": "daɪ'æmɪtə"
+  },
+  {
+    "name": "diaper",
+    "trans": [
+      "n.尿布,菱形花格的麻或棉織物vt.包上尿布,用菱形花紋紡織或裝飾"
+    ],
+    "usphone": "ˈdaɪpər",
+    "ukphone": "ˈdaɪəpə(r)"
+  },
+  {
+    "name": "digestion",
+    "trans": [
+      "n.消化，領悟,消化能力,細菌分解,（精神上的）同化吸收，融會貫通"
+    ],
+    "usphone": "daɪˈdʒɛstʃən",
+    "ukphone": "daɪˈdʒestʃən"
+  },
+  {
+    "name": "dilemma",
+    "trans": [
+      "n. （進退兩難的）窘境，困境"
+    ],
+    "usphone": "dɪˈlɛmə",
+    "ukphone": "dɪ'lemə"
+  },
+  {
+    "name": "dimension",
+    "trans": [
+      "n.量度，尺寸，面積，程度，範圍"
+    ],
+    "usphone": "dɪˈmenʃn",
+    "ukphone": "dɪ'menʃn; daɪ'menʃn"
+  },
+  {
+    "name": "diminish",
+    "trans": [
+      "v. 變少，變小，降低",
+      "減少，減小，降低"
+    ],
+    "usphone": "dɪ'mɪnɪʃ",
+    "ukphone": "dɪ'mɪnɪʃ"
+  },
+  {
+    "name": "diplomatic",
+    "trans": [
+      "adj. 外交的，從事外交的；策略的，有手腕的"
+    ],
+    "usphone": ",dɪplə'mætɪk",
+    "ukphone": "ˌdɪplə'mætɪk"
+  },
+  {
+    "name": "directory",
+    "trans": [
+      "n. 姓名地址錄"
+    ],
+    "usphone": "dəˈrɛktəri; (also) daɪˈrɛktəri",
+    "ukphone": "də'rektəri"
+  },
+  {
+    "name": "disapprove",
+    "trans": [
+      "vi.不贊成vt.反對，否決,持相反的意見"
+    ],
+    "usphone": "ˌdɪsəˈpruv",
+    "ukphone": "ˌdɪsəˈpru:v"
+  },
+  {
+    "name": "disclose",
+    "trans": [
+      "v. 揭示；透露"
+    ],
+    "usphone": "dɪs'kloz",
+    "ukphone": "dɪs'kləuz"
+  },
+  {
+    "name": "disconnect",
+    "trans": [
+      "vt.切斷,斷開,拆開,使（電話線路）中斷"
+    ],
+    "usphone": "ˌdɪskəˈnɛkt",
+    "ukphone": "ˌdɪskəˈnekt"
+  },
+  {
+    "name": "discourse",
+    "trans": [
+      "n.論述，交談,正式的討論vi.演說,談論vt.敘述,討論"
+    ],
+    "usphone": "ˈdɪskɔ:rs",
+    "ukphone": "ˈdɪskɔ:s"
+  },
+  {
+    "name": "discriminate",
+    "trans": [
+      "v. 區別，辨別；有差別地對待，歧視"
+    ],
+    "usphone": "dɪ'skrɪmɪnet",
+    "ukphone": "dɪ'skrɪmɪneɪt"
+  },
+  {
+    "name": "discrimination",
+    "trans": [
+      "n. 歧視"
+    ],
+    "usphone": "dɪ,skrɪmɪ'neʃən",
+    "ukphone": "dɪsˌkrɪmɪ'neɪʃn"
+  },
+  {
+    "name": "disrupt",
+    "trans": [
+      "v. 使中斷；擾亂"
+    ],
+    "usphone": "dɪs'rʌpt",
+    "ukphone": "dɪs'rʌpt"
+  },
+  {
+    "name": "dissolve",
+    "trans": [
+      "v. 溶解；解散；消失，減弱；結束"
+    ],
+    "usphone": "dɪ'zɑlv",
+    "ukphone": "dɪ'zɒlv"
+  },
+  {
+    "name": "distinction",
+    "trans": [
+      "n.差別,區別,優秀,卓越"
+    ],
+    "usphone": "dɪ'stɪŋkʃən",
+    "ukphone": "dɪ'stɪŋkʃn"
+  },
+  {
+    "name": "distinctive",
+    "trans": [
+      "adj.有特色的，與眾不同的,區別的，鑒別性的,獨特,特異"
+    ],
+    "usphone": "dɪˈstɪŋktɪv",
+    "ukphone": "dɪˈstɪŋktɪv"
+  },
+  {
+    "name": "distract",
+    "trans": [
+      "v. 轉移，使分心"
+    ],
+    "usphone": "dɪ'strækt",
+    "ukphone": "dɪ'strækt"
+  },
+  {
+    "name": "doctrine",
+    "trans": [
+      "n. 教義，教條；主義"
+    ],
+    "usphone": "'dɑktrɪn",
+    "ukphone": "'dɒktrɪn"
+  },
+  {
+    "name": "document",
+    "trans": [
+      "n. 檔案；文獻"
+    ],
+    "usphone": "dɑkjəmənt",
+    "ukphone": "'dɒkjumənt"
+  },
+  {
+    "name": "documentary",
+    "trans": [
+      "n./adj. 紀錄片；文獻的，檔案的；記錄的，紀實的"
+    ],
+    "usphone": "ˌdɒkjuˈmentri",
+    "ukphone": "ˌdɑːkjuˈmentri"
+  },
+  {
+    "name": "domain",
+    "trans": [
+      "n. 領域，範圍；領地，勢力範圍"
+    ],
+    "usphone": "do'men",
+    "ukphone": "dəu'meɪn"
+  },
+  {
+    "name": "dome",
+    "trans": [
+      "n./v. 圓屋頂，穹頂"
+    ],
+    "usphone": "dom",
+    "ukphone": "dəum"
+  },
+  {
+    "name": "donate",
+    "trans": [
+      "v. 捐贈，贈送"
+    ],
+    "usphone": "'donet",
+    "ukphone": "dəu'neɪt"
+  },
+  {
+    "name": "donation",
+    "trans": [
+      "n. 捐款，捐贈物；捐贈，贈送"
+    ],
+    "usphone": "do'neʃən",
+    "ukphone": "dəu'neɪʃn"
+  },
+  {
+    "name": "donor",
+    "trans": [
+      "n.捐贈者，醫供血者，輸血者,醫供血者，輸血者,物施主"
+    ],
+    "usphone": "ˈdoʊnə(r)",
+    "ukphone": "ˈdəʊnə(r)"
+  },
+  {
+    "name": "doorway",
+    "trans": [
+      "n.門口，門道"
+    ],
+    "usphone": "ˈdɔ:rweɪ",
+    "ukphone": "ˈdɔ:weɪ"
+  },
+  {
+    "name": "dough",
+    "trans": [
+      "n.生面團,〈美俚〉錢"
+    ],
+    "usphone": "doʊ",
+    "ukphone": "dəʊ"
+  },
+  {
+    "name": "dreadful",
+    "trans": [
+      "adj. 糟透了的，極不合意的；極端的，極其大的；可怕的"
+    ],
+    "usphone": "'drɛdfəl",
+    "ukphone": "'dredfl"
+  },
+  {
+    "name": "driveway",
+    "trans": [
+      "n.馬路，汽車道,馬車道"
+    ],
+    "usphone": "ˈdraɪvˌwe",
+    "ukphone": "ˈdraɪvweɪ"
+  },
+  {
+    "name": "drought",
+    "trans": [
+      "n. 乾旱，旱災"
+    ],
+    "usphone": "draʊt",
+    "ukphone": "draut"
+  },
+  {
+    "name": "ecological",
+    "trans": [
+      "adj.生態（學）的"
+    ],
+    "usphone": "ˌi:kəˈlɑ:dʒɪkl",
+    "ukphone": "ˌi:kəˈlɒdʒɪkl"
+  },
+  {
+    "name": "ecology",
+    "trans": [
+      "n. 生態，生態學"
+    ],
+    "usphone": "ɪ'kɑlədʒi",
+    "ukphone": "i'kɒlədʒi"
+  },
+  {
+    "name": "ecosystem",
+    "trans": [
+      "n.<生>生態系統"
+    ],
+    "usphone": "ˈi:koʊsɪstəm",
+    "ukphone": "ˈi:kəʊsɪstəm"
+  },
+  {
+    "name": "ego",
+    "trans": [
+      "n. 自我，自己，自尊"
+    ],
+    "usphone": "'iɡo",
+    "ukphone": "'iːgəu"
+  },
+  {
+    "name": "elaborate",
+    "trans": [
+      "adj./v. 複雜的；精心製作的",
+      "詳述，詳細制訂"
+    ],
+    "usphone": "ɪ'læbəret",
+    "ukphone": "ɪ'læb(ə)rət"
+  },
+  {
+    "name": "eligible",
+    "trans": [
+      "adj. 有條件被選中的；合適的，合意的"
+    ],
+    "usphone": "'ɛlɪdʒəbl",
+    "ukphone": "'elɪdʒəbl"
+  },
+  {
+    "name": "eloquent",
+    "trans": [
+      "adj. 雄辯的，口才流利的，有說服力的；明白顯示出的"
+    ],
+    "usphone": "'ɛləkwənt",
+    "ukphone": "'eləkwənt"
+  },
+  {
+    "name": "embrace",
+    "trans": [
+      "v./n. 擁抱，懷抱",
+      "擁抱；包括；包圍"
+    ],
+    "usphone": "ɪm'bres",
+    "ukphone": "ɪm'breɪs"
+  },
+  {
+    "name": "emission",
+    "trans": [
+      "n.排放，輻射,排放物，散髮物（尤指氣體）,（書刊）發行，發佈（通知）"
+    ],
+    "usphone": "ɪˈmɪʃən",
+    "ukphone": "iˈmɪʃn"
+  },
+  {
+    "name": "endorse",
+    "trans": [
+      "vt.支票的背書，簽名,簽署，批准：簽署（簽名），,開發票，開證明檔案,支持，核准"
+    ],
+    "usphone": "ɪnˈdɔ:rs",
+    "ukphone": "ɪnˈdɔ:s"
+  },
+  {
+    "name": "endorsement",
+    "trans": [
+      "n.背書,擔保,認可"
+    ],
+    "usphone": "ɪnˈdɔ:rsmənt",
+    "ukphone": "ɪnˈdɔ:smənt"
+  },
+  {
+    "name": "enterprise",
+    "trans": [
+      "n.公司，企，事業單位"
+    ],
+    "usphone": "ˈentərpraɪz",
+    "ukphone": "ˈentəpraɪz"
+  },
+  {
+    "name": "enthusiastic",
+    "trans": [
+      "adj. 熱情的，熱心的"
+    ],
+    "usphone": "ɪn,θuzɪ'æstɪk",
+    "ukphone": "ɪnˌθjuːzi'æstɪk"
+  },
+  {
+    "name": "entitle",
+    "trans": [
+      "v. 給…權利；給題名"
+    ],
+    "usphone": "ɪn'taɪtl",
+    "ukphone": "ɪn'taɪtl"
+  },
+  {
+    "name": "entity",
+    "trans": [
+      "n. 實體，獨立存在體，實際存在物"
+    ],
+    "usphone": "'ɛntəti",
+    "ukphone": "'entəti"
+  },
+  {
+    "name": "entrepreneur",
+    "trans": [
+      "n. 企業家"
+    ],
+    "usphone": "ˌɑntrəprəˈnɝ",
+    "ukphone": "ˌɒntrəprə'nɜː"
+  },
+  {
+    "name": "envious",
+    "trans": [
+      "adj.嫉妒的,羨慕的,熱"
+    ],
+    "usphone": "ˈɛnviəs",
+    "ukphone": "ˈenviəs"
+  },
+  {
+    "name": "envision",
+    "trans": [
+      "vt.想像，預見，展望"
+    ],
+    "usphone": "ɛnˈvɪʒən",
+    "ukphone": "ɪnˈvɪʒn"
+  },
+  {
+    "name": "epidemic",
+    "trans": [
+      "n./adj. 流行性的；傳染的",
+      "流行病；傳播"
+    ],
+    "usphone": ",ɛpɪ'dɛmɪk",
+    "ukphone": "ˌepɪ'demɪk"
+  },
+  {
+    "name": "episode",
+    "trans": [
+      "n. 一個事件；插曲，片段；連續劇的一集"
+    ],
+    "usphone": "'ɛpɪsod",
+    "ukphone": "'epɪsəud"
+  },
+  {
+    "name": "equation",
+    "trans": [
+      "n. 方程，等式"
+    ],
+    "usphone": "ɪ'kweʒn",
+    "ukphone": "ɪ'kweɪʒn"
+  },
+  {
+    "name": "equity",
+    "trans": [
+      "n.公平,公道,公正裁決,公平合理（或公正）的事adj.股票的,股市的"
+    ],
+    "usphone": "ˈɛkwɪti",
+    "ukphone": "ˈekwəti"
+  },
+  {
+    "name": "equivalent",
+    "trans": [
+      "n./adj. 相等的，等量的",
+      "相等物，等價物"
+    ],
+    "usphone": "ɪ'kwɪvələnt",
+    "ukphone": "ɪ'kwɪvələnt"
+  },
+  {
+    "name": "erect",
+    "trans": [
+      "v./adj. 竪直的，垂直的",
+      "建造；使竪立"
+    ],
+    "usphone": "ɪ'rɛkt",
+    "ukphone": "ɪ'rekt"
+  },
+  {
+    "name": "errand",
+    "trans": [
+      "n.差使,差事,使命"
+    ],
+    "usphone": "ˈɛrənd",
+    "ukphone": "ˈerənd"
+  },
+  {
+    "name": "erupt",
+    "trans": [
+      "v.（火山）爆發，噴發"
+    ],
+    "usphone": "ɪ'rʌpt",
+    "ukphone": "ɪ'rʌpt"
+  },
+  {
+    "name": "escalator",
+    "trans": [
+      "n.自動扶梯"
+    ],
+    "usphone": "ˈɛskəˌletɚ",
+    "ukphone": "ˈeskəleɪtə(r)"
+  },
+  {
+    "name": "essence",
+    "trans": [
+      "n. 本質，實質，要素；精髓，精華"
+    ],
+    "usphone": "'ɛsns",
+    "ukphone": "'esns"
+  },
+  {
+    "name": "estate",
+    "trans": [
+      "n. 土地，住宅區，地產；財產，遺產；莊園，種植園"
+    ],
+    "usphone": "ɪ'stet",
+    "ukphone": "ɪ'steɪt"
+  },
+  {
+    "name": "eternal",
+    "trans": [
+      "adj. 永久的，永世的；無休止的；永恆的，永不改變的"
+    ],
+    "usphone": "ɪ'tɝnl",
+    "ukphone": "ɪ'tɜːnl"
+  },
+  {
+    "name": "ethics",
+    "trans": [
+      "n.倫理學,道德規範,倫理學著作,道德規範( ethic的名詞複數 ),道德體系,行為準則,倫理學"
+    ],
+    "usphone": "'eθɪks",
+    "ukphone": "'eθɪks"
+  },
+  {
+    "name": "ethical",
+    "trans": [
+      "adj. 倫理的；道德的；憑處方出售的",
+      "處方藥"
+    ],
+    "usphone": "'ɛθɪkl",
+    "ukphone": "'eθɪk(ə)l"
+  },
+  {
+    "name": "evolution",
+    "trans": [
+      "n. 進化，演變"
+    ],
+    "usphone": "ˌɛvəˈluʃən; (occas.) ˌ ivəˈluʃən",
+    "ukphone": "ˌiːvə'luːʃn; ˌevə'luːʃn"
+  },
+  {
+    "name": "evolve",
+    "trans": [
+      "v. 使進化，使發展"
+    ],
+    "usphone": "ɪ'vɑlv",
+    "ukphone": "i'vɒlv"
+  },
+  {
+    "name": "exaggeration",
+    "trans": [
+      "n. 誇張；誇大之詞"
+    ],
+    "usphone": "ɪɡ,zædʒə'reʃən",
+    "ukphone": "ɪgˌzædʒə'reɪʃn"
+  },
+  {
+    "name": "exceed",
+    "trans": [
+      "v. 超過，勝過，超出"
+    ],
+    "usphone": "ɪk'sid",
+    "ukphone": "ɪk'siːd"
+  },
+  {
+    "name": "exceptional",
+    "trans": [
+      "adj. 優越的，傑出的；例外的，獨特的，異常的"
+    ],
+    "usphone": "ɪk'sɛpʃənl",
+    "ukphone": "ɪk'sepʃənl"
+  },
+  {
+    "name": "excessive",
+    "trans": [
+      "adj. 過多的，極度的"
+    ],
+    "usphone": "ɪkˈsɛsɪv",
+    "ukphone": "ɪk'sesɪv"
+  },
+  {
+    "name": "exclaim",
+    "trans": [
+      "v. 呼喊，驚叫"
+    ],
+    "usphone": "ɪk'sklem",
+    "ukphone": "ɪk'skleɪm"
+  },
+  {
+    "name": "exclude",
+    "trans": [
+      "v. 把…排除在外"
+    ],
+    "usphone": "ɪk'sklʊd",
+    "ukphone": "ɪk'skluːd"
+  },
+  {
+    "name": "exclusive",
+    "trans": [
+      "adj. 奢華的，高級的；獨有的，獨享的；排斥的，排他的；不包括…的，不把…計算在內的",
+      "獨家新聞"
+    ],
+    "usphone": "ɪk'sklusɪv",
+    "ukphone": "ɪk'skluːsɪv"
+  },
+  {
+    "name": "execute",
+    "trans": [
+      "v. 將…處死；實施，執行"
+    ],
+    "usphone": "'ɛksɪkjut",
+    "ukphone": "'eksɪkjuːt"
+  },
+  {
+    "name": "execution",
+    "trans": [
+      "n. 死刑；實行，執行，履行；演奏，表演"
+    ],
+    "usphone": ",ɛksɪ'kjuʃən",
+    "ukphone": "ˌeksɪ'kjuːʃn"
+  },
+  {
+    "name": "executive",
+    "trans": [
+      "n./adj. 執行的",
+      "執行者"
+    ],
+    "usphone": "ɪɡ'zɛkjətɪv",
+    "ukphone": "ɪg'zekjətɪv"
+  },
+  {
+    "name": "exile",
+    "trans": [
+      "n./v. 流放，流亡；被流放者，流亡國外者",
+      "流放，放逐，使流亡"
+    ],
+    "usphone": "'ɛksaɪl",
+    "ukphone": "'eksaɪl"
+  },
+  {
+    "name": "exotic",
+    "trans": [
+      "adj./n. 外來的，異國情調的；奇異的"
+    ],
+    "usphone": "ɪɡ'zɑtɪk",
+    "ukphone": "ɪg'zɒtɪk"
+  },
+  {
+    "name": "expedition",
+    "trans": [
+      "n. 旅行，遠徵；遠徵隊，探險隊，考察隊；迅速，動作敏捷"
+    ],
+    "usphone": ",ɛkspə'dɪʃən",
+    "ukphone": "ˌekspə'dɪʃn"
+  },
+  {
+    "name": "expertise",
+    "trans": [
+      "n. 專門知識，專長"
+    ],
+    "usphone": "'ɛkspɝ'tiz",
+    "ukphone": "ˌekspɜː'tiːz"
+  },
+  {
+    "name": "explicit",
+    "trans": [
+      "adj. 清楚明白,易於理解的"
+    ],
+    "usphone": "ɪk'splɪsɪt",
+    "ukphone": "ɪk'splɪsɪt"
+  },
+  {
+    "name": "exploit",
+    "trans": [
+      "vt.開採.開發.利用.剝削"
+    ],
+    "usphone": "ɛksplɔɪt; ɪkˈsplɔɪt",
+    "ukphone": "ˈeksplɔɪt;ɪkˈsplɔɪt"
+  },
+  {
+    "name": "exploration",
+    "trans": [
+      "n.探測，勘探，探險,搜索，研究,醫探查術"
+    ],
+    "usphone": "ˌɛkspləˈreʃən",
+    "ukphone": "ˌekspləˈreɪʃn"
+  },
+  {
+    "name": "extension",
+    "trans": [
+      "n.擴大，延伸"
+    ],
+    "usphone": "ɪk'stɛnʃən",
+    "ukphone": "ɪk'stenʃn"
+  },
+  {
+    "name": "extensive",
+    "trans": [
+      "adj. 廣闊的，廣泛的"
+    ],
+    "usphone": "ɪk'stɛnsɪv",
+    "ukphone": "ɪk'stensɪv"
+  },
+  {
+    "name": "exterior",
+    "trans": [
+      "n./adj. 外部的；對外的",
+      "外部，外表"
+    ],
+    "usphone": "ɪk'stɪrɪɚ",
+    "ukphone": "ɪk'stɪəriə"
+  },
+  {
+    "name": "external",
+    "trans": [
+      "adj./n. 外部的，外面的"
+    ],
+    "usphone": "ɪk'stɝnl",
+    "ukphone": "ɪk'stɜːnl"
+  },
+  {
+    "name": "extinct",
+    "trans": [
+      "adj. 滅絕的，絕種的；不再活躍的，熄滅了的，已廢棄的"
+    ],
+    "usphone": "ɪk'stɪŋkt",
+    "ukphone": "ɪk'stɪŋkt"
+  },
+  {
+    "name": "extraordinary",
+    "trans": [
+      "adj. 離奇的；使人驚奇的"
+    ],
+    "usphone": "ɪkˈstrɔrdənerɪ; ɪkˈstrɔrdnˌɛrɪ",
+    "ukphone": "ɪk'strɔːdnri"
+  },
+  {
+    "name": "fabric",
+    "trans": [
+      "n. 織物，紡織品；結構"
+    ],
+    "usphone": "'fæbrɪk",
+    "ukphone": "'fæbrɪk"
+  },
+  {
+    "name": "fabulous",
+    "trans": [
+      "adj.極好的，極妙的,（美貌）驚人的,寓言般的,難以置信的"
+    ],
+    "usphone": "ˈfæbjələs",
+    "ukphone": "ˈfæbjələs"
+  },
+  {
+    "name": "facilitate",
+    "trans": [
+      "v. 使…變得容易，使便利"
+    ],
+    "usphone": "fə'sɪlə'tet",
+    "ukphone": "fə'sɪlɪteɪt"
+  },
+  {
+    "name": "faculty",
+    "trans": [
+      "n. 才能，能力；系，科；全體教員"
+    ],
+    "usphone": "'fæklti",
+    "ukphone": "'fæklti"
+  },
+  {
+    "name": "fascinate",
+    "trans": [
+      "v. 有吸引力，迷人",
+      "迷住，強烈吸引"
+    ],
+    "usphone": "'fæsə'net",
+    "ukphone": "'fæsɪneɪt"
+  },
+  {
+    "name": "fatigue",
+    "trans": [
+      "n./v. 疲勞",
+      "疲勞，勞累"
+    ],
+    "usphone": "fə'tig",
+    "ukphone": "fə'tiːg"
+  },
+  {
+    "name": "federal",
+    "trans": [
+      "adj. l a.中央的（政府）聯邦的"
+    ],
+    "usphone": "'fɛdərəl",
+    "ukphone": "'fedərəl"
+  },
+  {
+    "name": "fiber",
+    "trans": [
+      "n.光纖,（織物的）質地,纖維，纖維物質"
+    ],
+    "usphone": "'faɪbə",
+    "ukphone": "'faɪbə"
+  },
+  {
+    "name": "filter",
+    "trans": [
+      "n./v. 過濾，透；走漏",
+      "濾紙，過濾嘴"
+    ],
+    "usphone": "'fɪltɚ",
+    "ukphone": "'fɪltə"
+  },
+  {
+    "name": "fiscal",
+    "trans": [
+      "adj.（美）財政上的，會計的,國庫的n.財政年度，會計年度,財政部長，（蘇格蘭等的）檢察官，（西班牙及葡萄牙的）檢察長,印花稅票"
+    ],
+    "usphone": "ˈfɪskəl",
+    "ukphone": "ˈfɪskl"
+  },
+  {
+    "name": "fleet",
+    "trans": [
+      "n. 艦隊，船隊"
+    ],
+    "usphone": "flit",
+    "ukphone": "fliːt"
+  },
+  {
+    "name": "flexibility",
+    "trans": [
+      "n. 靈活性，機動性，柔韌性"
+    ],
+    "usphone": ",flɛksə'bɪləti",
+    "ukphone": "ˌfleksə'bɪləti"
+  },
+  {
+    "name": "flip",
+    "trans": [
+      "v./n. 〈口〉無理的，輕率的，輕浮的",
+      "快速翻動，轉動",
+      "捻擲，輕拋；輕拍"
+    ],
+    "usphone": "flɪp",
+    "ukphone": "flɪp"
+  },
+  {
+    "name": "fluency",
+    "trans": [
+      "n.（外語）流利，流暢"
+    ],
+    "usphone": "ˈfluːənsi",
+    "ukphone": "ˈflu:ənsi"
+  },
+  {
+    "name": "fluid",
+    "trans": [
+      "n./adj. 流動的",
+      "流體，液體"
+    ],
+    "usphone": "'fluɪd",
+    "ukphone": "'fluːɪd"
+  },
+  {
+    "name": "forge",
+    "trans": [
+      "v. 打制，鍛造；偽造"
+    ],
+    "usphone": "fɔrdʒ",
+    "ukphone": "fɔːdʒ"
+  },
+  {
+    "name": "format",
+    "trans": [
+      "n.安排，計劃，設計"
+    ],
+    "usphone": "'fɔrmæt",
+    "ukphone": "'fɔːmæt"
+  },
+  {
+    "name": "forum",
+    "trans": [
+      "n. 論壇，討論會；專題討論節目"
+    ],
+    "usphone": "'fɔrəm",
+    "ukphone": "'fɔːrəm"
+  },
+  {
+    "name": "foster",
+    "trans": [
+      "adj./v. 收養的",
+      "收養，養育；培養，促進"
+    ],
+    "usphone": "'fɔstɚ",
+    "ukphone": "'fɒstə"
+  },
+  {
+    "name": "foul",
+    "trans": [
+      "adj./n./v./adv. 難聞的，發臭的；令人不愉快的，糟透了的；污濁的，骯髒的；下流的，辱罵性的；惡劣的，有暴風雨的；邪惡的，罪惡的",
+      "對…犯規；弄髒，弄污",
+      "犯規"
+    ],
+    "usphone": "faʊl",
+    "ukphone": "faul"
+  },
+  {
+    "name": "fraction",
+    "trans": [
+      "n. 小部分；片斷；分數"
+    ],
+    "usphone": "'frækʃən",
+    "ukphone": "'frækʃn"
+  },
+  {
+    "name": "fragment",
+    "trans": [
+      "n./v. 成碎片",
+      "碎片，破片，碎塊"
+    ],
+    "usphone": "'fræɡmənt",
+    "ukphone": "'frægmənt"
+  },
+  {
+    "name": "framework",
+    "trans": [
+      "n.（建築物）框架，結構"
+    ],
+    "usphone": "'fremwɝk",
+    "ukphone": "'freɪmwɜːk"
+  },
+  {
+    "name": "franchise",
+    "trans": [
+      "n.選舉權,參政權,特許權,經銷權vt.賦予特權,賦予公民權"
+    ],
+    "usphone": "ˈfrænˌtʃaɪz",
+    "ukphone": "ˈfræntʃaɪz"
+  },
+  {
+    "name": "fraud",
+    "trans": [
+      "n. 欺詐，詐騙；騙子"
+    ],
+    "usphone": "frɔd",
+    "ukphone": "frɔːd"
+  },
+  {
+    "name": "freight",
+    "trans": [
+      "n./v. 貨運；貨物；運費",
+      "運送"
+    ],
+    "usphone": "freɪt",
+    "ukphone": "freɪt"
+  },
+  {
+    "name": "frontier",
+    "trans": [
+      "n. 前沿 ，邊界；前線"
+    ],
+    "usphone": "frʌn'tɪr",
+    "ukphone": "'frʌntɪə"
+  },
+  {
+    "name": "galaxy",
+    "trans": [
+      "n. 星系；銀河系，銀河；一群"
+    ],
+    "usphone": "'ɡæləksi",
+    "ukphone": "'gæləksi"
+  },
+  {
+    "name": "gasp",
+    "trans": [
+      "n./v. 喘氣，倒抽氣",
+      "喘著氣說出"
+    ],
+    "usphone": "ɡæsp",
+    "ukphone": "gɑːsp"
+  },
+  {
+    "name": "gathering",
+    "trans": [
+      "n.聚集,集會,採集,積累v.（使）聚集( gather的現在分詞),集合,推斷,瞭解"
+    ],
+    "usphone": "ˈɡæðərɪŋ",
+    "ukphone": "ˈgæðərɪŋ"
+  },
+  {
+    "name": "generate",
+    "trans": [
+      "v. 發生，引起；生殖"
+    ],
+    "usphone": "'dʒɛnəret",
+    "ukphone": "'dʒenəreɪt"
+  },
+  {
+    "name": "generator",
+    "trans": [
+      "n. 發電機；發生器"
+    ],
+    "usphone": "'dʒɛnəretɚ",
+    "ukphone": "'dʒenəreɪtə"
+  },
+  {
+    "name": "genetic",
+    "trans": [
+      "adj. 遺傳的",
+      "[-s]遺傳學"
+    ],
+    "usphone": "dʒə'nɛtɪk",
+    "ukphone": "dʒə'netɪk"
+  },
+  {
+    "name": "genetics",
+    "trans": [
+      "n.遺傳學"
+    ],
+    "usphone": "dʒəˈnɛtɪks",
+    "ukphone": "dʒəˈnetɪks"
+  },
+  {
+    "name": "genre",
+    "trans": [
+      "n. 體裁；類型；風格"
+    ],
+    "usphone": "ˈʒɒ̃rə",
+    "ukphone": "ˈʒɑːnrə"
+  },
+  {
+    "name": "glare",
+    "trans": [
+      "v. 瞪眼,怒目而視,閃耀"
+    ],
+    "usphone": "ɡlɛr",
+    "ukphone": "gleə"
+  },
+  {
+    "name": "gloomy",
+    "trans": [
+      "adj. 憂鬱的，沮喪的；令人沮喪的；昏暗的，陰沈的"
+    ],
+    "usphone": "'ɡlumi",
+    "ukphone": "'gluːmi"
+  },
+  {
+    "name": "gorgeous",
+    "trans": [
+      "adj. 華麗的，燦爛的，絢麗的；令人十分愉快的，極好的"
+    ],
+    "usphone": "'ɡɔrdʒəs",
+    "ukphone": "'gɔːdʒəs"
+  },
+  {
+    "name": "grant",
+    "trans": [
+      "n./v. 授予物；補助金",
+      "授予，給予；同意"
+    ],
+    "usphone": "ɡrænt",
+    "ukphone": "grɑːnt"
+  },
+  {
+    "name": "graphic",
+    "trans": [
+      "adj./n. 生動的，形象的；繪畫的，文字的，圖表的"
+    ],
+    "usphone": "'græfɪk",
+    "ukphone": "'græfɪk"
+  },
+  {
+    "name": "gravity",
+    "trans": [
+      "n. 重力，地球引力"
+    ],
+    "usphone": "ˈɡrævətɪ",
+    "ukphone": "'grævəti"
+  },
+  {
+    "name": "greed",
+    "trans": [
+      "n.貪心,貪婪"
+    ],
+    "usphone": "ɡrid",
+    "ukphone": "gri:d"
+  },
+  {
+    "name": "grieve",
+    "trans": [
+      "v. 感到悲痛，傷心",
+      "使傷心，為…而傷心"
+    ],
+    "usphone": "griv",
+    "ukphone": "griːv"
+  },
+  {
+    "name": "grill",
+    "trans": [
+      "n. （燒食物的）烤架"
+    ],
+    "usphone": "ɡrɪl",
+    "ukphone": "grɪl"
+  },
+  {
+    "name": "grim",
+    "trans": [
+      "adj. 討厭的，糟糕的；嚴厲的；冷酷的，無情的"
+    ],
+    "usphone": "ɡrɪm",
+    "ukphone": "grɪm"
+  },
+  {
+    "name": "grip",
+    "trans": [
+      "n./v. 握緊，抓牢；吸引住",
+      "緊握"
+    ],
+    "usphone": "ɡrɪp",
+    "ukphone": "grɪp"
+  },
+  {
+    "name": "gross",
+    "trans": [
+      "adj./v./n. 總的；嚴重的；粗俗的；臃腫的"
+    ],
+    "usphone": "ɡros",
+    "ukphone": "grəus"
+  },
+  {
+    "name": "guideline",
+    "trans": [
+      "n. 指導方針，准則"
+    ],
+    "usphone": "'ɡaɪdlaɪn",
+    "ukphone": "'gaɪdlaɪn"
+  },
+  {
+    "name": "gut",
+    "trans": [
+      "n.勇氣,內臟,直覺,腸adj.本能的，直覺的vt.毀壞（建築物等）的內部,取出…的內臟"
+    ],
+    "usphone": "ɡʌt",
+    "ukphone": "gʌt"
+  },
+  {
+    "name": "habitat",
+    "trans": [
+      "n. 棲息地（動植物的）自然環境；"
+    ],
+    "usphone": "'hæbə'tæt",
+    "ukphone": "'hæbɪtæt"
+  },
+  {
+    "name": "haul",
+    "trans": [
+      "v./n. 拖，拉；拖運，運送",
+      "拖，拉，托運；一次獲得的數量"
+    ],
+    "usphone": "hɔl",
+    "ukphone": "hɔːl"
+  },
+  {
+    "name": "hazard",
+    "trans": [
+      "n./v. 危險；公害",
+      "嘗試著做；冒…風險"
+    ],
+    "usphone": "'hæzɚd",
+    "ukphone": "'hæzəd"
+  },
+  {
+    "name": "heir",
+    "trans": [
+      "n. 繼承人"
+    ],
+    "usphone": "ɛr",
+    "ukphone": "eə"
+  },
+  {
+    "name": "hence",
+    "trans": [
+      "adv. 因此，所以；今後"
+    ],
+    "usphone": "hɛns",
+    "ukphone": "hens"
+  },
+  {
+    "name": "herb",
+    "trans": [
+      "n. 草藥"
+    ],
+    "usphone": "ɝb",
+    "ukphone": "hɜːb"
+  },
+  {
+    "name": "heritage",
+    "trans": [
+      "n. 遺產；繼承物；傳統"
+    ],
+    "usphone": "'hɛrɪtɪdʒ",
+    "ukphone": "'herɪtɪdʒ"
+  },
+  {
+    "name": "highlight",
+    "trans": [
+      "v./n. 強調，突出，使顯著",
+      "最精彩的部分；最重要的事件"
+    ],
+    "usphone": "'haɪlaɪt",
+    "ukphone": "'haɪlaɪt"
+  },
+  {
+    "name": "hockey",
+    "trans": [
+      "n. 曲棍球；冰球"
+    ],
+    "usphone": "'hɑki",
+    "ukphone": "'hɒki"
+  },
+  {
+    "name": "honorable",
+    "trans": [
+      "adj.可敬的，榮譽的，光榮的"
+    ],
+    "usphone": "ˈɑnərəbəl",
+    "ukphone": "'ɒnərəbl"
+  },
+  {
+    "name": "horizontal",
+    "trans": [
+      "adj./n. 地平的，水平的"
+    ],
+    "usphone": "'hɔrə'zɑntl",
+    "ukphone": "ˌhɒrɪ'zɒntl"
+  },
+  {
+    "name": "hormone",
+    "trans": [
+      "n.荷爾蒙,激素"
+    ],
+    "usphone": "ˈhɔ:rmoʊn",
+    "ukphone": "ˈhɔ:məʊn"
+  },
+  {
+    "name": "hostage",
+    "trans": [
+      "n. 人質"
+    ],
+    "usphone": "'hɑstɪdʒ",
+    "ukphone": "'hɒstɪdʒ"
+  },
+  {
+    "name": "hostile",
+    "trans": [
+      "adj. 敵方的；不友善的"
+    ],
+    "usphone": "ˈhɑstl",
+    "ukphone": "'hɒstaɪl"
+  },
+  {
+    "name": "hostility",
+    "trans": [
+      "n.敵意，敵對狀態,戰爭行動,憤怒反對，憤怒反抗"
+    ],
+    "usphone": "hɑ:ˈstɪləti",
+    "ukphone": "hɒˈstɪləti"
+  },
+  {
+    "name": "housing",
+    "trans": [
+      "n. 房屋，住宅；住房建築，住房供給；外殼，外罩"
+    ],
+    "usphone": "'haʊzɪŋ",
+    "ukphone": "'hauzɪŋ"
+  },
+  {
+    "name": "howl",
+    "trans": [
+      "vi. 嚎叫，嚎哭"
+    ],
+    "usphone": "haʊl",
+    "ukphone": "haul"
+  },
+  {
+    "name": "hypothesis",
+    "trans": [
+      "n. 假設，假說，前提"
+    ],
+    "usphone": "haɪ'pɑθəsɪs",
+    "ukphone": "haɪ'pɒθəsɪs"
+  },
+  {
+    "name": "icon",
+    "trans": [
+      "n.偶像，崇拜對象,圖標，圖符,宗聖像,肖像"
+    ],
+    "usphone": "ˈaɪkɑ:n",
+    "ukphone": "ˈaɪkɒn"
+  },
+  {
+    "name": "ideology",
+    "trans": [
+      "n. 思想，思想意識"
+    ],
+    "usphone": "ˌaɪdiˈɑ:lədʒi",
+    "ukphone": "ˌaɪdi'ɒlədʒi"
+  },
+  {
+    "name": "idiot",
+    "trans": [
+      "n. 白痴；傻子，笨蛋"
+    ],
+    "usphone": "'ɪdɪət",
+    "ukphone": "'ɪdiət"
+  },
+  {
+    "name": "illusion",
+    "trans": [
+      "n. 幻想，錯誤的觀念；錯覺，幻覺，假象"
+    ],
+    "usphone": "ɪ'luʒn",
+    "ukphone": "ɪ'luːʒn"
+  },
+  {
+    "name": "immense",
+    "trans": [
+      "adj. 巨大的；極好的"
+    ],
+    "usphone": "ɪ'mɛns",
+    "ukphone": "ɪ'mens"
+  },
+  {
+    "name": "immune",
+    "trans": [
+      "adj. 免疫的，有免疫力的，不受影響的；免除的，豁免的"
+    ],
+    "usphone": "ɪ'mjʊn",
+    "ukphone": "ɪ'mjuːn"
+  },
+  {
+    "name": "implement",
+    "trans": [
+      "v./n. 工具，器具，用具",
+      "使生效，履行，實施"
+    ],
+    "usphone": "'ɪmplɪmɛnt",
+    "ukphone": "'ɪmplɪm(ə)nt"
+  },
+  {
+    "name": "implication",
+    "trans": [
+      "n. 含意，暗示，暗指；捲入，牽連"
+    ],
+    "usphone": "'ɪmplɪ'keʃən",
+    "ukphone": "ˌɪmplɪ'keɪʃn"
+  },
+  {
+    "name": "impulse",
+    "trans": [
+      "n. 衝動，一時的念頭；推動，驅使；脈衝"
+    ],
+    "usphone": "'ɪmpʌls",
+    "ukphone": "'ɪmpʌls"
+  },
+  {
+    "name": "incentive",
+    "trans": [
+      "n./adj. 刺激，鼓勵"
+    ],
+    "usphone": "ɪn'sɛntɪv",
+    "ukphone": "ɪn'sentɪv"
+  },
+  {
+    "name": "incorporate",
+    "trans": [
+      "v. 包含；加上，吸收；把…合併，使併入"
+    ],
+    "usphone": "ɪnˈkɔ:rpəreɪt",
+    "ukphone": "ɪn'kɔːpəreɪt"
+  },
+  {
+    "name": "index",
+    "trans": [
+      "n./v. 索引；指數，指標"
+    ],
+    "usphone": "'ɪndɛks",
+    "ukphone": "'ɪndeks"
+  },
+  {
+    "name": "indifferent",
+    "trans": [
+      "adj. 冷漠的，不積極的；一般的，平平的"
+    ],
+    "usphone": "ɪn'dɪfrənt",
+    "ukphone": "ɪn'dɪfrənt"
+  },
+  {
+    "name": "indigenous",
+    "trans": [
+      "adj.土生土長的,生來的，固有的,本地的,根生土長"
+    ],
+    "usphone": "ɪnˈdɪdʒənəs",
+    "ukphone": "ɪnˈdɪdʒənəs"
+  },
+  {
+    "name": "indispensable",
+    "trans": [
+      "adj. 必不可少的，必需的"
+    ],
+    "usphone": "'ɪndɪ'spɛnsəbl",
+    "ukphone": "ˌɪndɪ'spensəbl"
+  },
+  {
+    "name": "indulge",
+    "trans": [
+      "v. 沈溺，縱容自己，肆意從事",
+      "使沈溺於，滿足；縱容，遷就"
+    ],
+    "usphone": "ɪn'dʌldʒ",
+    "ukphone": "ɪn'dʌldʒ"
+  },
+  {
+    "name": "inevitable",
+    "trans": [
+      "adj. 不可避免的，必然的"
+    ],
+    "usphone": "ɪn'ɛvɪtəbl",
+    "ukphone": "ɪn'evɪtəbl"
+  },
+  {
+    "name": "infect",
+    "trans": [
+      "v. 傳染，感染；影響"
+    ],
+    "usphone": "ɪn'fɛkt",
+    "ukphone": "ɪn'fekt"
+  },
+  {
+    "name": "infinite",
+    "trans": [
+      "adj. 無限的；無窮的"
+    ],
+    "usphone": "'ɪnfɪnət",
+    "ukphone": "'ɪnfɪnət"
+  },
+  {
+    "name": "infrastructure",
+    "trans": [
+      "n.基礎設施,基礎建設"
+    ],
+    "usphone": "ˈɪnfrəˌstrʌktʃɚ",
+    "ukphone": "ˈɪnfrəstrʌktʃə(r)"
+  },
+  {
+    "name": "inherent",
+    "trans": [
+      "adj. 內在的；固有的，生來就有的"
+    ],
+    "usphone": "ɪn'hɪrənt",
+    "ukphone": "ɪn'hɪərənt"
+  },
+  {
+    "name": "inherit",
+    "trans": [
+      "v. 成為繼承人",
+      "繼承"
+    ],
+    "usphone": "ɪn'hɛrɪt",
+    "ukphone": "ɪn'herɪt"
+  },
+  {
+    "name": "initiate",
+    "trans": [
+      "v./adj./n. 開始，創造，發起；使初步瞭解；接納，讓…加入",
+      "新加入組織的人"
+    ],
+    "usphone": "ɪ'nɪʃɪet",
+    "ukphone": "ɪ'nɪʃɪeɪt"
+  },
+  {
+    "name": "initiative",
+    "trans": [
+      "n./adj. 主動性；首創精神；主動的行動，倡議；主動權"
+    ],
+    "usphone": "ɪ'nɪʃətɪv",
+    "ukphone": "ɪ'nɪʃətɪv"
+  },
+  {
+    "name": "inject",
+    "trans": [
+      "v. 注射，給…注射；注入，引入，投入"
+    ],
+    "usphone": "ɪn'dʒɛkt",
+    "ukphone": "ɪn'dʒekt"
+  },
+  {
+    "name": "injection",
+    "trans": [
+      "n. 注射，注入；充滿"
+    ],
+    "usphone": "ɪn'dʒɛkʃən",
+    "ukphone": "ɪn'dʒekʃn"
+  },
+  {
+    "name": "inning",
+    "trans": [
+      "n.棒球一局,體育運動局,常作 innings（與單數或複數動詞連用）顯身手的機會,海灘荒地的圍墾"
+    ],
+    "usphone": "ˈɪnɪŋ",
+    "ukphone": "ˈɪnɪŋ"
+  },
+  {
+    "name": "innovation",
+    "trans": [
+      "n. 新方法，新事物；革新，創新"
+    ],
+    "usphone": ",ɪnə'veʃən",
+    "ukphone": "ˌɪnə'veɪʃn"
+  },
+  {
+    "name": "innovative",
+    "trans": [
+      "adj. 創新的，革新的"
+    ],
+    "usphone": "'ɪnəvetɪv",
+    "ukphone": "'ɪnəveɪtɪv"
+  },
+  {
+    "name": "inquiry",
+    "trans": [
+      "n. 詢問，打聽；調查"
+    ],
+    "usphone": "ɪn'kwaɪri; 'ɪn,kwaɪri; 'ɪnkwəri; 'ɪŋkwaɪri",
+    "ukphone": "ɪn'kwaɪəri"
+  },
+  {
+    "name": "insane",
+    "trans": [
+      "adj. 極蠢的，荒唐的；精神病的，精神失常的，瘋狂的"
+    ],
+    "usphone": "ɪn'sen",
+    "ukphone": "ɪn'seɪn"
+  },
+  {
+    "name": "insight",
+    "trans": [
+      "n. 洞察力；洞悉；深刻見解"
+    ],
+    "usphone": "'ɪn'saɪt",
+    "ukphone": "'ɪnsaɪt"
+  },
+  {
+    "name": "installation",
+    "trans": [
+      "n. 安裝；裝置，設施；就任，就職"
+    ],
+    "usphone": "'ɪnstə'leʃən",
+    "ukphone": "ˌɪnstə'leɪʃn"
+  },
+  {
+    "name": "institute",
+    "trans": [
+      "n. (研究)所, 院，學院"
+    ],
+    "usphone": "'ɪnstɪtut",
+    "ukphone": "'ɪnstɪtjuːt"
+  },
+  {
+    "name": "institution",
+    "trans": [
+      "n. (慈善、宗教等性質的)公共機構；學校"
+    ],
+    "usphone": ",ɪnstɪ'tuʃən",
+    "ukphone": "ˌɪnstɪ'tjuːʃn"
+  },
+  {
+    "name": "intact",
+    "trans": [
+      "adj. 完整無缺的；未經觸動的；未受損傷的"
+    ],
+    "usphone": "ɪn'tækt",
+    "ukphone": "ɪn'tækt"
+  },
+  {
+    "name": "integrate",
+    "trans": [
+      "v. 成為一體，合併"
+    ],
+    "usphone": "'ɪntɪɡret",
+    "ukphone": "'ɪntɪgreɪt"
+  },
+  {
+    "name": "integration",
+    "trans": [
+      "n. 綜合"
+    ],
+    "usphone": "'ɪntə'greʃən",
+    "ukphone": "ˌɪntɪ'greɪʃn"
+  },
+  {
+    "name": "integrity",
+    "trans": [
+      "n. 正直，誠實，誠懇；完整，完全，完善"
+    ],
+    "usphone": "ɪn'tɛɡrəti",
+    "ukphone": "ɪn'tegrəti"
+  },
+  {
+    "name": "intensify",
+    "trans": [
+      "v. 增強，加劇"
+    ],
+    "usphone": "ɪn'tɛnsɪfaɪ",
+    "ukphone": "ɪn'tensɪfaɪ"
+  },
+  {
+    "name": "intent",
+    "trans": [
+      "n./adj. 專心的，專注的；急切的",
+      "意圖，意向，目的"
+    ],
+    "usphone": "ɪn'tɛnt",
+    "ukphone": "ɪn'tent"
+  },
+  {
+    "name": "interference",
+    "trans": [
+      "n. 干涉，干預，阻礙"
+    ],
+    "usphone": ",ɪntɚ'fɪrəns",
+    "ukphone": "ˌɪntə'fɪərəns"
+  },
+  {
+    "name": "interior",
+    "trans": [
+      "adj./n. 內部的；內地的",
+      "內部"
+    ],
+    "usphone": "ɪn'tɪrɪɚ",
+    "ukphone": "ɪn'tɪəriə"
+  },
+  {
+    "name": "interpretation",
+    "trans": [
+      "n. 解釋；口譯；藝術處理"
+    ],
+    "usphone": "ɪn'tɝprɪ'teʃən",
+    "ukphone": "ɪnˌtɜːprɪ'teɪʃn"
+  },
+  {
+    "name": "interval",
+    "trans": [
+      "n. 間歇；間隔"
+    ],
+    "usphone": "'ɪntɚvl",
+    "ukphone": "'ɪntəvl"
+  },
+  {
+    "name": "intervention",
+    "trans": [
+      "n. 干涉;干預"
+    ],
+    "usphone": "ˌɪntə'venʃn",
+    "ukphone": "ˌɪntə'venʃn"
+  },
+  {
+    "name": "investigator",
+    "trans": [
+      "n.調查者,研究者,偵查員"
+    ],
+    "usphone": "ɪnˈvɛstɪˌɡetɚ",
+    "ukphone": "ɪnˈvestɪgeɪtə(r)"
+  },
+  {
+    "name": "irony",
+    "trans": [
+      "n. 反話，冷嘲，嘲弄；具有諷刺意味的事"
+    ],
+    "usphone": "'aɪrəni",
+    "ukphone": "'aɪərəni"
+  },
+  {
+    "name": "journalism",
+    "trans": [
+      "n.新聞業,新聞學,新聞工作,報章雜誌"
+    ],
+    "usphone": "ˈdʒɜ:rnəlɪzəm",
+    "ukphone": "ˈdʒɜ:nəlɪzəm"
+  },
+  {
+    "name": "journalist",
+    "trans": [
+      "n. 記者，新聞工作者"
+    ],
+    "usphone": "ˈdʒɝnlɪst",
+    "ukphone": "'dʒɜːnəlɪst"
+  },
+  {
+    "name": "judicial",
+    "trans": [
+      "adj.司法的,法庭的,明斷的,公正的"
+    ],
+    "usphone": "dʒuˈdɪʃəl",
+    "ukphone": "dʒuˈdɪʃl"
+  },
+  {
+    "name": "jug",
+    "trans": [
+      "n.n.大罐，壺，一大罐（壺）的容量vt.用陶罐或罈子煮，燉，煨,把…關進監獄"
+    ],
+    "usphone": "dʒʌɡ",
+    "ukphone": "dʒʌg"
+  },
+  {
+    "name": "jury",
+    "trans": [
+      "n. 陪審團；評獎團"
+    ],
+    "usphone": "'dʒʊri",
+    "ukphone": "'dʒuəri"
+  },
+  {
+    "name": "justify",
+    "trans": [
+      "v. 證明…是正當的"
+    ],
+    "usphone": "'dʒʌstə'fai",
+    "ukphone": "'dʒʌstɪfaɪ"
+  },
+  {
+    "name": "juvenile",
+    "trans": [
+      "adj./n. 少年的，少年特有的；幼稚的，不成熟的",
+      "未成年人，少年"
+    ],
+    "usphone": "'dʒʊvənaɪl",
+    "ukphone": "'dʒuːvənaɪl"
+  },
+  {
+    "name": "kidnap",
+    "trans": [
+      "v. 綁架，誘拐"
+    ],
+    "usphone": "'kɪdnæp",
+    "ukphone": "'kɪdnæp"
+  },
+  {
+    "name": "landlord",
+    "trans": [
+      "n. 地主，房東；店主"
+    ],
+    "usphone": "'lændlɔrd",
+    "ukphone": "'lændlɔːd"
+  },
+  {
+    "name": "laser",
+    "trans": [
+      "n. 雷射"
+    ],
+    "usphone": "'lezɚ",
+    "ukphone": "'leɪzə"
+  },
+  {
+    "name": "lawmaker",
+    "trans": [
+      "n.立法者"
+    ],
+    "usphone": "ˈlɔˌmekɚ",
+    "ukphone": "ˈlɔ:meɪkə(r)"
+  },
+  {
+    "name": "lawsuit",
+    "trans": [
+      "n.訴訟,訴訟案件"
+    ],
+    "usphone": "ˈlɔˌsut",
+    "ukphone": "ˈlɔ:su:t"
+  },
+  {
+    "name": "layer",
+    "trans": [
+      "n./v. 層，層次"
+    ],
+    "usphone": "'leɪr",
+    "ukphone": "'leɪə"
+  },
+  {
+    "name": "league",
+    "trans": [
+      "n. 聯盟，社團"
+    ],
+    "usphone": "lig",
+    "ukphone": "liːg"
+  },
+  {
+    "name": "legacy",
+    "trans": [
+      "n.遺產,遺贈"
+    ],
+    "usphone": "ˈlɛɡəsi",
+    "ukphone": "ˈlegəsi"
+  },
+  {
+    "name": "legendary",
+    "trans": [
+      "adj.傳說的,傳奇的,極其著名的n.傳說集,宗聖徒傳"
+    ],
+    "usphone": "ˈledʒənderi",
+    "ukphone": "ˈledʒəndri"
+  },
+  {
+    "name": "legislation",
+    "trans": [
+      "n. 法律，法規；立法，法律的制定"
+    ],
+    "usphone": ",lɛdʒɪs'leʃən",
+    "ukphone": "ˌledʒɪs'leɪʃn"
+  },
+  {
+    "name": "legislative",
+    "trans": [
+      "adj.（關於）立法的,立法決定的,有權立法的，用以立法的,立法機構的n.立法權,立法機關"
+    ],
+    "usphone": "ˈledʒɪsleɪtɪv",
+    "ukphone": "ˈledʒɪslətɪv"
+  },
+  {
+    "name": "legitimate",
+    "trans": [
+      "adj./v. 合情合理的；合理的，法律認可的",
+      "使合法"
+    ],
+    "usphone": "ləˈdʒɪtəmɪt",
+    "ukphone": "lɪ'dʒɪtɪmət"
+  },
+  {
+    "name": "lest",
+    "trans": [
+      "conj. 唯恐，以免"
+    ],
+    "usphone": "lɛst",
+    "ukphone": "lest"
+  },
+  {
+    "name": "liability",
+    "trans": [
+      "n. 責任；負債，債務；不利條件，起妨礙作用的人"
+    ],
+    "usphone": "'laɪə'bɪləti",
+    "ukphone": "ˌlaɪə'bɪləti"
+  },
+  {
+    "name": "likelihood",
+    "trans": [
+      "n. 可能，可能性"
+    ],
+    "usphone": "'laɪklɪhʊd",
+    "ukphone": "'laɪklihud"
+  },
+  {
+    "name": "likewise",
+    "trans": [
+      "adv. 同樣地；也，又"
+    ],
+    "usphone": "'laɪkwaɪz",
+    "ukphone": "'laɪkwaɪz"
+  },
+  {
+    "name": "loop",
+    "trans": [
+      "n. 成環，成圈",
+      "圈，環，迴路；循環"
+    ],
+    "usphone": "lup",
+    "ukphone": "luːp"
+  },
+  {
+    "name": "lounge",
+    "trans": [
+      "n. 休息廳；休息室"
+    ],
+    "usphone": "laʊndʒ",
+    "ukphone": "laundʒ"
+  },
+  {
+    "name": "lump",
+    "trans": [
+      "n./v. 結塊；將…歸並在一起",
+      "塊，腫塊"
+    ],
+    "usphone": "lʌmp",
+    "ukphone": "lʌmp"
+  },
+  {
+    "name": "mainstream",
+    "trans": [
+      "n.（思想或行為的）主流,主要傾向，主要趨勢"
+    ],
+    "usphone": "ˈmenˌstrim",
+    "ukphone": "ˈmeɪnstri:m"
+  },
+  {
+    "name": "maintenance",
+    "trans": [
+      "n. 維持；保養；撫養費"
+    ],
+    "usphone": "'mentənəns",
+    "ukphone": "'meɪntənəns"
+  },
+  {
+    "name": "mammal",
+    "trans": [
+      "n. 哺乳動物"
+    ],
+    "usphone": "'mæml",
+    "ukphone": "'mæm(ə)l"
+  },
+  {
+    "name": "mandate",
+    "trans": [
+      "n.授權,任期,委任,命令vt.托管,批准vi.強制執行,委託辦理"
+    ],
+    "usphone": "ˈmænˌdet",
+    "ukphone": "ˈmændeɪt"
+  },
+  {
+    "name": "manifest",
+    "trans": [
+      "v./adj. 明顯的，顯然的，明瞭的",
+      "顯示，表明，證明；使顯現，使顯露"
+    ],
+    "usphone": "'mænɪfɛst",
+    "ukphone": "'mænɪfest"
+  },
+  {
+    "name": "manipulate",
+    "trans": [
+      "v. 操縱，控制；影響；操作，使用"
+    ],
+    "usphone": "mə'nɪpjulet",
+    "ukphone": "mə'nɪpjuleɪt"
+  },
+  {
+    "name": "mansion",
+    "trans": [
+      "n. 大廈，宅邸"
+    ],
+    "usphone": "'mænʃən",
+    "ukphone": "'mænʃn"
+  },
+  {
+    "name": "marine",
+    "trans": [
+      "adj./n. 海的，海生的；海事的，海軍的，海運的",
+      "海軍陸戰隊士兵"
+    ],
+    "usphone": "mə'rin",
+    "ukphone": "mə'riːn"
+  },
+  {
+    "name": "masculine",
+    "trans": [
+      "adj./n. 男性的，男子的；男子氣的"
+    ],
+    "usphone": "'mæskjəlɪn",
+    "ukphone": "'mæːskjəlɪn"
+  },
+  {
+    "name": "massage",
+    "trans": [
+      "n.按摩，推拿"
+    ],
+    "usphone": "məˈsɑ:ʒ",
+    "ukphone": "ˈmæsɑ:ʒ"
+  },
+  {
+    "name": "massive",
+    "trans": [
+      "adj. 大的，大而重的；大塊的；大量的，大規模的"
+    ],
+    "usphone": "'mæsɪv",
+    "ukphone": "'mæsɪv"
+  },
+  {
+    "name": "masterpiece",
+    "trans": [
+      "n. 傑作"
+    ],
+    "usphone": "'mæstəpis",
+    "ukphone": "'mɑːstəpiːs"
+  },
+  {
+    "name": "mattress",
+    "trans": [
+      "n.床墊,褥墊,空氣墊,建沈排"
+    ],
+    "usphone": "ˈmætrɪs",
+    "ukphone": "ˈmætrəs"
+  },
+  {
+    "name": "meantime",
+    "trans": [
+      "n./adv. 其間，同時"
+    ],
+    "usphone": "'min'taɪm",
+    "ukphone": "'miːntaɪm"
+  },
+  {
+    "name": "mechanism",
+    "trans": [
+      "n. 機械裝置；機制，機理；辦法，途徑"
+    ],
+    "usphone": "'mɛkənɪzəm",
+    "ukphone": "'mekənɪzəm"
+  },
+  {
+    "name": "medication",
+    "trans": [
+      "n. 藥物治療；藥物"
+    ],
+    "usphone": "'mɛdɪ'keʃən",
+    "ukphone": "ˌmedi'keɪʃn"
+  },
+  {
+    "name": "mentor",
+    "trans": [
+      "n.（無經驗之人的）有經驗可信賴的顧問vt.做…的良師；指導"
+    ],
+    "usphone": "'mentɔ:r",
+    "ukphone": "ˈmentɔ:(r)"
+  },
+  {
+    "name": "merge",
+    "trans": [
+      "v. 結合，合併，合為一體"
+    ],
+    "usphone": "mɝdʒ",
+    "ukphone": "mɜːdʒ"
+  },
+  {
+    "name": "metaphor",
+    "trans": [
+      "n.隱喻，暗喻,象徵"
+    ],
+    "usphone": "ˈmetəfər",
+    "ukphone": "ˈmetəfə(r)"
+  },
+  {
+    "name": "metropolitan",
+    "trans": [
+      "adj./n. 大都市的，大都會的；首都的"
+    ],
+    "usphone": ",mɛtrə'pɑlɪtən",
+    "ukphone": "ˌmetrə'pɒlɪtən"
+  },
+  {
+    "name": "midst",
+    "trans": [
+      "n./prep. 中部；中間；當中"
+    ],
+    "usphone": "mɪdst",
+    "ukphone": "'mɪdst"
+  },
+  {
+    "name": "migration",
+    "trans": [
+      "n.遷移，移居"
+    ],
+    "usphone": "maɪˈɡreʃən",
+    "ukphone": "maɪˈgreɪʃn"
+  },
+  {
+    "name": "milestone",
+    "trans": [
+      "n.里程碑,劃時代事件"
+    ],
+    "usphone": "ˈmaɪlstoʊn",
+    "ukphone": "ˈmaɪlstəʊn"
+  },
+  {
+    "name": "miniature",
+    "trans": [
+      "adj./n. 小型的，微小的",
+      "微小的模型，縮影；微型畫，微型人物像"
+    ],
+    "usphone": "ˈmɪniətʃɚ; ˈmɪnɪtʃɚ",
+    "ukphone": "'mɪnətʃə"
+  },
+  {
+    "name": "minimal",
+    "trans": [
+      "adj. 最小的，最低限度的"
+    ],
+    "usphone": "'mɪnɪməl",
+    "ukphone": "'mɪnɪməl"
+  },
+  {
+    "name": "minimize",
+    "trans": [
+      "v. 將…減少；最小化"
+    ],
+    "usphone": "'mɪnɪmaɪz",
+    "ukphone": "'mɪnɪmaɪz"
+  },
+  {
+    "name": "mint",
+    "trans": [
+      "n.薄荷,鑄幣廠,大量，尤指錢,來源vt.鑄造，鑄幣,發明或創造adj.嶄新的，完美的,未損壞的"
+    ],
+    "usphone": "mɪnt",
+    "ukphone": "mɪnt"
+  },
+  {
+    "name": "missionary",
+    "trans": [
+      "n./adj. 傳教士"
+    ],
+    "usphone": "'mɪʃənɛri",
+    "ukphone": "'mɪʃənri"
+  },
+  {
+    "name": "moan",
+    "trans": [
+      "n./v. 呻吟，嗚咽；抱怨，發牢騷",
+      "抱怨",
+      "呻吟聲，嗚咽聲；怨聲，牢騷"
+    ],
+    "usphone": "mon",
+    "ukphone": "məun"
+  },
+  {
+    "name": "mock",
+    "trans": [
+      "adj./v./n. 嘲笑，嘲弄",
+      "模擬的，演習的；假的，假裝的",
+      "嘲笑，嘲弄；模仿"
+    ],
+    "usphone": "mɑk",
+    "ukphone": "mɒk"
+  },
+  {
+    "name": "mode",
+    "trans": [
+      "n. 方式;風格;樣式;(設備的)模式，工作狀態;(情感或行為的)狀態，狀況"
+    ],
+    "usphone": "moʊd",
+    "ukphone": "məʊd"
+  },
+  {
+    "name": "modify",
+    "trans": [
+      "v. 更改，修改；修飾"
+    ],
+    "usphone": "'mɑdɪfaɪ",
+    "ukphone": "'mɒdɪfaɪ"
+  },
+  {
+    "name": "molecule",
+    "trans": [
+      "n. 分子"
+    ],
+    "usphone": "'mɑlɪkjul",
+    "ukphone": "'mɒlɪkjuːl"
+  },
+  {
+    "name": "monopoly",
+    "trans": [
+      "n. 壟斷，專賣；壟斷物，壟斷商品，專賣商品"
+    ],
+    "usphone": "mə'nɑpəli",
+    "ukphone": "mə'nɒpəli"
+  },
+  {
+    "name": "morality",
+    "trans": [
+      "n. 道德，道德性；德行，品行；道德觀，道德規則"
+    ],
+    "usphone": "məˈræləti",
+    "ukphone": "mə'ræləti"
+  },
+  {
+    "name": "mortality",
+    "trans": [
+      "n.死亡數，死亡率,必死性，必死的命運"
+    ],
+    "usphone": "mɔ:rˈtæləti",
+    "ukphone": "mɔ:ˈtæləti"
+  },
+  {
+    "name": "mortgage",
+    "trans": [
+      "n. 抵押，抵押借款",
+      "抵押"
+    ],
+    "usphone": "'mɔrɡɪdʒ",
+    "ukphone": "'mɔːgɪdʒ"
+  },
+  {
+    "name": "motive",
+    "trans": [
+      "n. 動機，目的"
+    ],
+    "usphone": "'motɪv",
+    "ukphone": "'məutɪv"
+  },
+  {
+    "name": "mount",
+    "trans": [
+      "n./v. 登上；發起；安放；增加，加劇",
+      "山，峰"
+    ],
+    "usphone": "maʊnt",
+    "ukphone": "maunt"
+  },
+  {
+    "name": "mumble",
+    "trans": [
+      "vt.& vi.咕噥,抿著嘴嚼n.含糊的話,咕噥"
+    ],
+    "usphone": "ˈmʌmbəl",
+    "ukphone": "ˈmʌmbl"
+  },
+  {
+    "name": "municipal",
+    "trans": [
+      "adj. 市的，市政的"
+    ],
+    "usphone": "mju'nɪsɪpl",
+    "ukphone": "mjuː'nɪsɪpl"
+  },
+  {
+    "name": "muscular",
+    "trans": [
+      "adj. 肌肉發達的，強壯的；肌肉的"
+    ],
+    "usphone": "'mʌskjəlɚ",
+    "ukphone": "'mʌskjələ"
+  },
+  {
+    "name": "mustard",
+    "trans": [
+      "n. 芥末，芥子粉"
+    ],
+    "usphone": "ˈmʌstərd",
+    "ukphone": "ˈmʌstəd"
+  },
+  {
+    "name": "myth",
+    "trans": [
+      "n. 杜撰出來的人；神話"
+    ],
+    "usphone": "mɪθ",
+    "ukphone": "mɪθ"
+  },
+  {
+    "name": "naive",
+    "trans": [
+      "adj. 幼稚的；天真的；輕信的"
+    ],
+    "usphone": "naɪ'iv",
+    "ukphone": "naɪ'iːv"
+  },
+  {
+    "name": "narrative",
+    "trans": [
+      "n./adj. 敘述文，故事；敘述，講述"
+    ],
+    "usphone": "'nærətɪv",
+    "ukphone": "'nærətɪv"
+  },
+  {
+    "name": "nasty",
+    "trans": [
+      "adj. 令人討厭的，令人厭惡的；難弄的，困難的；嚴重的，惡劣的，險惡的；下流的，道德敗壞的"
+    ],
+    "usphone": "'næsti",
+    "ukphone": "'nɑːsti"
+  },
+  {
+    "name": "negotiation",
+    "trans": [
+      "n. 談判，轉讓"
+    ],
+    "usphone": "nɪˌgoʊʃiˈeɪʃn",
+    "ukphone": "nɪˌgəʊʃiˈeɪʃn"
+  },
+  {
+    "name": "neutral",
+    "trans": [
+      "adj./n. 中立的；中性的"
+    ],
+    "usphone": "'nʊtrəl",
+    "ukphone": "'njuːtrəl"
+  },
+  {
+    "name": "nominate",
+    "trans": [
+      "v. 提名，任命；推薦，指定"
+    ],
+    "usphone": "'nɑmɪnet",
+    "ukphone": "'nɒmɪneɪt"
+  },
+  {
+    "name": "nomination",
+    "trans": [
+      "n.任命,提名,被提名"
+    ],
+    "usphone": "ˌnɑ:mɪˈneɪʃn",
+    "ukphone": "ˌnɒmɪˈneɪʃn"
+  },
+  {
+    "name": "nominee",
+    "trans": [
+      "n.被提名者，候選人,被任命者,代名人"
+    ],
+    "usphone": "ˌnɑ:mɪˈni:",
+    "ukphone": "ˌnɒmɪˈni:"
+  },
+  {
+    "name": "nonprofit",
+    "trans": [
+      "adj.非營利的"
+    ],
+    "usphone": "nɑnˈprɑfɪt",
+    "ukphone": "ˌnɒn'prɒfɪt"
+  },
+  {
+    "name": "norm",
+    "trans": [
+      "n. 標準，規範；准則"
+    ],
+    "usphone": "nɔrm",
+    "ukphone": "nɔːm"
+  },
+  {
+    "name": "noticeable",
+    "trans": [
+      "adj. 顯而易見的"
+    ],
+    "usphone": "'notɪsəbl",
+    "ukphone": "'nəutɪsəbl"
+  },
+  {
+    "name": "notify",
+    "trans": [
+      "v. 通知，告知，報告"
+    ],
+    "usphone": "'notə'fai",
+    "ukphone": "'nəutɪfaɪ"
+  },
+  {
+    "name": "notion",
+    "trans": [
+      "n. 概念，觀念；意圖，想法，念頭"
+    ],
+    "usphone": "'noʃən",
+    "ukphone": "'nəuʃn"
+  },
+  {
+    "name": "nowhere",
+    "trans": [
+      "adv. 任何地方都不,無處"
+    ],
+    "usphone": "'no'wɛr",
+    "ukphone": "'nəuhweə"
+  },
+  {
+    "name": "nutrient",
+    "trans": [
+      "n.營養物，營養品，養分，養料,滋養物adj.營養的，滋養的"
+    ],
+    "usphone": "ˈnu:triənt",
+    "ukphone": "ˈnju:triənt"
+  },
+  {
+    "name": "nutrition",
+    "trans": [
+      "n. 營養，滋養"
+    ],
+    "usphone": "nu'trɪʃən",
+    "ukphone": "nju'trɪʃn"
+  },
+  {
+    "name": "obligation",
+    "trans": [
+      "n. 義務，責任"
+    ],
+    "usphone": ",ɑblɪ'ɡeʃən",
+    "ukphone": "ˌɒblɪ'geɪʃn"
+  },
+  {
+    "name": "obscure",
+    "trans": [
+      "adj./v. 不著名的，不重要的；費解的，模糊不清的",
+      "使變糊，掩蓋"
+    ],
+    "usphone": "əb'skjʊr",
+    "ukphone": "əb'skjuə"
+  },
+  {
+    "name": "observer",
+    "trans": [
+      "n. 觀察員，觀察者"
+    ],
+    "usphone": "əb'zɝvɚ",
+    "ukphone": "əb'zɜːvə"
+  },
+  {
+    "name": "odds",
+    "trans": [
+      "n.希望，可能性,幾率，勝算,掣肘的事情,逆境"
+    ],
+    "usphone": "ɑ:dz",
+    "ukphone": "ɒdz"
+  },
+  {
+    "name": "offering",
+    "trans": [
+      "n. 供品，祭品"
+    ],
+    "usphone": "'ɔfərɪŋ",
+    "ukphone": "'ɒf(ə)rɪŋ"
+  },
+  {
+    "name": "olive",
+    "trans": [
+      "adj./n. 橄欖，橄欖樹"
+    ],
+    "usphone": "'ɑlɪv",
+    "ukphone": "'ɒlɪv"
+  },
+  {
+    "name": "operational",
+    "trans": [
+      "adj. 運轉的；可使用的；操作上的"
+    ],
+    "usphone": "'ɑpə'reʃənl",
+    "ukphone": "ˌɒpə'reɪʃənl"
+  },
+  {
+    "name": "opponent",
+    "trans": [
+      "n. 對手，敵手，對抗者"
+    ],
+    "usphone": "ə'ponənt",
+    "ukphone": "ə'pəunənt"
+  },
+  {
+    "name": "opposition",
+    "trans": [
+      "n. 反對，反對派，敵對"
+    ],
+    "usphone": "ˌɑ:pəˈzɪʃn",
+    "ukphone": "ˌɒpəˈzɪʃn"
+  },
+  {
+    "name": "opt",
+    "trans": [
+      "vi.選擇，挑選"
+    ],
+    "usphone": "ɑ:pt",
+    "ukphone": "ɒpt"
+  },
+  {
+    "name": "optimism",
+    "trans": [
+      "n. 樂觀，樂觀主義"
+    ],
+    "usphone": "'ɑptɪmɪzəm",
+    "ukphone": "'ɒptɪmɪzəm"
+  },
+  {
+    "name": "optional",
+    "trans": [
+      "adj. 可選擇的，選修的"
+    ],
+    "usphone": "'ɑpʃənl",
+    "ukphone": "'ɒpʃənl"
+  },
+  {
+    "name": "orchard",
+    "trans": [
+      "n.（通常指圍起來的）果園,果園裡的全部果樹,<俚>棒球場"
+    ],
+    "usphone": "ˈɔ:rtʃərd",
+    "ukphone": "ˈɔ:tʃəd"
+  },
+  {
+    "name": "organism",
+    "trans": [
+      "n. 生物，有機體；機體，有機組織"
+    ],
+    "usphone": "'ɔrɡənɪzəm",
+    "ukphone": "'ɔːgənɪzəm"
+  },
+  {
+    "name": "originality",
+    "trans": [
+      "n.獨創性，創造性,匠心,獨到之處,新穎"
+    ],
+    "usphone": "əˌrɪdʒəˈnælɪti",
+    "ukphone": "əˌrɪdʒəˈnæləti"
+  },
+  {
+    "name": "outfit",
+    "trans": [
+      "n./v. 全套服裝；一組人；全套裝備，全套工具"
+    ],
+    "usphone": "'aʊtfɪt",
+    "ukphone": "'autfɪt"
+  },
+  {
+    "name": "outlet",
+    "trans": [
+      "n. 出口，出路；發洩途徑"
+    ],
+    "usphone": "'aʊtlɛt",
+    "ukphone": "'autlet"
+  },
+  {
+    "name": "output",
+    "trans": [
+      "n. 產量，輸出量"
+    ],
+    "usphone": "'aʊtpʊt",
+    "ukphone": "'autput"
+  },
+  {
+    "name": "outsider",
+    "trans": [
+      "n.局外人，圈外人,無取勝希望者,（比賽中的）冷門選手"
+    ],
+    "usphone": "aʊtˈsaɪdɚ",
+    "ukphone": "ˌaʊtˈsaɪdə(r)"
+  },
+  {
+    "name": "overall",
+    "trans": [
+      "adj./adv./n. 全面的，總體的，全部的"
+    ],
+    "usphone": ",ovə'rɔl",
+    "ukphone": "ˌəuvər'ɔːl"
+  },
+  {
+    "name": "overhead",
+    "trans": [
+      "adj. 在頭頂上;架空的"
+    ],
+    "usphone": ",ovɚ'hɛd",
+    "ukphone": "əʊvə'hed"
+  },
+  {
+    "name": "oversee",
+    "trans": [
+      "vt.監督，監視,俯瞰,錯過，寬恕，省略"
+    ],
+    "usphone": "ˌoʊvərˈsi:",
+    "ukphone": "ˌəʊvəˈsi:"
+  },
+  {
+    "name": "overtake",
+    "trans": [
+      "v. 追上，超過；突然降臨於，意外地碰上"
+    ],
+    "usphone": ",ovɚ'tek",
+    "ukphone": "ˌəuvə'teɪk"
+  },
+  {
+    "name": "overturn",
+    "trans": [
+      "v./n. 傾覆，翻轉，翻倒",
+      "使翻轉，使傾覆，使倒下；顛覆，推翻"
+    ],
+    "usphone": "'ovətɝn",
+    "ukphone": "ˌəuvə'tɜːn"
+  },
+  {
+    "name": "overwhelm",
+    "trans": [
+      "v. 使受不了，使不知所措；征服，制服"
+    ],
+    "usphone": "ovɚˈhwɛlm",
+    "ukphone": "ˌəuvə'welm"
+  },
+  {
+    "name": "parallel",
+    "trans": [
+      "n. 極其相似的人,緯線"
+    ],
+    "usphone": "'pærəlɛl",
+    "ukphone": "'pærəlel"
+  },
+  {
+    "name": "participant",
+    "trans": [
+      "n. 參加者，參與者"
+    ],
+    "usphone": "pɑr'tɪsəpənt",
+    "ukphone": "pɑː'tɪsɪpənt"
+  },
+  {
+    "name": "particle",
+    "trans": [
+      "n. 粒子，微粒；小品詞，語助詞"
+    ],
+    "usphone": "'pɑrtɪkl",
+    "ukphone": "'pɑːtɪkl"
+  },
+  {
+    "name": "partly",
+    "trans": [
+      "adv. 部分地,在一定程度上"
+    ],
+    "usphone": "ˈpɑ:rtli",
+    "ukphone": "ˈpɑ:tli"
+  },
+  {
+    "name": "passionate",
+    "trans": [
+      "adj.熱烈的,激昂的,易怒的,易被情慾所支配的"
+    ],
+    "usphone": "ˈpæʃənɪt",
+    "ukphone": "ˈpæʃənət"
+  },
+  {
+    "name": "pastry",
+    "trans": [
+      "n. 油酥面團，酥皮糕點"
+    ],
+    "usphone": "'pestri",
+    "ukphone": "'peɪstri"
+  },
+  {
+    "name": "patch",
+    "trans": [
+      "n./v. 補丁；斑，與周圍不同的部分；一小塊地",
+      "補，修補"
+    ],
+    "usphone": "pætʃ",
+    "ukphone": "pætʃ"
+  },
+  {
+    "name": "patent",
+    "trans": [
+      "n.專利權，專利證書"
+    ],
+    "usphone": "'pætnt",
+    "ukphone": "'pætnt"
+  },
+  {
+    "name": "pathetic",
+    "trans": [
+      "adj. 差勁的，令人生厭的；引起憐憫的，可憐的，可悲的"
+    ],
+    "usphone": "pə'θɛtɪk",
+    "ukphone": "pə'θetɪk"
+  },
+  {
+    "name": "patrol",
+    "trans": [
+      "n./v. 巡邏，巡查",
+      "巡邏，巡查；巡邏兵，巡邏隊"
+    ],
+    "usphone": "pə'trol",
+    "ukphone": "pə'trəul"
+  },
+  {
+    "name": "patron",
+    "trans": [
+      "n. 資助人，贊助人；老主顧，顧客"
+    ],
+    "usphone": "'petrən",
+    "ukphone": "'peɪtrən"
+  },
+  {
+    "name": "peasant",
+    "trans": [
+      "n. 農民；佃農"
+    ],
+    "usphone": "ˈpɛzənt",
+    "ukphone": "ˈpeznt"
+  },
+  {
+    "name": "pedal",
+    "trans": [
+      "n./v. 踩踏板，騎車",
+      "踏板，踏腳",
+      "腳蹬，踩動…的踏板"
+    ],
+    "usphone": "'pɛdl",
+    "ukphone": "'pedl"
+  },
+  {
+    "name": "pedestrian",
+    "trans": [
+      "n. 步行者，行人"
+    ],
+    "usphone": "pə'dɛstrɪən",
+    "ukphone": "pə'destriən"
+  },
+  {
+    "name": "penetrate",
+    "trans": [
+      "v. 透入，滲入，進入；刺穿；洞察，瞭解"
+    ],
+    "usphone": "'pɛnətret",
+    "ukphone": "'penɪtreɪt"
+  },
+  {
+    "name": "pension",
+    "trans": [
+      "n. 養老金"
+    ],
+    "usphone": "'pɛnʃən",
+    "ukphone": "'penʃn"
+  },
+  {
+    "name": "perceive",
+    "trans": [
+      "v. 感知，感覺，察覺；認識到，意識到；理解"
+    ],
+    "usphone": "pɚ'siv",
+    "ukphone": "pə'siːv"
+  },
+  {
+    "name": "perception",
+    "trans": [
+      "n. 感知，覺察；認識，觀念，看法"
+    ],
+    "usphone": "pɚ'sɛpʃən",
+    "ukphone": "pə'sepʃn"
+  },
+  {
+    "name": "performer",
+    "trans": [
+      "n. 表演者，執行者"
+    ],
+    "usphone": "pɚ'fɔrmɚ",
+    "ukphone": "pə'fɔːmə(r)"
+  },
+  {
+    "name": "persist",
+    "trans": [
+      "v. 堅持，持續"
+    ],
+    "usphone": "pɚ'sɪst",
+    "ukphone": "pə'sɪst"
+  },
+  {
+    "name": "personnel",
+    "trans": [
+      "n. 全體人員，職員"
+    ],
+    "usphone": ",pɝsə'nɛl",
+    "ukphone": "ˌpɜːsə'nel"
+  },
+  {
+    "name": "perspective",
+    "trans": [
+      "n./adj. 視角，觀點；遠景，景觀；透視畫法，透視圖"
+    ],
+    "usphone": "pɚ'spɛktɪv",
+    "ukphone": "pə'spektɪv"
+  },
+  {
+    "name": "pessimism",
+    "trans": [
+      "n.悲觀,悲觀情緒,悲觀主義"
+    ],
+    "usphone": "ˈpɛsəˌmɪzəm",
+    "ukphone": "ˈpesɪmɪzəm"
+  },
+  {
+    "name": "petition",
+    "trans": [
+      "n. 請願，正式請求",
+      "請願書，申請書；訴狀"
+    ],
+    "usphone": "pə'tɪʃən",
+    "ukphone": "pə'tɪʃn"
+  },
+  {
+    "name": "petty",
+    "trans": [
+      "adj. 小的，瑣碎的；不重要的；氣量小的，心胸狹窄的"
+    ],
+    "usphone": "'pɛti",
+    "ukphone": "'peti"
+  },
+  {
+    "name": "phase",
+    "trans": [
+      "n./v. 階段；方面；相，相位"
+    ],
+    "usphone": "fez",
+    "ukphone": "feɪz"
+  },
+  {
+    "name": "photographic",
+    "trans": [
+      "adj.攝影（術）的,攝影用的,逼真的,（尤指記憶）記得詳細準確的"
+    ],
+    "usphone": "ˌfoʊtəˈgræfɪk",
+    "ukphone": "ˌfəʊtəˈgræfɪk"
+  },
+  {
+    "name": "pickup",
+    "trans": [
+      "n.收集,<口>搭車（者）,唱機唱頭,小卡車adj.臨時湊成的，偶然認識的"
+    ],
+    "usphone": "ˈpɪkˌʌp",
+    "ukphone": "ˈpɪkʌp"
+  },
+  {
+    "name": "pier",
+    "trans": [
+      "n.碼頭，防波堤,橋墩,窗間壁"
+    ],
+    "usphone": "pɪr",
+    "ukphone": "pɪə(r)"
+  },
+  {
+    "name": "pillar",
+    "trans": [
+      "n. 柱，柱子；棟梁"
+    ],
+    "usphone": "'pɪlɚ",
+    "ukphone": "'pɪlə"
+  },
+  {
+    "name": "pipeline",
+    "trans": [
+      "n.管道,輸油管道,渠道，傳遞途徑vt.（通過管道）運輸，傳遞,為…安裝管道"
+    ],
+    "usphone": "ˈpaɪpˌlaɪn",
+    "ukphone": "ˈpaɪplaɪn"
+  },
+  {
+    "name": "pirate",
+    "trans": [
+      "n./v. 非法盜印者，侵犯版權者；海盜",
+      "盜用，非法盜印"
+    ],
+    "usphone": "'paɪrət",
+    "ukphone": "'paɪrət"
+  },
+  {
+    "name": "pitcher",
+    "trans": [
+      "n.大水罐,投擲的人"
+    ],
+    "usphone": "ˈpɪtʃɚ",
+    "ukphone": "ˈpɪtʃə(r)"
+  },
+  {
+    "name": "placement",
+    "trans": [
+      "n.安置，放置,實習工作，實習課,定位，足定位球"
+    ],
+    "usphone": "ˈpleɪsmənt",
+    "ukphone": "ˈpleɪsmənt"
+  },
+  {
+    "name": "plea",
+    "trans": [
+      "n. 懇求，請求；抗辯，答辯，辯護；藉口，托辭"
+    ],
+    "usphone": "pli",
+    "ukphone": "pliː"
+  },
+  {
+    "name": "plead",
+    "trans": [
+      "v. 懇求，請求；申訴，答辯，辯護",
+      "為…辯護，提出…為理由"
+    ],
+    "usphone": "plid",
+    "ukphone": "pliːd"
+  },
+  {
+    "name": "pledge",
+    "trans": [
+      "n./v. 保證，誓言",
+      "保證，許諾"
+    ],
+    "usphone": "plɛdʒ",
+    "ukphone": "pledʒ"
+  },
+  {
+    "name": "plunge",
+    "trans": [
+      "n./v. 縱身投入，猛衝；猛跌"
+    ],
+    "usphone": "plʌndʒ",
+    "ukphone": "plʌndʒ"
+  },
+  {
+    "name": "plural",
+    "trans": [
+      "adj./n. 複數的",
+      "複數"
+    ],
+    "usphone": "'plʊrəl",
+    "ukphone": "'pluərəl"
+  },
+  {
+    "name": "poetic",
+    "trans": [
+      "adj.詩的，韻文的,有詩意的,詩人的n.詩學,詩論"
+    ],
+    "usphone": "poʊˈetɪk",
+    "ukphone": "pəʊˈetɪk"
+  },
+  {
+    "name": "poke",
+    "trans": [
+      "v./n. 伸出，突出",
+      "戳，捅；用…戳，把…戳向；伸出，突出",
+      "戳，捅"
+    ],
+    "usphone": "pok",
+    "ukphone": "pəuk"
+  },
+  {
+    "name": "porch",
+    "trans": [
+      "n. 門廊"
+    ],
+    "usphone": "pɔrtʃ",
+    "ukphone": "pɔːtʃ"
+  },
+  {
+    "name": "portfolio",
+    "trans": [
+      "n.公文包,代表作品集,證券投資組合,部長大臣的職位"
+    ],
+    "usphone": "pɔ:rtˈfoʊlioʊ",
+    "ukphone": "pɔ:tˈfəʊliəʊ"
+  },
+  {
+    "name": "practitioner",
+    "trans": [
+      "n.從業者,執業醫生,習藝者,專門人才"
+    ],
+    "usphone": "prækˈtɪʃənɚ",
+    "ukphone": "prækˈtɪʃənə(r)"
+  },
+  {
+    "name": "precaution",
+    "trans": [
+      "n. 預防；防備，警惕"
+    ],
+    "usphone": "prɪ'kɔʃən",
+    "ukphone": "prɪ'kɔːʃn"
+  },
+  {
+    "name": "predator",
+    "trans": [
+      "n.以掠奪為生的人,捕食其他動物的動物，食肉動物"
+    ],
+    "usphone": "ˈpredətər",
+    "ukphone": "ˈpredətə(r)"
+  },
+  {
+    "name": "preference",
+    "trans": [
+      "n. 選擇，趨向"
+    ],
+    "usphone": "'prɛfrəns",
+    "ukphone": "'prefrəns"
+  },
+  {
+    "name": "prejudice",
+    "trans": [
+      "n. 偏見，成見"
+    ],
+    "usphone": "'prɛdʒədɪs",
+    "ukphone": "'predʒudɪs"
+  },
+  {
+    "name": "preliminary",
+    "trans": [
+      "adj./n. 預備的，初步的",
+      "初步做法，起始行為"
+    ],
+    "usphone": "prɪ'lɪmɪnɛri",
+    "ukphone": "prɪ'lɪmɪnəri"
+  },
+  {
+    "name": "premature",
+    "trans": [
+      "adj. 比預期時間早的；不成熟的，倉促的"
+    ],
+    "usphone": ",primə'tʃʊr",
+    "ukphone": "'premətʃə"
+  },
+  {
+    "name": "premier",
+    "trans": [
+      "n. 首相，總理"
+    ],
+    "usphone": "prɪ'mɪr",
+    "ukphone": "'premiə"
+  },
+  {
+    "name": "premise",
+    "trans": [
+      "n. 房屋和地基，經營場址；前提，假設"
+    ],
+    "usphone": "ˈpremɪs",
+    "ukphone": "'premɪs"
+  },
+  {
+    "name": "premium",
+    "trans": [
+      "n. 高級的，優質的；售價高的",
+      "保險金；額外費用，加付款；獎品，贈品；額外津貼"
+    ],
+    "usphone": "'primɪəm",
+    "ukphone": "'priːmiəm"
+  },
+  {
+    "name": "prescribe",
+    "trans": [
+      "v. 開；吩咐採用；規定，指定"
+    ],
+    "usphone": "prɪ'skraɪb",
+    "ukphone": "prɪ'skraɪb"
+  },
+  {
+    "name": "prescription",
+    "trans": [
+      "n. 處方，藥方"
+    ],
+    "usphone": "prɪ'skrɪpʃən",
+    "ukphone": "prɪ'skrɪpʃn"
+  },
+  {
+    "name": "presidency",
+    "trans": [
+      "n.總統,總統的任期,管轄,支配"
+    ],
+    "usphone": "'prɛzɪdənsi",
+    "ukphone": "ˈprezɪdənsi"
+  },
+  {
+    "name": "presidential",
+    "trans": [
+      "adj. 總統的，首長的，統轄的"
+    ],
+    "usphone": "ˌprɛzɪˈdɛnʃəl",
+    "ukphone": "ˌprezɪ'denʃl"
+  },
+  {
+    "name": "presumably",
+    "trans": [
+      "adv. 大概，可能，據推測"
+    ],
+    "usphone": "prɪ'zuməbli",
+    "ukphone": "prɪ'zjuːməbli"
+  },
+  {
+    "name": "presume",
+    "trans": [
+      "v. 擅自行事",
+      "推測，假定，相信；冒昧，擅自；認定，推定"
+    ],
+    "usphone": "prɪ'zum",
+    "ukphone": "prɪ'zjuːm"
+  },
+  {
+    "name": "prevail",
+    "trans": [
+      "v. 流行，盛行"
+    ],
+    "usphone": "pri'vel",
+    "ukphone": "prɪ'veɪl"
+  },
+  {
+    "name": "prey",
+    "trans": [
+      "n./v. 捕食；折磨，使煩惱",
+      "被捕食的動物，捕獲物；受害者"
+    ],
+    "usphone": "pre",
+    "ukphone": "preɪ"
+  },
+  {
+    "name": "prior",
+    "trans": [
+      "adj./adv./n. 在前的；優先的"
+    ],
+    "usphone": "'praɪɚ",
+    "ukphone": "'praɪə"
+  },
+  {
+    "name": "proclaim",
+    "trans": [
+      "v. 宣告，宣佈，聲明；顯示"
+    ],
+    "usphone": "prə'klem",
+    "ukphone": "prə'kleɪm"
+  },
+  {
+    "name": "productivity",
+    "trans": [
+      "n. 生產力；生產率"
+    ],
+    "usphone": ",prodʌk'tɪvəti",
+    "ukphone": "ˌprɒdʌk'tɪvəti"
+  },
+  {
+    "name": "profile",
+    "trans": [
+      "n./v. 側面；人物簡介；輪廓，形象；姿態，引人注目的狀態",
+      "為…描繪；寫…的傳略"
+    ],
+    "usphone": "'profaɪl",
+    "ukphone": "'prəufaɪl"
+  },
+  {
+    "name": "profound",
+    "trans": [
+      "adj. 深度的，深切的，深遠的；知識淵博的，見解深刻的；深奧的"
+    ],
+    "usphone": "prə'faʊnd",
+    "ukphone": "prə'faund"
+  },
+  {
+    "name": "progressive",
+    "trans": [
+      "adj./n. 前進的；漸進的；進行式的"
+    ],
+    "usphone": "prə'ɡrɛsɪv",
+    "ukphone": "prə'gresɪv"
+  },
+  {
+    "name": "prohibit",
+    "trans": [
+      "v. 禁止"
+    ],
+    "usphone": "prə'hɪbɪt",
+    "ukphone": "prə'hɪbɪt"
+  },
+  {
+    "name": "projection",
+    "trans": [
+      "n.預測,規劃，設計,心投射,突起物"
+    ],
+    "usphone": "prəˈdʒɛkʃən",
+    "ukphone": "prəˈdʒekʃn"
+  },
+  {
+    "name": "prolong",
+    "trans": [
+      "v. 拉長，延長"
+    ],
+    "usphone": "prəˈlɑːŋ",
+    "ukphone": "prə'lɒŋ"
+  },
+  {
+    "name": "prone",
+    "trans": [
+      "adj. 易於…的，很有可能…的；俯臥的"
+    ],
+    "usphone": "pron",
+    "ukphone": "prəun"
+  },
+  {
+    "name": "propaganda",
+    "trans": [
+      "n. 宣傳"
+    ],
+    "usphone": "'prɑpə'gændə",
+    "ukphone": "ˌprɒpə'gændə"
+  },
+  {
+    "name": "prophet",
+    "trans": [
+      "n. 先知；預言者"
+    ],
+    "usphone": "'prɑfɪt",
+    "ukphone": "'prɒfɪt"
+  },
+  {
+    "name": "proportion",
+    "trans": [
+      "n./v. 比例；部分，份兒；均衡，相稱"
+    ],
+    "usphone": "prə'pɔrʃən",
+    "ukphone": "prə'pɔːʃn"
+  },
+  {
+    "name": "prosecution",
+    "trans": [
+      "n.控告，起訴，檢舉,原告及其律師的總稱,實施，實行，執行，貫徹，營業,從事"
+    ],
+    "usphone": "ˌprɑ:sɪˈkju:ʃn",
+    "ukphone": "ˌprɒsɪˈkju:ʃn"
+  },
+  {
+    "name": "prospect",
+    "trans": [
+      "n./v. 勘探，勘察",
+      "前景，前途，可能性；景象，景色；可能成為主顧的人；有希望的候選人"
+    ],
+    "usphone": "'prɑspɛkt",
+    "ukphone": "'prɒspekt"
+  },
+  {
+    "name": "province",
+    "trans": [
+      "n. 省"
+    ],
+    "usphone": "'prɑvɪns",
+    "ukphone": "'prɒvɪns"
+  },
+  {
+    "name": "provision",
+    "trans": [
+      "n. 供應；準備；條款，規定；給養，口糧"
+    ],
+    "usphone": "prə'vɪʒn",
+    "ukphone": "prə'vɪʒn"
+  },
+  {
+    "name": "provoke",
+    "trans": [
+      "v. 對…挑釁，激怒；激起，引起"
+    ],
+    "usphone": "prə'vok",
+    "ukphone": "prə'vəuk"
+  },
+  {
+    "name": "pulse",
+    "trans": [
+      "n. 脈搏，（光、能量、波等的）脈動，搏動"
+    ],
+    "usphone": "pʌls",
+    "ukphone": "pʌls"
+  },
+  {
+    "name": "purchase",
+    "trans": [
+      "v. 購買，採購"
+    ],
+    "usphone": "'pɝtʃəs",
+    "ukphone": "'pɜːtʃəs"
+  },
+  {
+    "name": "pyramid",
+    "trans": [
+      "n. 角錐形，金字塔"
+    ],
+    "usphone": "ˈpɪrəmɪd",
+    "ukphone": "ˈpɪrəmɪd"
+  },
+  {
+    "name": "qualify",
+    "trans": [
+      "v. 勝任，具有資格，合格；限定"
+    ],
+    "usphone": "ˈkwɑləˌfaɪ",
+    "ukphone": "'kwɒlɪfaɪ"
+  },
+  {
+    "name": "quest",
+    "trans": [
+      "n. 尋找，搜索；追求"
+    ],
+    "usphone": "kwɛst",
+    "ukphone": "kwest"
+  },
+  {
+    "name": "questionnaire",
+    "trans": [
+      "n. 調查表，問卷"
+    ],
+    "usphone": "ˌkwɛstʃənˈɛr",
+    "ukphone": "ˌkwestʃə'neə"
+  },
+  {
+    "name": "quiver",
+    "trans": [
+      "n./v. 顫抖，發抖，抖動",
+      "顫抖，抖動，顫聲"
+    ],
+    "usphone": "'kwɪvɚ",
+    "ukphone": "'kwɪvə"
+  },
+  {
+    "name": "quota",
+    "trans": [
+      "n. 定額，限額，配額"
+    ],
+    "usphone": "'kwotə",
+    "ukphone": "'kwəutə"
+  },
+  {
+    "name": "racism",
+    "trans": [
+      "n. 種族主義"
+    ],
+    "usphone": "'resɪzəm",
+    "ukphone": "'reɪsɪz(ə)m"
+  },
+  {
+    "name": "rack",
+    "trans": [
+      "n./v. 掛架，擱架",
+      "使痛苦，折磨；盡力使用"
+    ],
+    "usphone": "ræk",
+    "ukphone": "ræk"
+  },
+  {
+    "name": "radiation",
+    "trans": [
+      "n. 放射，放射物"
+    ],
+    "usphone": ",redɪ'eʃən",
+    "ukphone": "ˌreɪdi'eɪʃn"
+  },
+  {
+    "name": "radical",
+    "trans": [
+      "adj./n. 根本的，基本的；激進的，激進派的",
+      "激進分子"
+    ],
+    "usphone": "'rædɪkl",
+    "ukphone": "'rædɪkl"
+  },
+  {
+    "name": "ragged",
+    "trans": [
+      "adj.衣著破爛的，衣衫襤褸的,參差不齊的，凹凸不平的,粗糙刺耳的"
+    ],
+    "usphone": "ˈræɡɪd",
+    "ukphone": "ˈrægɪd"
+  },
+  {
+    "name": "raid",
+    "trans": [
+      "n./v. 襲擊；突入查抄，突入搜捕；劫掠"
+    ],
+    "usphone": "red",
+    "ukphone": "reɪd"
+  },
+  {
+    "name": "rail",
+    "trans": [
+      "n. 鐵路"
+    ],
+    "usphone": "rel",
+    "ukphone": "reɪl"
+  },
+  {
+    "name": "rally",
+    "trans": [
+      "n./v. 集合，團結；恢復，重新振作",
+      "集會；公路汽車賽"
+    ],
+    "usphone": "'ræli",
+    "ukphone": "'ræli"
+  },
+  {
+    "name": "ranch",
+    "trans": [
+      "n.大牧場，大農場,牧場工作人員vi.經營牧場,在牧場工作vt.經營牧場,在牧場飼養…"
+    ],
+    "usphone": "ræntʃ",
+    "ukphone": "rɑ:ntʃ"
+  },
+  {
+    "name": "random",
+    "trans": [
+      "adj. 隨意,未經事先考慮的"
+    ],
+    "usphone": "'rændəm",
+    "ukphone": "'rændəm"
+  },
+  {
+    "name": "ratio",
+    "trans": [
+      "n. 比，比率"
+    ],
+    "usphone": "'reʃɪo",
+    "ukphone": "'reɪʃiəu"
+  },
+  {
+    "name": "rational",
+    "trans": [
+      "adj. 理性的，理智的；合理的"
+    ],
+    "usphone": "'ræʃnəl",
+    "ukphone": "'ræʃnəl"
+  },
+  {
+    "name": "rattle",
+    "trans": [
+      "vt.& vi.（使）發出格格的響聲，（使）作嘎嘎聲,喋喋不休地說話vi.迅速而嘎嘎作響地移動，墮下或走動vt.使緊張，使恐懼,給（桅索）扎梯繩n.嘎嘎聲,發出嘎嘎聲的兒童玩具,呼嚕聲,音響構造"
+    ],
+    "usphone": "ˈrætl",
+    "ukphone": "ˈrætl"
+  },
+  {
+    "name": "realism",
+    "trans": [
+      "n.（文藝的）現實主義,現實主義的態度和行為,<哲>唯實論,實在論"
+    ],
+    "usphone": "ˈriəˌlɪzəm",
+    "ukphone": "ˈri:əlɪzəm"
+  },
+  {
+    "name": "realm",
+    "trans": [
+      "n. 界，領域，範圍；王國，國度"
+    ],
+    "usphone": "rɛlm",
+    "ukphone": "relm"
+  },
+  {
+    "name": "rear",
+    "trans": [
+      "adj./n. 後部的，背後的",
+      "後部，背面；後方",
+      "撫養，飼養；種植"
+    ],
+    "usphone": "rɪr",
+    "ukphone": "rɪə"
+  },
+  {
+    "name": "reassure",
+    "trans": [
+      "v. 使放心"
+    ],
+    "usphone": ",riə'ʃʊr",
+    "ukphone": "ˌriːə'ʃuə"
+  },
+  {
+    "name": "rebellion",
+    "trans": [
+      "n. 反叛，反抗"
+    ],
+    "usphone": "rɪ'bɛljən",
+    "ukphone": "rɪ'beljən"
+  },
+  {
+    "name": "recession",
+    "trans": [
+      "n. 衰退，衰退期"
+    ],
+    "usphone": "rɪ'sɛʃən",
+    "ukphone": "rɪ'seʃn"
+  },
+  {
+    "name": "recipient",
+    "trans": [
+      "n./adj. 接受者，接收者"
+    ],
+    "usphone": "rɪ'sɪpɪənt",
+    "ukphone": "rɪ'sɪpiənt"
+  },
+  {
+    "name": "recite",
+    "trans": [
+      "v. 背誦"
+    ],
+    "usphone": "rɪ'saɪt",
+    "ukphone": "rɪ'saɪt"
+  },
+  {
+    "name": "recommend",
+    "trans": [
+      "v. 推薦"
+    ],
+    "usphone": "'rɛkə'mɛnd",
+    "ukphone": "ˌrekə'mend"
+  },
+  {
+    "name": "recommendation",
+    "trans": [
+      "n. 推薦，推薦信；建議；優點，可取之處"
+    ],
+    "usphone": ",rɛkəmɛn'deʃən",
+    "ukphone": "ˌrekəmen'deɪʃn"
+  },
+  {
+    "name": "recruit",
+    "trans": [
+      "v./n. 招募，吸收",
+      "新兵；新成員"
+    ],
+    "usphone": "rɪ'krut",
+    "ukphone": "rɪ'kruːt"
+  },
+  {
+    "name": "refuge",
+    "trans": [
+      "n. 庇護所，避難處；庇護"
+    ],
+    "usphone": "'rɛfjʊdʒ",
+    "ukphone": "'refjuːdʒ"
+  },
+  {
+    "name": "regardless",
+    "trans": [
+      "adj. 不顧，不加理會"
+    ],
+    "usphone": "rɪ'ɡɑrdləs",
+    "ukphone": "rɪ'gɑːdləs"
+  },
+  {
+    "name": "regime",
+    "trans": [
+      "n. 政治制度，政權"
+    ],
+    "usphone": "re'ʒim",
+    "ukphone": "reɪ'ʒiːm"
+  },
+  {
+    "name": "rehearsal",
+    "trans": [
+      "n. 排練，排演"
+    ],
+    "usphone": "rɪ'hɝsl",
+    "ukphone": "rɪ'hɜːsl"
+  },
+  {
+    "name": "reinforce",
+    "trans": [
+      "v. 增強，加強，增援"
+    ],
+    "usphone": ",riɪn'fɔrs",
+    "ukphone": "ˌriːɪn'fɔːs"
+  },
+  {
+    "name": "reminder",
+    "trans": [
+      "n.令人回憶起…的東西,提醒…的東西,（告知該做某事的）通知單,提示信"
+    ],
+    "usphone": "rɪˈmaɪndər",
+    "ukphone": "rɪˈmaɪndə(r)"
+  },
+  {
+    "name": "removal",
+    "trans": [
+      "n. 除去，消除；移動，搬遷"
+    ],
+    "usphone": "rɪ'muvl",
+    "ukphone": "rɪ'muːvl"
+  },
+  {
+    "name": "render",
+    "trans": [
+      "v. 使得，致使；給予，提供；翻譯"
+    ],
+    "usphone": "'rɛndɚ",
+    "ukphone": "'rendə"
+  },
+  {
+    "name": "rental",
+    "trans": [
+      "n.租費，租金額"
+    ],
+    "usphone": "ˈrɛntl:",
+    "ukphone": "ˈrentl"
+  },
+  {
+    "name": "repay",
+    "trans": [
+      "v. 歸還；報答"
+    ],
+    "usphone": "ri'pɛi",
+    "ukphone": "rɪ'peɪ"
+  },
+  {
+    "name": "republican",
+    "trans": [
+      "n./adj. 共和政體的；共和黨的",
+      "共和黨人"
+    ],
+    "usphone": "rɪ'pʌblɪkən",
+    "ukphone": "rɪ'pʌblɪkən"
+  },
+  {
+    "name": "resemblance",
+    "trans": [
+      "n. 相似，形似"
+    ],
+    "usphone": "rɪ'zɛmbləns",
+    "ukphone": "rɪ'zembləns"
+  },
+  {
+    "name": "reservoir",
+    "trans": [
+      "n. 水庫，蓄水池；儲藏，匯集"
+    ],
+    "usphone": "'rɛzɚ,vɔr",
+    "ukphone": "'rezəvwɑː"
+  },
+  {
+    "name": "residence",
+    "trans": [
+      "n. 住處，住宅；居住；居住資格"
+    ],
+    "usphone": "'rɛzɪdəns",
+    "ukphone": "'rezɪdəns"
+  },
+  {
+    "name": "resident",
+    "trans": [
+      "n./adj. 居住的，定居的；住校的，住院的",
+      "居民，定居者；住院醫生"
+    ],
+    "usphone": "'rɛzɪdənt",
+    "ukphone": "'rezɪdənt"
+  },
+  {
+    "name": "residential",
+    "trans": [
+      "adj. 居住的，住宅的；寄宿的，住在住所的"
+    ],
+    "usphone": ",rɛzɪ'dɛnʃl",
+    "ukphone": "ˌrezɪ'denʃl"
+  },
+  {
+    "name": "resort",
+    "trans": [
+      "n./v. 求助，憑借，訴諸",
+      "求助，憑借，訴諸；求助的對象，採用的手段；常去之地，勝地"
+    ],
+    "usphone": "rɪ'zɔrt",
+    "ukphone": "rɪ'zɔːt"
+  },
+  {
+    "name": "respondent",
+    "trans": [
+      "n. 回答者；響應者；被告"
+    ],
+    "usphone": "rɪ'spɑndənt",
+    "ukphone": "rɪ'spɒndənt"
+  },
+  {
+    "name": "resume",
+    "trans": [
+      "v./n. 重新開始，繼續，恢復",
+      "摘要，概要；簡歷"
+    ],
+    "usphone": "rɪ'zju:m",
+    "ukphone": "rɪˈzjuːm; ˈrɛzjʊmeɪ"
+  },
+  {
+    "name": "retail",
+    "trans": [
+      "n./v. 零售"
+    ],
+    "usphone": "ˈri:teɪl",
+    "ukphone": "ˈri:teɪl"
+  },
+  {
+    "name": "revenue",
+    "trans": [
+      "n. 收入，收益；稅收，歲入"
+    ],
+    "usphone": "'rɛvənu",
+    "ukphone": "'revənjuː"
+  },
+  {
+    "name": "reverse",
+    "trans": [
+      "v./adj./n. 撤銷，推翻；反向，倒轉；徹底改變",
+      "反向的，相反的，倒轉的",
+      "相反，對立面；反面，背面，後面；挫折，逆境"
+    ],
+    "usphone": "rɪ'vɝs",
+    "ukphone": "rɪ'vɜːs"
+  },
+  {
+    "name": "rhetoric",
+    "trans": [
+      "n.修辭學,辯論法，雄辯術,華麗的文詞,花言巧語"
+    ],
+    "usphone": "ˈrɛtərɪk",
+    "ukphone": "ˈretərɪk"
+  },
+  {
+    "name": "rib",
+    "trans": [
+      "n./v. 肋骨"
+    ],
+    "usphone": "rɪb",
+    "ukphone": "rɪb"
+  },
+  {
+    "name": "ridge",
+    "trans": [
+      "n./v. 脊，山脊；壟，埂，脊狀突起"
+    ],
+    "usphone": "rɪdʒ",
+    "ukphone": "rɪdʒ"
+  },
+  {
+    "name": "ridiculous",
+    "trans": [
+      "adj. 荒謬的，愚蠢的"
+    ],
+    "usphone": "rɪ'dɪkjələs",
+    "ukphone": "rɪ'dɪkjələs"
+  },
+  {
+    "name": "rifle",
+    "trans": [
+      "n./v. 來復槍，步槍"
+    ],
+    "usphone": "'raɪfl",
+    "ukphone": "'raɪfl"
+  },
+  {
+    "name": "rigid",
+    "trans": [
+      "adj. 死板的,僵硬的,固執的"
+    ],
+    "usphone": "'rɪdʒɪd",
+    "ukphone": "'rɪdʒɪd"
+  },
+  {
+    "name": "rim",
+    "trans": [
+      "n./v. 邊，緣",
+      "環繞邊緣"
+    ],
+    "usphone": "rɪm",
+    "ukphone": "rɪm"
+  },
+  {
+    "name": "riot",
+    "trans": [
+      "n./v. 聚眾鬧事",
+      "暴亂，騷亂；極度豐富",
+      "把浪費在放蕩的生活上"
+    ],
+    "usphone": "'raɪət",
+    "ukphone": "'raɪət"
+  },
+  {
+    "name": "rip",
+    "trans": [
+      "v./n. 扯破，撕壞",
+      "裂口，裂縫"
+    ],
+    "usphone": "rɪp",
+    "ukphone": "rɪp"
+  },
+  {
+    "name": "risky",
+    "trans": [
+      "adj.冒險的，危險的,大膽的,<口>近乎猥褻的"
+    ],
+    "usphone": "ˈrɪski",
+    "ukphone": "ˈrɪski"
+  },
+  {
+    "name": "ritual",
+    "trans": [
+      "n./adj. 作為儀式一部分的；例行的",
+      "儀式；例行公事，老規矩"
+    ],
+    "usphone": "'rɪtʃuəl",
+    "ukphone": "'rɪtʃuəl"
+  },
+  {
+    "name": "rival",
+    "trans": [
+      "adj./n./v. 競爭的，對抗的",
+      "競爭對手，敵手；可與匹敵的人",
+      "與 …競爭；與…匹敵，比得上"
+    ],
+    "usphone": "'raɪvl",
+    "ukphone": "'raɪvl"
+  },
+  {
+    "name": "rod",
+    "trans": [
+      "n. 桿，棒"
+    ],
+    "usphone": "rɑd",
+    "ukphone": "rɒd"
+  },
+  {
+    "name": "sacred",
+    "trans": [
+      "adj. 害怕，恐懼，擔心"
+    ],
+    "usphone": "'sekrɪd",
+    "ukphone": "'seɪkrɪd"
+  },
+  {
+    "name": "saddle",
+    "trans": [
+      "n./v. 鞍，鞍狀物；車座",
+      "給…裝鞍；使承擔任務"
+    ],
+    "usphone": "'sædl",
+    "ukphone": "'sædl"
+  },
+  {
+    "name": "saint",
+    "trans": [
+      "n./v. 聖徒；聖人，道德高尚的人；[用於人名或地名等前]聖"
+    ],
+    "usphone": "sent",
+    "ukphone": "seɪnt"
+  },
+  {
+    "name": "salmon",
+    "trans": [
+      "n.鮭魚,鮭魚肉,大馬哈魚,鮭魚"
+    ],
+    "usphone": "ˈsæmən",
+    "ukphone": "ˈsæmən"
+  },
+  {
+    "name": "salon",
+    "trans": [
+      "n.沙龍，客廳,畫廊,（營業性的）廳，院,美術展覽會"
+    ],
+    "usphone": "səˈlɑ:n",
+    "ukphone": "ˈsælɒn"
+  },
+  {
+    "name": "sandal",
+    "trans": [
+      "n.涼鞋，草帶鞋,植檀香木v.使穿上涼鞋"
+    ],
+    "usphone": "ˈsændl",
+    "ukphone": "ˈsændl"
+  },
+  {
+    "name": "scan",
+    "trans": [
+      "v. 略讀，瀏覽，掃描"
+    ],
+    "usphone": "skæn",
+    "ukphone": "skæn"
+  },
+  {
+    "name": "scandal",
+    "trans": [
+      "n. 醜事，醜聞；流言蜚語；反感，憤慨"
+    ],
+    "usphone": "'skændl",
+    "ukphone": "'skændl"
+  },
+  {
+    "name": "scar",
+    "trans": [
+      "n. 傷疤，傷痕"
+    ],
+    "usphone": "skɑr",
+    "ukphone": "skɑː"
+  },
+  {
+    "name": "scenario",
+    "trans": [
+      "n.（行動的）方案,劇情概要,分鏡頭劇本"
+    ],
+    "usphone": "səˈnærioʊ",
+    "ukphone": "səˈnɑ:riəʊ"
+  },
+  {
+    "name": "scent",
+    "trans": [
+      "n./v. 香味，氣味；臭跡；蹤跡，線索；香水",
+      "嗅到，察覺"
+    ],
+    "usphone": "sɛnt",
+    "ukphone": "sent"
+  },
+  {
+    "name": "scheme",
+    "trans": [
+      "n./v. 密謀，策劃",
+      "計劃，方案；陰謀"
+    ],
+    "usphone": "skim",
+    "ukphone": "skiːm"
+  },
+  {
+    "name": "scope",
+    "trans": [
+      "n. 範圍；餘地，機會"
+    ],
+    "usphone": "skop",
+    "ukphone": "skəup"
+  },
+  {
+    "name": "scramble",
+    "trans": [
+      "v./n. 攀登，爬；爭奪，搶奪",
+      "擾亂，搞亂",
+      "攀登，爬行；爭奪，搶奪"
+    ],
+    "usphone": "'skræmbl",
+    "ukphone": "'skræmbl"
+  },
+  {
+    "name": "scrap",
+    "trans": [
+      "n./v. 碎片，碎屑；廢金屬；殘羹剩飯；少量，點滴",
+      "廢棄，拋棄"
+    ],
+    "usphone": "skræp",
+    "ukphone": "skræp"
+  },
+  {
+    "name": "script",
+    "trans": [
+      "n./v. 劇本，廣播稿；書寫用的字母；筆跡，手跡"
+    ],
+    "usphone": "skrɪpt",
+    "ukphone": "skrɪpt"
+  },
+  {
+    "name": "sector",
+    "trans": [
+      "n. 部門，部分；防禦地段，防區；扇形"
+    ],
+    "usphone": "'sɛktɚ",
+    "ukphone": "'sektə"
+  },
+  {
+    "name": "segment",
+    "trans": [
+      "n./v. 部分，片段；瓣"
+    ],
+    "usphone": "'sɛɡmənt",
+    "ukphone": "'segmənt"
+  },
+  {
+    "name": "seminar",
+    "trans": [
+      "n. 研究班，研討會"
+    ],
+    "usphone": "'sɛmɪnɑr",
+    "ukphone": "'semɪnɑː"
+  },
+  {
+    "name": "senator",
+    "trans": [
+      "n. 參議員"
+    ],
+    "usphone": "'sɛnətɚ",
+    "ukphone": "'senətə"
+  },
+  {
+    "name": "sensation",
+    "trans": [
+      "n. 感覺能力；感覺，知覺；轟動，引起轟動的事件"
+    ],
+    "usphone": "sɛn'seʃən",
+    "ukphone": "sen'seɪʃn"
+  },
+  {
+    "name": "sensitivity",
+    "trans": [
+      "n.敏感，感受性,儀器等的)靈敏性,攝感光度"
+    ],
+    "usphone": "ˌsɛnsɪˈtɪvɪti",
+    "ukphone": "ˌsensəˈtɪvəti"
+  },
+  {
+    "name": "sensor",
+    "trans": [
+      "n.傳感器，靈敏元件"
+    ],
+    "usphone": "ˈsensə",
+    "ukphone": "ˈsensə(r)"
+  },
+  {
+    "name": "sentiment",
+    "trans": [
+      "n. 意見，觀點；感情，情緒"
+    ],
+    "usphone": "'sɛntɪmənt",
+    "ukphone": "'sentɪmənt"
+  },
+  {
+    "name": "sentimental",
+    "trans": [
+      "adj.傷感的,多愁善感的,感情用事的,寓有情感的"
+    ],
+    "usphone": "ˌsɛntəˈmɛntl",
+    "ukphone": "ˌsentɪˈmentl"
+  },
+  {
+    "name": "sequence",
+    "trans": [
+      "n./v. 連續，接續，一連串；次序，順序"
+    ],
+    "usphone": "'sikwəns",
+    "ukphone": "'siːkwəns"
+  },
+  {
+    "name": "series",
+    "trans": [
+      "n. 一系列，連續；叢書，連續劇"
+    ],
+    "usphone": "'sɪriz",
+    "ukphone": "'sɪəriːz"
+  },
+  {
+    "name": "server",
+    "trans": [
+      "n. 發球員，服務器，伺候者"
+    ],
+    "usphone": "ˈsɜ:rvə(r)",
+    "ukphone": "ˈsɜ:və(r)"
+  },
+  {
+    "name": "session",
+    "trans": [
+      "n.一場,一節,一段時間"
+    ],
+    "usphone": "'sɛʃən",
+    "ukphone": "'seʃn"
+  },
+  {
+    "name": "setting",
+    "trans": [
+      "n. 環境，背景，佈景；調節，設定的位置"
+    ],
+    "usphone": "'sɛtɪŋ",
+    "ukphone": "'setɪŋ"
+  },
+  {
+    "name": "shareholder",
+    "trans": [
+      "n. 股東"
+    ],
+    "usphone": "ˈʃerhoʊldə(r)",
+    "ukphone": "ˈʃeəhəʊldə(r)"
+  },
+  {
+    "name": "shatter",
+    "trans": [
+      "v. 碎裂",
+      "使粉碎，砸碎；使破滅；使震驚"
+    ],
+    "usphone": "'ʃætɚ",
+    "ukphone": "'ʃætə"
+  },
+  {
+    "name": "shed",
+    "trans": [
+      "v./n. 脫落，脫去；流出，流下；發出，散髮",
+      "棚，小屋，貨棚"
+    ],
+    "usphone": "ʃɛd",
+    "ukphone": "ʃed"
+  },
+  {
+    "name": "sheer",
+    "trans": [
+      "adj./adv. 垂直地，陡峭地",
+      "急轉向，偏離",
+      "完全的，十足的；陡峭的，垂直的；極薄的，透明的"
+    ],
+    "usphone": "ʃɪr",
+    "ukphone": "ʃɪə"
+  },
+  {
+    "name": "sheriff",
+    "trans": [
+      "n.州長,執行吏,治安官"
+    ],
+    "usphone": "ˈʃɛrɪf",
+    "ukphone": "ˈʃerɪf"
+  },
+  {
+    "name": "shield",
+    "trans": [
+      "n./v. 防護物，護罩；盾",
+      "保護，防護"
+    ],
+    "usphone": "ʃild",
+    "ukphone": "ʃiːld"
+  },
+  {
+    "name": "shiver",
+    "trans": [
+      "n./v. 戰慄，顫抖"
+    ],
+    "usphone": "'ʃɪvɚ",
+    "ukphone": "'ʃɪvə"
+  },
+  {
+    "name": "shortage",
+    "trans": [
+      "n. 不足，缺少"
+    ],
+    "usphone": "'ʃɔrtɪdʒ",
+    "ukphone": "'ʃɔːtɪdʒ"
+  },
+  {
+    "name": "shove",
+    "trans": [
+      "v./n. 用力推，擠",
+      "亂推，擠；亂塞，隨意放",
+      "猛推"
+    ],
+    "usphone": "ʃʌv",
+    "ukphone": "ʃʌv"
+  },
+  {
+    "name": "shrug",
+    "trans": [
+      "n./v. 聳肩"
+    ],
+    "usphone": "ʃrʌɡ",
+    "ukphone": "ʃrʌg"
+  },
+  {
+    "name": "shuttle",
+    "trans": [
+      "n./v. vn. 合攏 （往返與兩個定點之間的）（火車汽車飛機）班車/機"
+    ],
+    "usphone": "'ʃʌtl",
+    "ukphone": "'ʃʌtl"
+  },
+  {
+    "name": "sibling",
+    "trans": [
+      "n.兄弟，姐妹,生同科，同屬,人氏族成員"
+    ],
+    "usphone": "ˈsɪblɪŋ",
+    "ukphone": "ˈsɪblɪŋ"
+  },
+  {
+    "name": "siege",
+    "trans": [
+      "n. 包圍，圍困"
+    ],
+    "usphone": "sidʒ",
+    "ukphone": "siːdʒ"
+  },
+  {
+    "name": "skeleton",
+    "trans": [
+      "n. 骨骼；框架，骨幹；梗概，提要"
+    ],
+    "usphone": "'skɛlɪtn",
+    "ukphone": "'skelɪtn"
+  },
+  {
+    "name": "skull",
+    "trans": [
+      "n. 顱骨，腦殼"
+    ],
+    "usphone": "skʌl",
+    "ukphone": "skʌl"
+  },
+  {
+    "name": "slam",
+    "trans": [
+      "n./v. 砰地關上；猛力拉，砰地放下；猛烈抨擊",
+      "砰的一聲"
+    ],
+    "usphone": "slæm",
+    "ukphone": "slæm"
+  },
+  {
+    "name": "slap",
+    "trans": [
+      "n./v./adv. 摑，掌擊，拍；啪的一聲放",
+      "摑，掌擊，拍"
+    ],
+    "usphone": "slæp",
+    "ukphone": "slæp"
+  },
+  {
+    "name": "slavery",
+    "trans": [
+      "n. 奴隸制度"
+    ],
+    "usphone": "ˈslevri",
+    "ukphone": "ˈsleɪvəri"
+  },
+  {
+    "name": "slot",
+    "trans": [
+      "n./v. 狹縫，狹槽；位置，空位",
+      "把…放入狹長開口中；把…納入其中，使有位置"
+    ],
+    "usphone": "slɑt",
+    "ukphone": "slɒt"
+  },
+  {
+    "name": "smash",
+    "trans": [
+      "v./n. 粉碎，打爛；狠打，猛擊；破滅，失敗；猛撞，猛衝",
+      "破碎 ；猛擊，猛撞；轟動的演出，巨大的成功"
+    ],
+    "usphone": "smæʃ",
+    "ukphone": "smæʃ"
+  },
+  {
+    "name": "smog",
+    "trans": [
+      "n. 煙霧(= smoke + fog)"
+    ],
+    "usphone": "smɑ:g",
+    "ukphone": "smɒg"
+  },
+  {
+    "name": "snatch",
+    "trans": [
+      "v. 奪，奪得，奪走"
+    ],
+    "usphone": "snætʃ",
+    "ukphone": "snætʃ"
+  },
+  {
+    "name": "sneak",
+    "trans": [
+      "v./n. 偷偷地走，溜",
+      "偷偷地做"
+    ],
+    "usphone": "snik",
+    "ukphone": "sniːk"
+  },
+  {
+    "name": "sniff",
+    "trans": [
+      "v. 抽鼻子（哭,患感冒時）"
+    ],
+    "usphone": "snɪf",
+    "ukphone": "snɪf"
+  },
+  {
+    "name": "soak",
+    "trans": [
+      "v./n. 浸，泡"
+    ],
+    "usphone": "sok",
+    "ukphone": "səuk"
+  },
+  {
+    "name": "soar",
+    "trans": [
+      "v. 猛增，劇增；高飛，升騰；高漲；高聳，屹立"
+    ],
+    "usphone": "sɔr",
+    "ukphone": "sɔː"
+  },
+  {
+    "name": "sob",
+    "trans": [
+      "n.& v. 抽泣，啜泣"
+    ],
+    "usphone": "sɑ:b",
+    "ukphone": "sɒb"
+  },
+  {
+    "name": "sober",
+    "trans": [
+      "adj./v. 未醉的，有節制的；嚴肅的，持重的；素淡的，暗淡的",
+      "醒酒，清醒"
+    ],
+    "usphone": "'sobɚ",
+    "ukphone": "'səubə"
+  },
+  {
+    "name": "soften",
+    "trans": [
+      "vt.（使）溫和,使緩和,減輕,變柔和vi.變軟"
+    ],
+    "usphone": "ˈsɔ:fn",
+    "ukphone": "ˈsɒfn"
+  },
+  {
+    "name": "sole",
+    "trans": [
+      "adj./n./v. 單獨的，唯一的",
+      "腳底，鞋底，襪底"
+    ],
+    "usphone": "sol",
+    "ukphone": "səul"
+  },
+  {
+    "name": "solo",
+    "trans": [
+      "n./adv./adj. 以獨力，單獨地",
+      "單獨的，單獨進行的",
+      "獨奏，獨唱，獨舞"
+    ],
+    "usphone": "'solo",
+    "ukphone": "'səuləu"
+  },
+  {
+    "name": "sophisticated",
+    "trans": [
+      "adj. 老於世故的；高級的；精密的，複雜的；高雅的"
+    ],
+    "usphone": "sə'fɪstɪketɪd",
+    "ukphone": "sə'fɪstɪkeɪtɪd"
+  },
+  {
+    "name": "sophomore",
+    "trans": [
+      "n.（中等、專科學校或大學的）二年級學生"
+    ],
+    "usphone": "ˈsɑ:fəmɔ:(r)",
+    "ukphone": "ˈsɒfəmɔ:(r)"
+  },
+  {
+    "name": "souvenir",
+    "trans": [
+      "n. 紀念品"
+    ],
+    "usphone": ",suvə'nɪr",
+    "ukphone": ",suːvə'nɪə"
+  },
+  {
+    "name": "sovereignty",
+    "trans": [
+      "n.國家的主權,君權，最高統治權,獨立自主,主權國家"
+    ],
+    "usphone": "ˈsɑ:vrənti",
+    "ukphone": "ˈsɒvrənti"
+  },
+  {
+    "name": "sow",
+    "trans": [
+      "vt.播種"
+    ],
+    "usphone": "so",
+    "ukphone": "səu"
+  },
+  {
+    "name": "spacious",
+    "trans": [
+      "adj. 寬廣的，寬敞的"
+    ],
+    "usphone": "'speʃəs",
+    "ukphone": "'speɪʃəs"
+  },
+  {
+    "name": "sparkle",
+    "trans": [
+      "v./n. 發光，閃耀，閃爍；活躍，煥發",
+      "閃光，閃耀，閃爍；活力，生氣"
+    ],
+    "usphone": "'spɑrkl",
+    "ukphone": "'spɑːkl"
+  },
+  {
+    "name": "specialist",
+    "trans": [
+      "n. （醫學）專家，專科醫生；專家；專業人員"
+    ],
+    "usphone": "'spɛʃəlɪst",
+    "ukphone": "'speʃəlɪst"
+  },
+  {
+    "name": "specialize",
+    "trans": [
+      "v. 成為…專家；專攻"
+    ],
+    "usphone": "'spɛʃəlaɪz",
+    "ukphone": "'speʃəlaɪz"
+  },
+  {
+    "name": "specialty",
+    "trans": [
+      "n. 特產，名產，特色菜；專業，專長"
+    ],
+    "usphone": "'spɛʃəlti",
+    "ukphone": "ˌspeʃəltɪ"
+  },
+  {
+    "name": "specify",
+    "trans": [
+      "v. 指定；詳細說明"
+    ],
+    "usphone": "'spɛsɪfaɪ",
+    "ukphone": "'spesɪfaɪ"
+  },
+  {
+    "name": "specimen",
+    "trans": [
+      "n. 樣本，標本，樣品"
+    ],
+    "usphone": "'spɛsəmən",
+    "ukphone": "'spesɪmən"
+  },
+  {
+    "name": "spectacular",
+    "trans": [
+      "adj./n. 壯觀的，引人注目的",
+      "壯觀的演出；驚人之舉"
+    ],
+    "usphone": "spɛk'tækjəlɚ",
+    "ukphone": "spek'tækjələ"
+  },
+  {
+    "name": "spectator",
+    "trans": [
+      "n. 觀眾，旁觀者"
+    ],
+    "usphone": "'spɛktetɚ",
+    "ukphone": "spek'teɪtə"
+  },
+  {
+    "name": "spectrum",
+    "trans": [
+      "n. 譜，光譜，頻譜；範圍，幅度，系列"
+    ],
+    "usphone": "'spɛktrəm",
+    "ukphone": "'spektrəm"
+  },
+  {
+    "name": "speculate",
+    "trans": [
+      "v. 推測，推斷；投機，做投機買賣"
+    ],
+    "usphone": "'spɛkjə'let",
+    "ukphone": "'spekjuleɪt"
+  },
+  {
+    "name": "sphere",
+    "trans": [
+      "n. 球，球體；範圍"
+    ],
+    "usphone": "sfɪr",
+    "ukphone": "sfɪə"
+  },
+  {
+    "name": "spicy",
+    "trans": [
+      "adj.辛辣的,加有香料的，香的,有刺激性的,（故事等）猥褻的，下流的"
+    ],
+    "usphone": "ˈspaɪsi",
+    "ukphone": "ˈspaɪsi"
+  },
+  {
+    "name": "spine",
+    "trans": [
+      "n. 脊柱，脊椎；刺，刺毛；書脊"
+    ],
+    "usphone": "spaɪn",
+    "ukphone": "spaɪn"
+  },
+  {
+    "name": "sponge",
+    "trans": [
+      "n./v. 用濕海綿擦，揩；過寄生生活",
+      "海綿"
+    ],
+    "usphone": "spʌndʒ",
+    "ukphone": "spʌndʒ"
+  },
+  {
+    "name": "sponsor",
+    "trans": [
+      "n. 贊助者，贊助商"
+    ],
+    "usphone": "'spɑnsɚ",
+    "ukphone": "'spɒnsə"
+  },
+  {
+    "name": "sponsorship",
+    "trans": [
+      "n.贊助,發起,倡議,保證人"
+    ],
+    "usphone": "ˈspɑ:nsərʃɪp",
+    "ukphone": "ˈspɒnsəʃɪp"
+  },
+  {
+    "name": "spouse",
+    "trans": [
+      "n. 配偶"
+    ],
+    "usphone": "spaʊs",
+    "ukphone": "spaus"
+  },
+  {
+    "name": "squad",
+    "trans": [
+      "n. 班，小隊，小組"
+    ],
+    "usphone": "skwɑd",
+    "ukphone": "skwɒd"
+  },
+  {
+    "name": "squash",
+    "trans": [
+      "vt.擠進,將（某人某物）壓扁,使沈默,平定（叛亂等）vi.擠入,受擠壓,發出擠壓聲n.（軟式）牆網球,南瓜小果（主要種類為筍瓜 winter squash 和西葫蘆 summer squash）,果汁汽水,擁擠的人群"
+    ],
+    "usphone": "skwɑ:ʃ",
+    "ukphone": "skwɒʃ"
+  },
+  {
+    "name": "squat",
+    "trans": [
+      "vi.蹲，蹲伏,擅自佔用土地,依法在政府公地上定居,〈口〉坐vt.使蹲坐,使蹲下,擅自佔用n.蹲坐，蹲姿,擅自佔用的土地,體蹲舉式舉重,動物的窩adj.矮胖的,蹲著的"
+    ],
+    "usphone": "skwɑ:t",
+    "ukphone": "skwɒt"
+  },
+  {
+    "name": "stability",
+    "trans": [
+      "n. 穩定，穩固"
+    ],
+    "usphone": "stə'bɪləti",
+    "ukphone": "stə'bɪləti"
+  },
+  {
+    "name": "stack",
+    "trans": [
+      "n./v. 堆，垛",
+      "堆積，堆放於"
+    ],
+    "usphone": "stæk",
+    "ukphone": "stæk"
+  },
+  {
+    "name": "stain",
+    "trans": [
+      "n. 污點，污漬，染色劑"
+    ],
+    "usphone": "sten",
+    "ukphone": "steɪn"
+  },
+  {
+    "name": "stake",
+    "trans": [
+      "n./v. 樁；利害關係；股份；賭金，賭注",
+      "以…打賭，拿…冒險"
+    ],
+    "usphone": "stek",
+    "ukphone": "steɪk"
+  },
+  {
+    "name": "stall",
+    "trans": [
+      "n./v. 熄火；拖延，推遲",
+      "貨攤；"
+    ],
+    "usphone": "stɔl",
+    "ukphone": "stɔːl"
+  },
+  {
+    "name": "stance",
+    "trans": [
+      "n.態度，立場,站姿，被放置的姿勢,位置,（運動員的）始發姿勢"
+    ],
+    "usphone": "stæns",
+    "ukphone": "stæns"
+  },
+  {
+    "name": "startle",
+    "trans": [
+      "v. 使驚嚇，使吃驚"
+    ],
+    "usphone": "'stɑrtl",
+    "ukphone": "'stɑːtl"
+  },
+  {
+    "name": "statistical",
+    "trans": [
+      "adj.統計的,統計學的"
+    ],
+    "usphone": "stəˈtɪstɪkəl",
+    "ukphone": "stə'tɪstɪkl"
+  },
+  {
+    "name": "steer",
+    "trans": [
+      "v./n. 掌舵，駕駛；操縱"
+    ],
+    "usphone": "stɪr",
+    "ukphone": "stɪə"
+  },
+  {
+    "name": "stereotype",
+    "trans": [
+      "n./v. 陳規，老套，固定的模式；鉛版",
+      "把…澆鑄成鉛版；對…形成固定看法"
+    ],
+    "usphone": "'stɛrɪətaɪp",
+    "ukphone": "'steriətaɪp"
+  },
+  {
+    "name": "stew",
+    "trans": [
+      "vt.& vi.燉，煨,悶熱,擔憂n.燉煮的菜餚,煩惱，焦慮"
+    ],
+    "usphone": "stu:",
+    "ukphone": "stju:"
+  },
+  {
+    "name": "stimulate",
+    "trans": [
+      "v. 刺激，激勵，激發"
+    ],
+    "usphone": "'stɪmjə'let",
+    "ukphone": "'stɪmjuleɪt"
+  },
+  {
+    "name": "stimulus",
+    "trans": [
+      "n. 促進；刺激"
+    ],
+    "usphone": "'stɪmjələs",
+    "ukphone": "'stɪmjələs"
+  },
+  {
+    "name": "stink",
+    "trans": [
+      "vi.散髮出惡臭,招人厭惡,糟透n.惡臭，難聞的氣味"
+    ],
+    "usphone": "stɪŋk",
+    "ukphone": "stɪŋk"
+  },
+  {
+    "name": "stock",
+    "trans": [
+      "n. 常用的，常備的",
+      "原料，庫存品；股本，公債；世系，血統；湯汁；家畜，牲畜",
+      "儲備"
+    ],
+    "usphone": "stɑk",
+    "ukphone": "stɒk"
+  },
+  {
+    "name": "storage",
+    "trans": [
+      "n. 貯藏；儲存"
+    ],
+    "usphone": "'stɔrɪdʒ",
+    "ukphone": "'stɔːrɪdʒ"
+  },
+  {
+    "name": "straighten",
+    "trans": [
+      "vt.& vi.變直，把…弄直,整理，整頓,使…改正,使…好轉vi.變好起來"
+    ],
+    "usphone": "ˈstretn",
+    "ukphone": "ˈstreɪtn"
+  },
+  {
+    "name": "straightforward",
+    "trans": [
+      "adj. / ad. 簡單的，坦率的"
+    ],
+    "usphone": ",stret'fɔrwɚd",
+    "ukphone": "ˌstreɪt'fɔːwəd"
+  },
+  {
+    "name": "strain",
+    "trans": [
+      "n./v. 扭傷，拉傷；盡力；拉緊",
+      "拉緊；過勞；極度緊張；張力；扭傷，拉傷；旋律；品種，家系；氣質，個性特點"
+    ],
+    "usphone": "stren",
+    "ukphone": "streɪn"
+  },
+  {
+    "name": "strand",
+    "trans": [
+      "v./n. 股，縷；一個組成部分",
+      "使擱淺"
+    ],
+    "usphone": "strænd",
+    "ukphone": "strænd"
+  },
+  {
+    "name": "strap",
+    "trans": [
+      "n./v. 帶子",
+      "捆扎；用繃帶包扎"
+    ],
+    "usphone": "stræp",
+    "ukphone": "stræp"
+  },
+  {
+    "name": "strategic",
+    "trans": [
+      "adj. 對全局有重要意義的，關鍵的；戰略的"
+    ],
+    "usphone": "strə'tidʒɪk",
+    "ukphone": "strə'tiːdʒɪk"
+  },
+  {
+    "name": "striking",
+    "trans": [
+      "adj. 顯著的，突出的；惹人注目的，容貌出眾的"
+    ],
+    "usphone": "'straɪkɪŋ",
+    "ukphone": "'straɪkɪŋ"
+  },
+  {
+    "name": "structural",
+    "trans": [
+      "adj. 結構的，建築的"
+    ],
+    "usphone": "ˈstrʌktʃərəl",
+    "ukphone": "ˈstrʌktʃərəl"
+  },
+  {
+    "name": "stumble",
+    "trans": [
+      "v./n. 絆腳，絆倒；跌跌撞撞地走；結結巴巴"
+    ],
+    "usphone": "'stʌmbl",
+    "ukphone": "'stʌmbl"
+  },
+  {
+    "name": "sturdy",
+    "trans": [
+      "adj. 強壯的，結實的，堅固的；堅定的，堅強的"
+    ],
+    "usphone": "'stɝdi",
+    "ukphone": "'stɜːdi"
+  },
+  {
+    "name": "submit",
+    "trans": [
+      "v. 提交，呈遞（檔案，建議等）"
+    ],
+    "usphone": "səb'mɪt",
+    "ukphone": "səb'mɪt"
+  },
+  {
+    "name": "subsequent",
+    "trans": [
+      "adj. 隨後的，後來的"
+    ],
+    "usphone": "'sʌbsɪkwənt",
+    "ukphone": "'sʌbsɪkwənt"
+  },
+  {
+    "name": "subsidy",
+    "trans": [
+      "n. 津貼，補助金"
+    ],
+    "usphone": "'sʌbsədi",
+    "ukphone": "'sʌbsədi"
+  },
+  {
+    "name": "substantial",
+    "trans": [
+      "adj. 可觀的，大量的；結實的，堅固的；實質的，真實的"
+    ],
+    "usphone": "səbˈstænʃəl",
+    "ukphone": "səb'stænʃl"
+  },
+  {
+    "name": "substitute",
+    "trans": [
+      "v. 代替，取代"
+    ],
+    "usphone": "'sʌbstɪtut",
+    "ukphone": "'sʌbstɪtjuːt"
+  },
+  {
+    "name": "subtle",
+    "trans": [
+      "adj. 微妙的，難以捉摸的；詭秘的，狡詐的；隱約的"
+    ],
+    "usphone": "'sʌtl",
+    "ukphone": "'sʌtl"
+  },
+  {
+    "name": "suburban",
+    "trans": [
+      "adj.城郊的，在郊區的，城郊住宅區的,土氣的,見聞不廣的n.郊區居民"
+    ],
+    "usphone": "səˈbɜ:rbən",
+    "ukphone": "səˈbɜ:bən"
+  },
+  {
+    "name": "successor",
+    "trans": [
+      "n. 接替的人或事物，繼任者"
+    ],
+    "usphone": "sək'sɛsɚ",
+    "ukphone": "sək'sesə"
+  },
+  {
+    "name": "suite",
+    "trans": [
+      "n. 套間；組曲"
+    ],
+    "usphone": "sut; swit",
+    "ukphone": "swiːt"
+  },
+  {
+    "name": "superb",
+    "trans": [
+      "adj. 卓越的,質量極高的"
+    ],
+    "usphone": "suːˈpɜːrb",
+    "ukphone": "sjʊː'pɜːb; sʊː'pɜːb"
+  },
+  {
+    "name": "superstition",
+    "trans": [
+      "n.迷信,迷信行為,<古>邪教"
+    ],
+    "usphone": "ˌsu:pərˈstɪʃn",
+    "ukphone": "ˌsu:pəˈstɪʃn"
+  },
+  {
+    "name": "supervise",
+    "trans": [
+      "v. 監督，管理，指導"
+    ],
+    "usphone": "'sʊpɚ'vaɪz",
+    "ukphone": "'suːpəvaɪz"
+  },
+  {
+    "name": "supervision",
+    "trans": [
+      "n.監督,管理,監督的行為、過程或作用"
+    ],
+    "usphone": "ˌsjupɚˈvɪʒən",
+    "ukphone": "ˌsju:pə'vɪʒn"
+  },
+  {
+    "name": "supervisor",
+    "trans": [
+      "n.監督者，管理者,鎮長"
+    ],
+    "usphone": "ˈsu:pərvaɪzə(r)",
+    "ukphone": "ˈsu:pəvaɪzə(r)"
+  },
+  {
+    "name": "supposedly",
+    "trans": [
+      "adv.據認為,據推測,據稱,一般相信"
+    ],
+    "usphone": "səˈpoʊzɪdli",
+    "ukphone": "səˈpəʊzɪdli"
+  },
+  {
+    "name": "supreme",
+    "trans": [
+      "adj. 至高無上的,最高的"
+    ],
+    "usphone": "suˈprim",
+    "ukphone": "suː'priːm"
+  },
+  {
+    "name": "surplus",
+    "trans": [
+      "n. 過剩，剩餘"
+    ],
+    "usphone": "'sɝpləs",
+    "ukphone": "'sɜːpləs"
+  },
+  {
+    "name": "surveillance",
+    "trans": [
+      "n.盯梢，監督,法管制，監視"
+    ],
+    "usphone": "sɜ:rˈveɪləns",
+    "ukphone": "sɜ:ˈveɪləns"
+  },
+  {
+    "name": "suspend",
+    "trans": [
+      "v. 暫停，終止；吊，懸"
+    ],
+    "usphone": "sə'spɛnd",
+    "ukphone": "sə'spend"
+  },
+  {
+    "name": "sustain",
+    "trans": [
+      "v. 保持，使持續下去；供養，維持；支持，支撐；經受，遭受"
+    ],
+    "usphone": "sə'sten",
+    "ukphone": "sə'steɪn"
+  },
+  {
+    "name": "sustainable",
+    "trans": [
+      "adj.可持續的,可以忍受的,可支撐的"
+    ],
+    "usphone": "səˈsteɪnəbl",
+    "ukphone": "səˈsteɪnəbl"
+  },
+  {
+    "name": "swap",
+    "trans": [
+      "v. 交換（東西）"
+    ],
+    "usphone": "swɑp",
+    "ukphone": "swɒp"
+  },
+  {
+    "name": "symbolic",
+    "trans": [
+      "adj. 符號的；象徵性的"
+    ],
+    "usphone": "sɪm'bɑlɪk",
+    "ukphone": "sɪm'bɒlɪk"
+  },
+  {
+    "name": "symptom",
+    "trans": [
+      "n. 症狀"
+    ],
+    "usphone": "'sɪmptəm",
+    "ukphone": "'sɪmptəm"
+  },
+  {
+    "name": "syndrome",
+    "trans": [
+      "n. 綜合病症，綜合症狀；一系列表現"
+    ],
+    "usphone": "'sɪndrəm",
+    "ukphone": "'sɪndrəum"
+  },
+  {
+    "name": "tackle",
+    "trans": [
+      "v. 對付，處理；與…交涉；阻截，擒抱",
+      "阻截，擒抱；用具，釣具；轆轤，滑車"
+    ],
+    "usphone": "'tækl",
+    "ukphone": "'tækl"
+  },
+  {
+    "name": "tactics",
+    "trans": [
+      "n. 戰術，策略，手法"
+    ],
+    "usphone": "ˈtæktɪks",
+    "ukphone": "ˈtæktɪks"
+  },
+  {
+    "name": "tangle",
+    "trans": [
+      "n./v. 纏結，亂作一團",
+      "亂糟糟的一堆，混亂；複雜的問題；困惑"
+    ],
+    "usphone": "'tæŋɡl",
+    "ukphone": "'tæŋgl"
+  },
+  {
+    "name": "tempt",
+    "trans": [
+      "v. 吸引，引起…的興趣；引誘，誘惑"
+    ],
+    "usphone": "tɛmpt",
+    "ukphone": "tempt"
+  },
+  {
+    "name": "temptation",
+    "trans": [
+      "n. 引誘；誘惑"
+    ],
+    "usphone": "tɛmp'teʃən",
+    "ukphone": "temp'teɪʃn"
+  },
+  {
+    "name": "terminal",
+    "trans": [
+      "adj. (火車汽車飛機)終點站"
+    ],
+    "usphone": "tɝmənl",
+    "ukphone": "'tɜːmɪnl"
+  },
+  {
+    "name": "terrify",
+    "trans": [
+      "vt. 使人感到恐怖"
+    ],
+    "usphone": "ˈtɛrəˌfaɪ",
+    "ukphone": "'terɪfaɪ"
+  },
+  {
+    "name": "testify",
+    "trans": [
+      "v. 作證，證明；表明，說明",
+      "作證，證明"
+    ],
+    "usphone": "'tɛstɪfaɪ",
+    "ukphone": "'testɪfaɪ"
+  },
+  {
+    "name": "texture",
+    "trans": [
+      "n./v. 質地；結構"
+    ],
+    "usphone": "'tɛkstʃɚ",
+    "ukphone": "'tekstʃə"
+  },
+  {
+    "name": "theft",
+    "trans": [
+      "n. 盜竊案"
+    ],
+    "usphone": "θɛft",
+    "ukphone": "θeft"
+  },
+  {
+    "name": "theology",
+    "trans": [
+      "n.神學"
+    ],
+    "usphone": "θiˈɑ:lədʒi",
+    "ukphone": "θiˈɒlədʒi"
+  },
+  {
+    "name": "theoretical",
+    "trans": [
+      "adj. 理論的"
+    ],
+    "usphone": ",θiə'rɛtɪkəl",
+    "ukphone": "ˌθɪə'retɪkl"
+  },
+  {
+    "name": "therapist",
+    "trans": [
+      "n.治療專家，特定療法技師"
+    ],
+    "usphone": "ˈθɛrəpɪst",
+    "ukphone": "ˈθerəpɪst"
+  },
+  {
+    "name": "therapy",
+    "trans": [
+      "n. 治療，理療"
+    ],
+    "usphone": "'θɛrəpi",
+    "ukphone": "'θerəpi"
+  },
+  {
+    "name": "thereby",
+    "trans": [
+      "adv. 因此，從而，由此"
+    ],
+    "usphone": ",ðɛr'baɪ",
+    "ukphone": "ˌðeə'baɪ"
+  },
+  {
+    "name": "thesis",
+    "trans": [
+      "n. 論文，畢業論文；論題，論點"
+    ],
+    "usphone": "'θisɪs",
+    "ukphone": "'θiːsɪs"
+  },
+  {
+    "name": "thigh",
+    "trans": [
+      "n. 大腿"
+    ],
+    "usphone": "θaɪ",
+    "ukphone": "θaɪ"
+  },
+  {
+    "name": "threshold",
+    "trans": [
+      "n. 門檻，門口；入門，開端，起始點"
+    ],
+    "usphone": "'θrɛʃhold",
+    "ukphone": "'θreʃhəuld"
+  },
+  {
+    "name": "thrill",
+    "trans": [
+      "n./ v. 興奮，激動"
+    ],
+    "usphone": "θrɪl",
+    "ukphone": "θrɪl"
+  },
+  {
+    "name": "thriller",
+    "trans": [
+      "n. 驚險小說"
+    ],
+    "usphone": "ˈθrɪlɚ",
+    "ukphone": "ˈθrɪlə(r)"
+  },
+  {
+    "name": "thrive",
+    "trans": [
+      "v. 興旺，繁榮，旺盛"
+    ],
+    "usphone": "θraɪv",
+    "ukphone": "θraɪv"
+  },
+  {
+    "name": "throne",
+    "trans": [
+      "n. 御座，寶座；王位，王權"
+    ],
+    "usphone": "θron",
+    "ukphone": "θrəun"
+  },
+  {
+    "name": "thrust",
+    "trans": [
+      "v./n. 插；戳，刺",
+      "戳，刺；要點，要旨；推力"
+    ],
+    "usphone": "θrʌst",
+    "ukphone": "θrʌst"
+  },
+  {
+    "name": "tick",
+    "trans": [
+      "vt. 作記號"
+    ],
+    "usphone": "tɪk",
+    "ukphone": "tɪk"
+  },
+  {
+    "name": "tile",
+    "trans": [
+      "n./v. 瓦，瓷磚",
+      "鋪瓦於，貼瓷磚於"
+    ],
+    "usphone": "taɪl",
+    "ukphone": "taɪl"
+  },
+  {
+    "name": "tin",
+    "trans": [
+      "n. （英）罐頭，聽頭"
+    ],
+    "usphone": "tɪn",
+    "ukphone": "tɪn"
+  },
+  {
+    "name": "toll",
+    "trans": [
+      "n./v. 敲",
+      "過路費，過橋費；傷亡人數，損失"
+    ],
+    "usphone": "tol",
+    "ukphone": "təul"
+  },
+  {
+    "name": "torch",
+    "trans": [
+      "n./v. 火炬，火把；手電筒"
+    ],
+    "usphone": "tɔrtʃ",
+    "ukphone": "tɔːtʃ"
+  },
+  {
+    "name": "torment",
+    "trans": [
+      "n.折磨，痛苦,痛苦的根源,刑罰vt.& vi.使折磨，使痛苦,使煩亂,糾纏"
+    ],
+    "usphone": "ˈtɔ:rment",
+    "ukphone": "ˈtɔ:ment"
+  },
+  {
+    "name": "tournament",
+    "trans": [
+      "n. 錦標賽，聯賽"
+    ],
+    "usphone": "ˈtɝnəmənt",
+    "ukphone": "ˈtɔ:nəmənt"
+  },
+  {
+    "name": "toxic",
+    "trans": [
+      "adj. 有毒的，因中毒引起的"
+    ],
+    "usphone": "'tɑksɪk",
+    "ukphone": "'tɒksɪk"
+  },
+  {
+    "name": "trait",
+    "trans": [
+      "n. 特徵，特點，特性"
+    ],
+    "usphone": "tret",
+    "ukphone": "treɪt"
+  },
+  {
+    "name": "traitor",
+    "trans": [
+      "n.賣國賊,叛徒,背叛者,背信棄義的人"
+    ],
+    "usphone": "ˈtretɚ",
+    "ukphone": "ˈtreɪtə(r)"
+  },
+  {
+    "name": "transaction",
+    "trans": [
+      "n. 辦理，處理；交易，業務；會報，學報"
+    ],
+    "usphone": "træn'zækʃən",
+    "ukphone": "træn'zækʃn"
+  },
+  {
+    "name": "transformation",
+    "trans": [
+      "n.變化,<核>轉換,<語>轉換,<電>變換"
+    ],
+    "usphone": "ˌtrænsfərˈmeɪʃn",
+    "ukphone": "ˌtrænsfəˈmeɪʃn"
+  },
+  {
+    "name": "transit",
+    "trans": [
+      "n./v. 運輸，載運"
+    ],
+    "usphone": "'træzɪt",
+    "ukphone": "'trænzɪt"
+  },
+  {
+    "name": "transition",
+    "trans": [
+      "n. 過渡，轉變"
+    ],
+    "usphone": "træn'zɪʃən",
+    "ukphone": "træn'zɪʃn"
+  },
+  {
+    "name": "transmission",
+    "trans": [
+      "n. 傳播，發射；傳送，傳遞；傳染"
+    ],
+    "usphone": "træns'mɪʃən",
+    "ukphone": "trænz'mɪʃn; træns'mɪʃn"
+  },
+  {
+    "name": "transparent",
+    "trans": [
+      "adj. 透明的，清澈的"
+    ],
+    "usphone": "træns'pærənt",
+    "ukphone": "træns'pærənt"
+  },
+  {
+    "name": "trauma",
+    "trans": [
+      "n.創傷（由心理創傷造成精神上的異常）,損傷,痛苦經歷,挫折"
+    ],
+    "usphone": "ˈtraʊmə",
+    "ukphone": "ˈtrɔ:mə"
+  },
+  {
+    "name": "treaty",
+    "trans": [
+      "n. 條約，協議，協定"
+    ],
+    "usphone": "'triti",
+    "ukphone": "'triːti"
+  },
+  {
+    "name": "tribute",
+    "trans": [
+      "n. 頌詞，稱贊，禮物；貢品"
+    ],
+    "usphone": "'trɪbjut",
+    "ukphone": "'trɪbjuːt"
+  },
+  {
+    "name": "trigger",
+    "trans": [
+      "n./v. 扳機；引起反應的行動",
+      "觸發，引起"
+    ],
+    "usphone": "'trɪɡɚ",
+    "ukphone": "'trɪgə"
+  },
+  {
+    "name": "trim",
+    "trans": [
+      "v./n./adj. 整齊的",
+      "使整齊"
+    ],
+    "usphone": "trɪm",
+    "ukphone": "trɪm"
+  },
+  {
+    "name": "triple",
+    "trans": [
+      "adj./v./n. 三部分的，三方的；三倍的，三重的",
+      "增至三倍"
+    ],
+    "usphone": "'trɪpl",
+    "ukphone": "'trɪpl"
+  },
+  {
+    "name": "trivial",
+    "trans": [
+      "adj. 瑣碎的，不重要的"
+    ],
+    "usphone": "'trɪvɪəl",
+    "ukphone": "'trɪviəl"
+  },
+  {
+    "name": "trophy",
+    "trans": [
+      "n.紀念品，戰利品,獎品，獎杯（牌）,勝利紀念柱,戰利品雕飾adj.顯示身份或地位的,提高身價的,有威望的"
+    ],
+    "usphone": "ˈtroʊfi",
+    "ukphone": "ˈtrəʊfi"
+  },
+  {
+    "name": "tuition",
+    "trans": [
+      "n. 教學，講授，指導；學費"
+    ],
+    "usphone": "tʊ'ɪʃən",
+    "ukphone": "tju'ɪʃn"
+  },
+  {
+    "name": "tumor",
+    "trans": [
+      "n.瘤"
+    ],
+    "usphone": "'tju:mə",
+    "ukphone": "'tju:mə"
+  },
+  {
+    "name": "tuna",
+    "trans": [
+      "n.<魚>鮪魚（科），鮪魚,鮪魚罐頭,<植>金槍仙人掌"
+    ],
+    "usphone": "ˈtu:nə",
+    "ukphone": "ˈtju:nə"
+  },
+  {
+    "name": "ultimate",
+    "trans": [
+      "adj./n. 最後的，最終的",
+      "終極，頂點"
+    ],
+    "usphone": "ˈʌltəmɪt",
+    "ukphone": "'ʌltɪmət"
+  },
+  {
+    "name": "uncover",
+    "trans": [
+      "v. 揭露，暴露；揭開…的蓋子"
+    ],
+    "usphone": "ʌn'kʌvɚ",
+    "ukphone": "ʌn'kʌvə"
+  },
+  {
+    "name": "undergo",
+    "trans": [
+      "v. 經歷，經受，忍受；接受"
+    ],
+    "usphone": ",ʌndɚ'ɡo",
+    "ukphone": "ˌʌndə'gəu"
+  },
+  {
+    "name": "undergraduate",
+    "trans": [
+      "n. 大學本科生"
+    ],
+    "usphone": ",ʌndɚ'ɡrædʒuət",
+    "ukphone": "ˌʌndə'grædʒuət"
+  },
+  {
+    "name": "underline",
+    "trans": [
+      "v. 在…下划線"
+    ],
+    "usphone": "'ʌndəlaɪn",
+    "ukphone": "ˌʌndə'laɪn"
+  },
+  {
+    "name": "undermine",
+    "trans": [
+      "v. 暗中破壞，逐漸削弱；侵蝕…的基礎"
+    ],
+    "usphone": "'ʌndɚ'maɪn",
+    "ukphone": "ˌʌndə'maɪn"
+  },
+  {
+    "name": "undertake",
+    "trans": [
+      "v. 從事；承擔；同意；保證"
+    ],
+    "usphone": ",ʌndɚ'tek",
+    "ukphone": "ˌʌndə'teɪk"
+  },
+  {
+    "name": "undo",
+    "trans": [
+      "v. 解開，松開"
+    ],
+    "usphone": "ʌn'du",
+    "ukphone": "ˌʌn'duː"
+  },
+  {
+    "name": "undoubtedly",
+    "trans": [
+      "adv. 毋庸置疑地，肯定地"
+    ],
+    "usphone": "ʌn'daʊtɪdli",
+    "ukphone": "ˌʌn'dautɪdli"
+  },
+  {
+    "name": "unemployment",
+    "trans": [
+      "n.失業,失業狀態"
+    ],
+    "usphone": ",ʌnɪm'plɔɪmənt",
+    "ukphone": "ˌʌnɪm'plɔɪmənt"
+  },
+  {
+    "name": "unfold",
+    "trans": [
+      "vt. 展開，打開"
+    ],
+    "usphone": "ʌn'fold",
+    "ukphone": "ʌn'fəuld"
+  },
+  {
+    "name": "unlock",
+    "trans": [
+      "vt.開鎖,開啓,揭開,表露vi.解開,被釋放"
+    ],
+    "usphone": "ˌʌnˈlɑ:k",
+    "ukphone": "ˌʌnˈlɒk"
+  },
+  {
+    "name": "unprecedented",
+    "trans": [
+      "adj.前所未有的，無前例的,空前的,無比的,新奇的，嶄新的"
+    ],
+    "usphone": "ʌnˈprɛsɪˌdɛntɪd",
+    "ukphone": "ʌnˈpresɪdentɪd"
+  },
+  {
+    "name": "update",
+    "trans": [
+      "n./v. 更新；使現代化",
+      "最新資訊"
+    ],
+    "usphone": ",ʌp'det",
+    "ukphone": "ˌʌp'deɪt"
+  },
+  {
+    "name": "upgrade",
+    "trans": [
+      "v./n. 提升，使升級",
+      "向上的斜坡"
+    ],
+    "usphone": ",ʌp'ɡred",
+    "ukphone": "ˌʌp'greɪd"
+  },
+  {
+    "name": "utility",
+    "trans": [
+      "n. 效用，有用，實用；公用事業"
+    ],
+    "usphone": "ju'tɪləti",
+    "ukphone": "juː'tɪləti"
+  },
+  {
+    "name": "utilize",
+    "trans": [
+      "v. 利用"
+    ],
+    "usphone": "'juːtəlaɪz",
+    "ukphone": "'juːtəlaɪz"
+  },
+  {
+    "name": "vacuum",
+    "trans": [
+      "n./v. 用吸塵器清掃",
+      "真空；真空吸塵器"
+    ],
+    "usphone": "'vækjʊəm",
+    "ukphone": "'vækjuəm"
+  },
+  {
+    "name": "vague",
+    "trans": [
+      "adj. 含糊的，緊迫的"
+    ],
+    "usphone": "veɡ",
+    "ukphone": "veɪg"
+  },
+  {
+    "name": "valid",
+    "trans": [
+      "adj. 有效的,合理的,有根據的"
+    ],
+    "usphone": "'vælɪd",
+    "ukphone": "'vælɪd"
+  },
+  {
+    "name": "variable",
+    "trans": [
+      "n./adj. 易變的",
+      "變量"
+    ],
+    "usphone": "'vɛrɪəbl",
+    "ukphone": "'veəriəbl"
+  },
+  {
+    "name": "variation",
+    "trans": [
+      "n. 變化，變動；變異；變奏"
+    ],
+    "usphone": ",vɛrɪ'eʃən",
+    "ukphone": "ˌveəri'eɪʃn"
+  },
+  {
+    "name": "vein",
+    "trans": [
+      "n. 靜脈，血管；葉脈；紋理，紋路；方式，風格"
+    ],
+    "usphone": "ven",
+    "ukphone": "veɪn"
+  },
+  {
+    "name": "vendor",
+    "trans": [
+      "n.攤販，小販,賣主,貿易自動售貨機,<正式>供應商"
+    ],
+    "usphone": "ˈvɛndɚ",
+    "ukphone": "ˈvendə(r)"
+  },
+  {
+    "name": "venture",
+    "trans": [
+      "n./v. 冒險，敢於",
+      "風險投資，風險項目"
+    ],
+    "usphone": "'vɛntʃɚ",
+    "ukphone": "'ventʃə"
+  },
+  {
+    "name": "venue",
+    "trans": [
+      "n.犯罪地點，案發地點,會場,（尤指）體育比賽場所,審判地"
+    ],
+    "usphone": "ˈvɛnju",
+    "ukphone": "ˈvenju:"
+  },
+  {
+    "name": "verbal",
+    "trans": [
+      "adj./n. 口頭的；用言辭的，用文字的；動詞的"
+    ],
+    "usphone": "'vɝbl",
+    "ukphone": "'vɜːbl"
+  },
+  {
+    "name": "verdict",
+    "trans": [
+      "n. 裁定；定論，判斷性意見"
+    ],
+    "usphone": "'vɝdɪkt",
+    "ukphone": "'vɜːdɪkt"
+  },
+  {
+    "name": "version",
+    "trans": [
+      "n. 變體，變種，改寫本"
+    ],
+    "usphone": "'vɝʒn",
+    "ukphone": "'vɜːʃn;'vɜːʒn"
+  },
+  {
+    "name": "versus",
+    "trans": [
+      "prep. 以…為對手，對；與…相對，與…相比之下"
+    ],
+    "usphone": "'vɝsəs",
+    "ukphone": "'vɜːsəs"
+  },
+  {
+    "name": "vertical",
+    "trans": [
+      "adj. 垂直的，縱向的"
+    ],
+    "usphone": "'vɝtɪkl",
+    "ukphone": "'vɜːtɪkl"
+  },
+  {
+    "name": "veteran",
+    "trans": [
+      "n. 老兵，老手"
+    ],
+    "usphone": "'vɛtərən",
+    "ukphone": "'vetərən"
+  },
+  {
+    "name": "via",
+    "trans": [
+      "prep. 經過（某地），通過"
+    ],
+    "usphone": "ˈvaɪə, ˈviə",
+    "ukphone": "'vaɪə;'viːə"
+  },
+  {
+    "name": "viable",
+    "trans": [
+      "adj.切實可行的,能養活的,能自行生產發育的,有望實現的"
+    ],
+    "usphone": "ˈvaɪəbəl",
+    "ukphone": "ˈvaɪəbl"
+  },
+  {
+    "name": "vicious",
+    "trans": [
+      "adj. 惡毒的，凶殘的；劇烈的，嚴重的"
+    ],
+    "usphone": "'vɪʃəs",
+    "ukphone": "'vɪʃəs"
+  },
+  {
+    "name": "viewer",
+    "trans": [
+      "n. 觀看者"
+    ],
+    "usphone": "ˈvjuɚ",
+    "ukphone": "ˈvju:ə(r)"
+  },
+  {
+    "name": "viewpoint",
+    "trans": [
+      "n. 觀點，看法，見解"
+    ],
+    "usphone": "'vjupɔɪnt",
+    "ukphone": "'vjuːpɔɪnt"
+  },
+  {
+    "name": "vinegar",
+    "trans": [
+      "n. 醋"
+    ],
+    "usphone": "'vɪnɪɡɚ",
+    "ukphone": "'vɪnɪgə"
+  },
+  {
+    "name": "virtual",
+    "trans": [
+      "adj. 實質上的，事實上的，實際上的"
+    ],
+    "usphone": "ˈvɝtʃʊəl",
+    "ukphone": "'vɜːtʃuəl"
+  },
+  {
+    "name": "visa",
+    "trans": [
+      "n. 簽證，背簽"
+    ],
+    "usphone": "'vizə",
+    "ukphone": "'viːzə"
+  },
+  {
+    "name": "vocal",
+    "trans": [
+      "adj./n. 喜歡暢所欲言的，直言不諱的；嗓音的，發聲的",
+      "聲樂節目"
+    ],
+    "usphone": "'vokl",
+    "ukphone": "'vəukl"
+  },
+  {
+    "name": "volcano",
+    "trans": [
+      "n. 火山"
+    ],
+    "usphone": "vɑl'keno",
+    "ukphone": "vɒl'keɪnəu"
+  },
+  {
+    "name": "vomit",
+    "trans": [
+      "vt.& vi.嘔吐,大量噴出n.嘔吐，嘔吐物,催吐劑"
+    ],
+    "usphone": "ˈvɑ:mɪt",
+    "ukphone": "ˈvɒmɪt"
+  },
+  {
+    "name": "voucher",
+    "trans": [
+      "n.證件,憑證,收據,證人"
+    ],
+    "usphone": "ˈvaʊtʃɚ",
+    "ukphone": "ˈvaʊtʃə(r)"
+  },
+  {
+    "name": "vow",
+    "trans": [
+      "n.誓言,鄭重宣佈vt.& vi.起誓，發誓,鄭重宣告"
+    ],
+    "usphone": "vaʊ",
+    "ukphone": "vaʊ"
+  },
+  {
+    "name": "vulnerable",
+    "trans": [
+      "adj. 易受傷的，脆弱的；易受攻擊的，難防禦的"
+    ],
+    "usphone": "'vʌlnərəbl",
+    "ukphone": "'vʌlnərəbl"
+  },
+  {
+    "name": "warehouse",
+    "trans": [
+      "n. 倉庫，貨棧"
+    ],
+    "usphone": "'wɛrhaʊs",
+    "ukphone": "'weəhaus"
+  },
+  {
+    "name": "warrior",
+    "trans": [
+      "n.武士，勇士,軍人,鼓吹戰爭的人"
+    ],
+    "usphone": "ˈwɔ:riə(r)",
+    "ukphone": "ˈwɒriə(r)"
+  },
+  {
+    "name": "wary",
+    "trans": [
+      "adj.謹慎的，小心翼翼的,警戒的，警惕的"
+    ],
+    "usphone": "ˈweri",
+    "ukphone": "ˈweəri"
+  },
+  {
+    "name": "weird",
+    "trans": [
+      "adj. 古怪的，離奇的；怪誕的，神秘而可怕的"
+    ],
+    "usphone": "wɪrd",
+    "ukphone": "wɪəd"
+  },
+  {
+    "name": "whatsoever",
+    "trans": [
+      "pron.無論什麼,任何"
+    ],
+    "usphone": "ˌhwɑtso'ɛvɚ",
+    "ukphone": "ˌwɒtsəʊ'evə"
+  },
+  {
+    "name": "wheelchair",
+    "trans": [
+      "n.輪椅"
+    ],
+    "usphone": "ˈwi:ltʃer",
+    "ukphone": "ˈwi:ltʃeə(r)"
+  },
+  {
+    "name": "whereabouts",
+    "trans": [
+      "adv.在什麼地方,靠近什麼地方n.下落,行蹤,去向,所在之處"
+    ],
+    "usphone": "ˈwerəbaʊts",
+    "ukphone": "ˈweərəbaʊts"
+  },
+  {
+    "name": "whereas",
+    "trans": [
+      "conj. 然而，但是，儘管"
+    ],
+    "usphone": "'wɛr'æz",
+    "ukphone": "weər'æz"
+  },
+  {
+    "name": "whine",
+    "trans": [
+      "vi.發出哀叫聲,哼哼唧唧地說,發嗚嗚聲vt.哀訴，訴怨n.哀鳴,悲嗥聲,牢騷，抱怨"
+    ],
+    "usphone": "waɪn",
+    "ukphone": "waɪn"
+  },
+  {
+    "name": "widespread",
+    "trans": [
+      "adj. 分布廣的,普遍的"
+    ],
+    "usphone": "ˈwʌɪdsprɛd",
+    "ukphone": "'waɪdspred"
+  },
+  {
+    "name": "wig",
+    "trans": [
+      "n.假髮，法官帽,〈美俚〉知識分子vt.斥責，痛罵,給…裝假髮"
+    ],
+    "usphone": "wɪɡ",
+    "ukphone": "wɪg"
+  },
+  {
+    "name": "wilderness",
+    "trans": [
+      "n.荒野,（草木叢生的）荒地,不再當政（或掌權）,令人困惑的東西"
+    ],
+    "usphone": "ˈwɪldərnəs",
+    "ukphone": "ˈwɪldənəs"
+  },
+  {
+    "name": "wildlife",
+    "trans": [
+      "n. 野生動物"
+    ],
+    "usphone": "'waɪldlaɪf",
+    "ukphone": "'waɪl(d)laɪf"
+  },
+  {
+    "name": "windshield",
+    "trans": [
+      "n.（機車的）擋風玻璃,<美>（汽車的）擋風玻璃"
+    ],
+    "usphone": "ˈwɪndˌʃild",
+    "ukphone": "ˈwɪndʃi:ld"
+  },
+  {
+    "name": "wither",
+    "trans": [
+      "vt.使枯萎,使畏縮,使衰弱vi.凋謝,衰弱,萎縮"
+    ],
+    "usphone": "ˈwɪðɚ",
+    "ukphone": "ˈwɪðə(r)"
+  },
+  {
+    "name": "witty",
+    "trans": [
+      "adj.詼諧的,機智的,會說俏皮話的,聰明的"
+    ],
+    "usphone": "ˈwɪti",
+    "ukphone": "ˈwɪti"
+  },
+  {
+    "name": "workshop",
+    "trans": [
+      "n. 車間，作坊，創作室；研討會，講習班"
+    ],
+    "usphone": "'wɝkʃɑp",
+    "ukphone": "'wɜːkʃɒp"
+  },
+  {
+    "name": "worship",
+    "trans": [
+      "n./v. 禮拜；崇拜；信奉",
+      "崇拜"
+    ],
+    "usphone": "'wɝʃɪp",
+    "ukphone": "'wɜːʃɪp"
+  },
+  {
+    "name": "worthwhile",
+    "trans": [
+      "adj. 值得做的"
+    ],
+    "usphone": "'wɝθ'waɪl",
+    "ukphone": "'wɜːθ'waɪl"
+  },
+  {
+    "name": "worthy",
+    "trans": [
+      "adj. 值得的"
+    ],
+    "usphone": "wɜði",
+    "ukphone": "'wɜːði"
+  },
+  {
+    "name": "yacht",
+    "trans": [
+      "n./v. 快艇，帆船，遊艇"
+    ],
+    "usphone": "jɑt",
+    "ukphone": "jɒt"
+  },
+  {
+    "name": "yield",
+    "trans": [
+      "v./n. 出產；讓出，放棄；屈服，順從；倒塌，垮掉",
+      "產量"
+    ],
+    "usphone": "jild",
+    "ukphone": "jiːld"
+  }
+]
